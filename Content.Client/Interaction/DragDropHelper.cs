@@ -1,5 +1,3 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
-
 using Content.Shared.CCVar;
 using Robust.Client.Input;
 using Robust.Shared.Configuration;
@@ -72,7 +70,6 @@ public sealed partial class DragDropHelper<T>
         _onBeginDrag = onBeginDrag;
         _onEndDrag = onEndDrag;
         _onContinueDrag = onContinueDrag;
-        _cfg.OnValueChanged(CCVars.DragDropDeadZone, SetDeadZone, true);
     }
 
     /// <summary>
@@ -92,6 +89,7 @@ public sealed partial class DragDropHelper<T>
         Dragged = target;
         _state = DragState.MouseDown;
         _mouseDownScreenPos = _inputManager.MouseScreenPosition;
+        _deadzone = _cfg.GetCVar(CCVars.DragDropDeadZone);
     }
 
     /// <summary>
@@ -99,9 +97,9 @@ public sealed partial class DragDropHelper<T>
     /// </summary>
     public void EndDrag()
     {
-        Dragged = default;
         _state = DragState.NotDragging;
         _onEndDrag.Invoke();
+        Dragged = default;
     }
 
     private void StartDragging()
@@ -144,11 +142,6 @@ public sealed partial class DragDropHelper<T>
                 break;
             }
         }
-    }
-
-    private void SetDeadZone(float value)
-    {
-        _deadzone = value;
     }
 }
 
