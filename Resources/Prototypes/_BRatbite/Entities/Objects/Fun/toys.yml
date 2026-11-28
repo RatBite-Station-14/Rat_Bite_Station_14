@@ -410,3 +410,111 @@
   - type: Tag
     tags:
     - Payload
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieCalico
+  name: calico martin plushie
+  description: A cute marketable plushie of Calico Martin.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Fun/Plushies/calico.rsi
+    state: icon
+  - type: Item
+    sprite: _BRatBites/Objects/Fun/Plushies/calico.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        shader: shaded
+      right:
+      - state: inhand-right
+        shader: shaded
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_meow1.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_meow1.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_meow1.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_scream2.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_scream2.ogg
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 0
+    soundHit:
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_growl1.ogg
+  - type: Clothing
+    clothingVisuals:
+      head:
+      - state: equipped-HELMET
+        shader: shaded
+        offset: "0, 0.12"
+    quickEquip: false
+    sprite: _BRatBites/Objects/Fun/Plushies/calico.rsi
+    slots:
+    - HEAD
+  - type: Tag
+    tags:
+    - Payload
+    - ClothMade
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieYacko
+  name: yacko shav plushie
+  description: A cute marketable plushie of Yacko Shav.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Fun/Plushies/yacko.rsi
+    state: icon
+  - type: Item
+    sprite: _BRatBites/Objects/Fun/Plushies/yacko.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        shader: shaded
+      right:
+      - state: inhand-right
+        shader: shaded
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Voice/Reptilian/reptilian_tailthump.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Voice/Reptilian/reptilian_tailthump.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Voice/Reptilian/reptilian_tailthump.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Voice/Human/malescream_4.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Voice/Human/malescream_4.ogg
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 0
+    soundHit:
+      path: /Audio/Effects/bite.ogg
+  - type: Clothing
+    clothingVisuals:
+      head:
+      - state: equipped-HELMET
+        shader: shaded
+        offset: "0, 0.0915"
+    quickEquip: false
+    sprite: _BRatBites/Objects/Fun/Plushies/yacko.rsi
+    slots:
+    - HEAD
+  - type: Tag
+    tags:
+    - Payload
+    - ClothMade
