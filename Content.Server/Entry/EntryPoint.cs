@@ -103,6 +103,7 @@ namespace Content.Server.Entry
             Dependencies.BuildGraph();
             Dependencies.InjectDependencies(this);
             Content.Server._BRatbite.Security.NetSerializerGuard.Apply(_log.GetSawmill("netguard"));
+            Content.Server._BRatbite.Security.ToolshedSessionGuard.Apply(_log.GetSawmill("toolshedguard"));
 
             LoadConfigPresets(_cfg, _res, _log.GetSawmill("configpreset"));
 
