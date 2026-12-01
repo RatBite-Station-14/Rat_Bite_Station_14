@@ -28,11 +28,6 @@
     ClothingNeckCloakHighCommandCape: 2
     ClothingNeckCloakCentComPoncho: 3
     ClothingNeckMantleEpaulettes: 1
-    ClothingOuterWinterWindbreakerCentcom: 1 #Moff
-    ClothingOuterWinterCentcom: 1 #Moff
-    ClothingNeckMantleCentcomm: 1 #Moff
-    ClothingHeadHatBeretCommand: 1 #Moff
-    ClothingOuterCoatExpensive: 1 #Moff
   contrabandInventory:
     ClothingUniformJumpsuitGoldenLiaison: 2
     ClothingNeckCloakGoldenCentComm: 2
