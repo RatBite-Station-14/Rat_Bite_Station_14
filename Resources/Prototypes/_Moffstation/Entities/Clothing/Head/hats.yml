@@ -1,0 +1,105 @@
+# Captain
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatCaptainConductor
+  name: captain's supervisor cap
+  description: Make sure your passengers remembered their tickets.
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Clothing/Head/Hats/captainconductor.rsi
+  - type: Clothing
+    sprite: _Moffstation/Clothing/Head/Hats/captainconductor.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatCaptainTricorn
+  name: captain's tricorn
+  description: An elegant tricorn denoting a captain familiar with the tide of the universe
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Clothing/Head/Hats/captaintricorn.rsi
+  - type: Clothing
+    sprite: _Moffstation/Clothing/Head/Hats/captaintricorn.rsi
+
+#Clown
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatHarlequin
+  name: harlequin's hood
+  description: A hood adorned with bells to entertain an audience
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Clothing/Head/Hats/harlequin.rsi
+  - type: Clothing
+    sprite: _Moffstation/Clothing/Head/Hats/harlequin.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+      HeadTop : HEAD
+
+#Mime
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatPierrot
+  name: pierrot's cone
+  description: A cone for only the funniest of performers
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Clothing/Head/Hats/pierrot.rsi
+  - type: Clothing
+    sprite: _Moffstation/Clothing/Head/Hats/pierrot.rsi
+
+#Musician
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatRockstar
+  name: rockstar's wig
+  description: A wig forged in the fires of heavy metal rock. the label claims to be made of polyester.
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Clothing/Head/Hats/rockstar.rsi
+  - type: Clothing
+    sprite: _Moffstation/Clothing/Head/Hats/rockstar.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+      HeadTop : HEAD
+
+# Syndie
+- type: entity
+  parent: [ClothingHeadBase, BaseSyndicateContraband]
+  id: ClothingHeadHatBeretSyndie
+  name: syndicate beret
+  description: An intimidating red beret with an S sown onto the top. The insignia has a three headed snake engraved onto it
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Clothing/Head/Hats/syndieberet.rsi
+  - type: Clothing
+    sprite: _Moffstation/Clothing/Head/Hats/syndieberet.rsi
+  - type: Tag
+    tags:
+    - PetWearable
+    - CorgiWearable
+    - ClothMade
+    - Recyclable
+    - HamsterWearable
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadBase, BaseCentcommContraband]
+  id: ClothingHeadHatBeretCentcomm
+  name: centcomm beret
+  description: An impressive green beret with a gold trim around the base. The Gold appears to be well maintained & polished regularly
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Clothing/Head/Hats/centcom-beret.rsi
+  - type: Clothing
+    sprite: _Moffstation/Clothing/Head/Hats/centcom-beret.rsi
+  - type: Tag
+    tags:
+    - PetWearable
+    - CorgiWearable
+    - ClothMade
+    - Recyclable
+    - HamsterWearable
+    - WhitelistChameleon
