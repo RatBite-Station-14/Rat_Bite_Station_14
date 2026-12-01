@@ -71,6 +71,7 @@
   minLimit: 0
   loadouts:
   - RedsightOverseerLawHelm
+  - RedsightOverseerLawHelmAlt
   - RedsightOverseerCap
   - SecurityHelmet
   - SecurityHelmetAlt # Goobstation
