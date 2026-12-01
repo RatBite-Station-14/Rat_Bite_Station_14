@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingHeadHatHoodCulthood
+  id: ClothingHeadHatHoodCulthoodLarp
+  name: larp cult hood
+  description: No amount of fabric will restrain your L.A.R.P.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Hoods/larpcult.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Hoods/larpcult.rsi

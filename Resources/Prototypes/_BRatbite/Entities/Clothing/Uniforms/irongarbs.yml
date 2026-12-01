@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitIronGarb
+  name: iron garb
+  description: A horrible recreation of the armor of an old king.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/irongarbs.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/irongarbs.rsi
