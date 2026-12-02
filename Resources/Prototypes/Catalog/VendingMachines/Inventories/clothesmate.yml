@@ -59,6 +59,11 @@
     ClothingUniformJumpskirtCasualRed: 2
     ClothingUniformJumpsuitCasualGreen: 2
     ClothingUniformJumpskirtCasualGreen: 2
+    #Gang clothing // Ratbite
+    ClothingMaskBandanaGreen: 3
+    ClothingMaskBandanaPurple: 3
+    ClothingOuterCoatJacketLettermanGang2: 3
+    ClothingOuterCoatJacketLettermanGang1: 3
     # DO NOT ADD MORE, USE UNIFORM DYING
     ClothingShoesColorBlack: 8
     ClothingShoesColorBrown: 4

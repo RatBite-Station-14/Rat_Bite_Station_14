@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingUniformJumpsuitReporter
+  id: ClothingUniformJumpsuitBartenderAlt
+  name: bartender's uniform
+  description: For those who come back home shaken, but not stirred.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/BartenderAlt.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/BartenderAlt.rsi

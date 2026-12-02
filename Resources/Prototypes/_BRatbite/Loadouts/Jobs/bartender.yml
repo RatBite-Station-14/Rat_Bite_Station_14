@@ -1,0 +1,5 @@
+
+- type: loadout
+  id: BartenderAltSuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBartenderAlt
