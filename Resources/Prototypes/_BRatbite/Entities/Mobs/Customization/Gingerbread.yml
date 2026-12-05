@@ -20,6 +20,116 @@
             state: frostingcoveredface
 
 - type: marking
+  id: frostingcoveredhead
+  bodyPart: Head
+  markingCategory: Head
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredhead
+
+- type: marking
+  id: frostingcoveredchest
+  bodyPart: Chest
+  markingCategory: Chest
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredchest
+
+- type: marking
+  id: frostingcoveredgroin
+  bodyPart: Groin
+  markingCategory: Groin
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredgroin
+
+- type: marking
+  id: frostingcoveredarml
+  bodyPart: LArm
+  markingCategory: LeftArm
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredarml
+
+- type: marking
+  id: frostingcoveredarmr
+  bodyPart: RArm
+  markingCategory: RightArm
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredarmr
+
+- type: marking
+  id: frostingcoveredhandl
+  bodyPart: LHand
+  markingCategory: LeftHand
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredhandl
+
+- type: marking
+  id: frostingcoveredhandr
+  bodyPart: RHand
+  markingCategory: RightHand
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredhandr
+
+- type: marking
+  id: frostingcoveredlegl
+  bodyPart: LLeg
+  markingCategory: LeftLeg
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredlegl
+
+- type: marking
+  id: frostingcoveredlegr
+  bodyPart: RLeg
+  markingCategory: RightLeg
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredlegr
+
+- type: marking
+  id: frostingcoveredfootl
+  bodyPart: LFoot
+  markingCategory: LeftFoot
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredfootl
+
+- type: marking
+  id: frostingcoveredfootr
+  bodyPart: RFoot
+  markingCategory: RightFoot
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingcoveredfootr
+
+- type: marking
   id: catfrosting
   bodyPart: Face
   markingCategory: Face
@@ -63,6 +173,28 @@
   sprites:
           - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
             state: frostingneutral
+
+- type: marking
+  id: mouthless
+  bodyPart: Face
+  markingCategory: Face
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: mouthless
+
+- type: marking
+  id: eyeless
+  bodyPart: Face
+  markingCategory: Face
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: eyeless
 
 - type: marking
   id: frostingcyclops
@@ -114,6 +246,36 @@
   sprites:
           - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
             state: frostingbalding
+
+- type: marking
+  id: creamdollop
+  bodyPart: Hair
+  markingCategory: Hair
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: creamdollop
+
+- type: marking
+  id: creambeard
+  bodyPart: FacialHair
+  markingCategory: FacialHair
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: creambeard
+
+- type: marking
+  id: frostingbeard
+  bodyPart: FacialHair
+  markingCategory: FacialHair
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostingbeard
 
 - type: marking
   id: frostinglipstick
@@ -172,6 +334,72 @@
             state: frostingbowtie
 
 - type: marking
+  id: digilegl
+  bodyPart: LLeg
+  markingCategory: LeftLeg
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: digilegl
+
+- type: marking
+  id: digilegr
+  bodyPart: RLeg
+  markingCategory: RightLeg
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: digilegr
+
+- type: marking
+  id: pawl
+  bodyPart: LFoot
+  markingCategory: LeftFoot
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: pawl
+
+- type: marking
+  id: pawr
+  bodyPart: RFoot
+  markingCategory: RightFoot
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: pawr
+
+- type: marking
+  id: mothfootl
+  bodyPart: LFoot
+  markingCategory: LeftFoot
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: mothfootl
+
+- type: marking
+  id: mothfootr
+  bodyPart: RFoot
+  markingCategory: RightFoot
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: mothfootr
+
+- type: marking
   id: frostinglesschest
   bodyPart: Chest
   markingCategory: Chest
@@ -181,3 +409,149 @@
   sprites:
           - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
             state: frostinglesschest
+
+
+- type: marking
+  id: frostinglessgroin
+  bodyPart: Groin
+  markingCategory: Groin
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostinglessgroin
+
+- type: marking
+  id: frostinglessarml
+  bodyPart: LArm, LHand
+  markingCategory: LeftHand
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostinglessarml
+
+- type: marking
+  id: frostinglessarmr
+  bodyPart: RArm, RHand
+  markingCategory: RightHand
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostinglessarmr
+
+- type: marking
+  id: frostinglesslegs
+  bodyPart: RFoot
+  markingCategory: Legs
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: frostinglesslegs
+
+- type: marking
+  id: vulptail
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: vulptail
+
+- type: marking
+  id: cattail
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: cattail
+
+- type: marking
+  id: lizardtail
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+  - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+    state: lizardtail1
+  - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+    state: lizardtail2
+
+- type: marking
+  id: mothneck
+  bodyPart: TailBehindBackpack
+  markingCategory: Chest
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: mothneck
+
+- type: marking
+  id: mothtail
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Gingerbread]
+  layering:
+    mothbehind1: TailBehind
+    mothfront1: TailBehindBackpack
+    mothbehind2: TailBehind
+    mothfront2: TailBehindBackpack
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+  - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+    state: mothbehind1
+  - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+    state: mothfront1
+  - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+    state: mothbehind2
+  - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+    state: mothfront2
+
+- type: marking
+  id: vulpears
+  bodyPart: Head
+  markingCategory: HeadTop
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: vulpears
+
+- type: marking
+  id: catears
+  bodyPart: Head
+  markingCategory: HeadTop
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: catears
+
+- type: marking
+  id: mothears
+  bodyPart: Head
+  markingCategory: HeadTop
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: mothears
+
