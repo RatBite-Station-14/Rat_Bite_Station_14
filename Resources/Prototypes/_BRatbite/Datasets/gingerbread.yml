@@ -1,0 +1,12 @@
+- type: localizedDataset
+  id: NamesGingerbreadFirst
+  values:
+    prefix: names-gingerbread-first-dataset-
+    count: 105
+
+
+- type: localizedDataset
+  id: NamesGingerbreadLast
+  values:
+    prefix: names-gingerbread-last-dataset-
+    count: 55

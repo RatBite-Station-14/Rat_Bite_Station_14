@@ -12,7 +12,71 @@
             "directions": 4
         },
         {
+            "name": "frostinglessarmr",
+            "directions": 4
+        },
+        {
+            "name": "frostinglessarml",
+            "directions": 4
+        },
+        {
+            "name": "frostinglesschest",
+            "directions": 4
+        },
+        {
+            "name": "frostinglessgroin",
+            "directions": 4
+        },
+        {
+            "name": "frostinglesslegs",
+            "directions": 4
+        },
+        {
             "name": "frostingcoveredface",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredhead",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredarmr",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredarml",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredhandr",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredhandl",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredchest",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredgroin",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredlegr",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredlegl",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredfootr",
+            "directions": 4
+        },
+        {
+            "name": "frostingcoveredfootl",
             "directions": 4
         },
         {
@@ -40,6 +104,14 @@
             "directions": 4
         },
         {
+            "name": "mouthless",
+            "directions": 4
+        },
+        {
+            "name": "eyeless",
+            "directions": 4
+        },
+        {
             "name": "frostingcyclops",
             "directions": 4
         },
@@ -60,15 +132,95 @@
             "directions": 4
         },
         {
+            "name": "creamdollop",
+            "directions": 4
+        },
+        {
+            "name": "creambeard",
+            "directions": 4
+        },
+        {
+            "name": "frostingbeard",
+            "directions": 4
+        },
+        {
             "name": "gumdropbuttons",
             "directions": 4
         },
         {
-            "name": "frostinglesschest",
+            "name": "frostingbowtie",
             "directions": 4
         },
         {
-            "name": "frostingbowtie",
+            "name": "digilegl",
+            "directions": 4
+        },
+        {
+            "name": "digilegr",
+            "directions": 4
+        },
+        {
+            "name": "pawl",
+            "directions": 4
+        },
+        {
+            "name": "pawr",
+            "directions": 4
+        },
+        {
+            "name": "mothears",
+            "directions": 4
+        },
+        {
+            "name": "vulpears",
+            "directions": 4
+        },
+        {
+            "name": "catears",
+            "directions": 4
+        },
+        {
+            "name": "vulptail",
+            "directions": 4
+        },
+        {
+            "name": "lizardtail1",
+            "directions": 4
+        },
+        {
+            "name": "lizardtail2",
+            "directions": 4
+        },
+        {
+            "name": "cattail",
+            "directions": 4
+        },
+        {
+            "name": "mothneck",
+            "directions": 4
+        },
+        {
+            "name": "mothbehind1",
+            "directions": 4
+        },
+        {
+            "name": "mothfront1",
+            "directions": 4
+        },
+        {
+            "name": "mothbehind2",
+            "directions": 4
+        },
+        {
+            "name": "mothfront2",
+            "directions": 4
+        },
+        {
+            "name": "mothfootl",
+            "directions": 4
+        },
+        {
+            "name": "mothfootr",
             "directions": 4
         }
     ]
