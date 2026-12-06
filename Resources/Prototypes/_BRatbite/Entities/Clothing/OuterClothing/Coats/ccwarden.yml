@@ -1,0 +1,10 @@
+- type: entity
+  parent: [ ClothingOuterCoatWarden, BaseCentcommContraband ]
+  id: ClothingOuterCoatCCWarden
+  name: central command armored jacket
+  description: A sturdy jacket with a reinforced chestplate, worn by the most decorated of employees.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/OuterClothing/Coats/ccwarden.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/OuterClothing/Coats/ccwarden.rsi
