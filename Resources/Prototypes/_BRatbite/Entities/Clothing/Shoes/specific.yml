@@ -6,3 +6,51 @@
     sprite: _BRatBites/Clothing/Shoes/Specific/jester3.rsi
   - type: Clothing
     sprite: _BRatBites/Clothing/Shoes/Specific/jester3.rsi
+
+- type: entity
+  parent: [ ClothingShoesClown, BaseMinorContraband ]
+  id: ClothingShoesClownGaloshes
+  name: clown galoshes
+  suffix: No-slip
+  components:
+  - type: NoSlip
+
+- type: entity
+  parent: [ ClothingShoesClownBanana, BaseMinorContraband ]
+  id: ClothingShoesClownBananaGaloshes
+  name: clown galoshes
+  suffix: No-slip
+  components:
+  - type: NoSlip
+
+- type: entity
+  parent: [ ClothingShoesBling, BaseMinorContraband ]
+  id: ClothingShoesBlingGaloshes
+  name: clown galoshes
+  suffix: No-slip
+  components:
+  - type: NoSlip
+
+- type: entity
+  parent: [ ClothingShoesJester, BaseMinorContraband ]
+  id: ClothingShoesJesterGaloshes
+  name: clown galoshes
+  suffix: No-slip
+  components:
+  - type: NoSlip
+
+- type: entity
+  parent: [ ClothingShoesJesterAltAlt, BaseMinorContraband ]
+  id: ClothingShoesJesterAltAltGaloshes
+  name: clown galoshes
+  suffix: No-slip
+  components:
+  - type: NoSlip
+
+- type: entity
+  parent: [ ClothingShoesClownLarge, BaseMinorContraband ]
+  id: ClothingShoesClownLargeGaloshes
+  name: clown galoshes
+  suffix: No-slip
+  components:
+  - type: NoSlip
