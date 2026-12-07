@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingHeadHatJester
+  id: ClothingHeadHatBellhop
+  name: bellhop hat
+  description: For those who excel in service.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Hats/Bellhop.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Hats/Bellhop.rsi

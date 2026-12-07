@@ -1,5 +1,5 @@
 - type: entity
-  parent: [ ClothingOuterCoatWarden, BaseCentcommContraband ]
+  parent: [ ClothingBlueshieldArmoredJacket, BaseCentcommContraband ]
   id: ClothingOuterCoatCCWarden
   name: central command armored jacket
   description: A sturdy jacket with a reinforced chestplate, worn by the most decorated of employees.
