@@ -1,6 +1,7 @@
 using System.Linq;
 using Content.Goobstation.Common.Grab;
 using Content.Goobstation.Common.MartialArts;
+using Content.Shared._BRatbite.Traits;
 using Content.Shared._White.Grab;
 using Content.Shared.Alert;
 using Content.Shared.CombatMode;
@@ -267,6 +268,11 @@ public sealed partial class GrabIntentSystem
             RaiseLocalEvent(pullerUid, ev);
             newStage = ev.Stage;
         }
+
+        if (HasComp<InstantChokeholdOnStaminaCritComponent>(pullerUid)
+            && TryComp<StaminaComponent>(pullable.Owner, out var stamina)
+            && stamina.Critical)
+            newStage = GrabStage.Suffocate;
 
         if (grabStageOverride != null)
             newStage = grabStageOverride.Value;

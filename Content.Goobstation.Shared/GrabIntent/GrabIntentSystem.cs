@@ -1,6 +1,7 @@
 using System.Linq;
 using System.Numerics;
 using Content.Goobstation.Common.Grab;
+using Content.Shared._BRatbite.Traits;
 using Content.Shared._EinsteinEngines.Contests;
 using Content.Shared._White.Grab;
 using Content.Shared.ActionBlocker;
@@ -143,7 +144,8 @@ public sealed partial class GrabIntentSystem : EntitySystem
 
     public bool CanGrab(EntityUid puller, EntityUid pullable)
     {
-        return !HasComp<PacifiedComponent>(puller) && HasComp<MobStateComponent>(pullable);
+        return (!HasComp<PacifiedComponent>(puller) || HasComp<PacifismAllowedGrabComponent>(puller))
+            && HasComp<MobStateComponent>(pullable);
     }
 
     public void ThrowGrabbedEntity(Entity<PullerComponent?, GrabIntentComponent?, PhysicsComponent?> ent, Vector2 dir)
