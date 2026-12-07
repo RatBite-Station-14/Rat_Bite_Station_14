@@ -13,3 +13,6 @@
     storedSprite:
       state: foam_storage
       sprite: Objects/Weapons/Melee/cutlass.rsi
+  - type: MeleeWeapon
+    soundHit:
+      collection: WeakHit

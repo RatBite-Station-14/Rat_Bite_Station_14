@@ -27,8 +27,9 @@
     - type: SleepEmitSound
       snore: /Audio/Voice/Misc/silly_snore.ogg
       interval: 10
+    - type: Clown # see clown uplink pr
   - !type:AddImplantSpecial
-    implants: [ SadTromboneImplant ]
+    implants: [ SadTromboneImplant, ClownUplinkImplant ]
 
 - type: startingGear
   id: ClownGear
