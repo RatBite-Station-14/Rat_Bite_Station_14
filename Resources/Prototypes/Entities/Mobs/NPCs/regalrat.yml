@@ -112,6 +112,12 @@
   - type: MobsterAccent
   - type: Speech
     speechVerb: SmallMob
+    allowedEmotes: ['Squeak']
+  - type: Vocal
+    sounds:
+      Male: MaleRodentia
+      Female: FemaleRodentia
+      Unsexed: MaleRodentia
   - type: LanguageKnowledge # Einstein Engines - Languages
     speaks:
     - TauCetiBasic
