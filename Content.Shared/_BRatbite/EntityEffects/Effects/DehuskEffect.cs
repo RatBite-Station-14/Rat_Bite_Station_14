@@ -20,7 +20,7 @@ public sealed partial class DehuskEffect : EntityEffectBase<DehuskEffect>
             entity.Comp.Dehusked = true;
             RemComp<UnrevivableComponent>(entity.Owner);
             RemComp<AbsorbedComponent>(entity.Owner);
-            _popup.PopupPredicted(Loc.GetString("dehusk-effect-popup"), entity.Owner);
+            _popup.PopupPredicted(Loc.GetString("dehusk-effect-popup"), entity.Owner, null);
 
             Dirty(entity);
         }
