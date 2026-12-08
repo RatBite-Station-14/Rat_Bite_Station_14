@@ -466,7 +466,7 @@ public sealed partial class ChangelingSystem : SharedChangelingSystem
         var target = action.Target;
 
         // can't sting a dried out husk
-        if (TryComp<AbsorbedComponent>(target, out absorbed) && !absorbed.Dehusked) // Account for dehusking
+        if (TryComp<AbsorbedComponent>(target, out var absorbed) && !absorbed.Dehusked) // Account for dehusking
         {
             _popup.PopupEntity(Loc.GetString("changeling-sting-fail-hollow"), uid, uid);
             return false;
@@ -711,7 +711,7 @@ public sealed partial class ChangelingSystem : SharedChangelingSystem
 
     public bool TryTransform(EntityUid target, ChangelingIdentityComponent comp, bool sting = false, bool persistentDna = false)
     {
-        if (TryComp<AbsorbedComponent>(target, out absorbed) && !absorbed.Dehusked)
+        if (TryComp<AbsorbedComponent>(target, out var absorbed) && !absorbed.Dehusked)
         {
             _popup.PopupEntity(Loc.GetString("changeling-transform-fail-absorbed"), target, target);
             return false;
