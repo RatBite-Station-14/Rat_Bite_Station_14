@@ -212,7 +212,7 @@ public sealed class SharedKitchenSpikeSystem : EntitySystem
             _popupSystem.PopupEntity(Loc.GetString("comp-kitchen-spike-deny-changeling", ("victim", Identity.Entity(args.Dragged, EntityManager)), ("this", args.User)), args.Dragged, args.User);
             return ;
         }
-        if (TryComp<AbsorbedComponent>(args.Dragged, out var absorbed) && !absorbed.Dehusked)
+        if (TryComp<AbsorbedComponent>(args.Dragged, out var absorbed) && !absorbed.Dehusked) // RB: Account for dehusking
         {
             _popupSystem.PopupEntity(Loc.GetString("comp-kitchen-spike-deny-absorbed", ("victim", Identity.Entity(args.Dragged, EntityManager)), ("this", args.User)), args.Dragged, args.User);
             return;
