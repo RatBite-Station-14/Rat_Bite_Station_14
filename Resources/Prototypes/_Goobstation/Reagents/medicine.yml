@@ -972,7 +972,7 @@
         - !type:HasComponentOnEquipmentCondition
           components:
           - type: PressureProtection # can't get through this to reach the bodyparts!
-            inverted: true
+          inverted: true
   metabolisms:
     Medicine:
       effects:
