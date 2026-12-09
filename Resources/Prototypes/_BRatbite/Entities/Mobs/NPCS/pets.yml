@@ -1,0 +1,81 @@
+- type: entity
+  name: Reginald
+  parent: [SimpleMobBase, StripableInventoryBase]
+  id: MobReginald
+  description: The seal of approval.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    sprite: _BRatBites/Mobs/Pets/reginald.rsi
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: reginald
+  - type: Physics
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 50
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: Inventory
+    speciesId: dog
+    templateId: pet
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: reginald
+      Critical:
+        Base: reginald_dead
+      Dead:
+        Base: reginald_dead
+  - type: Butcherable
+    spawned:
+    - id: FoodMeat
+      amount: 3
+  - type: WaddleAnimation
+    RunAnimationLengthMultipler: 0.4
+    TumbleIntensity: 5
+  - type: LanguageKnowledge # Einstein Engines - Language
+    speaks:
+    - Dog
+    understands:
+    - Dog
+    - TauCetiBasic
+  - type: InteractionPopup
+    successChance: 0.7
+    interactSuccessString: petting-success-dog
+    interactFailureString: petting-failure-generic
+    interactSuccessSpawn: EffectHearts
+    interactSuccessSound:
+      path: /Audio/_BRatbite/Animals/seal.ogg
+  - type: Grammar
+    attributes:
+      proper: true
+      gender: male
+  - type: Tag
+    tags:
+    - CannotSuicide
+    - VimPilot
+  - type: Speech
+    speechVerb: Canine
+    speechSounds: Dog
+  - type: MessyDrinker
+
+- type: entity
+  parent: MarkerBase
+  id: SpawnMobReginald
+  name: Reginald Spawner
+  suffix: Janitor Pet
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+    - MobReginald
