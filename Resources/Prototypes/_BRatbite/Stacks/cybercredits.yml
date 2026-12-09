@@ -1,0 +1,5 @@
+- type: stack
+  id: Cybercredit
+  name: stack-cybercredit
+  icon: { sprite: /Textures/Objects/Economy/cash.rsi, state: cash }
+  spawn: Cybercredit

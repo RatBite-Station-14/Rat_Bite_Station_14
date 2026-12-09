@@ -1,0 +1,41 @@
+- type: entity
+  parent: BaseComputer
+  id: ComputerCybercreditTerminal
+  name: cybercredit terminal
+  components:
+  - type: Computer
+    board: CybercreditTerminalCircuitboard
+  - type: Sprite
+    layers:
+    - map: ["computerLayerBody"]
+      state: computer
+    - map: ["computerLayerKeyboard"]
+      state: generic_keyboard
+    - map: ["computerLayerScreen"]
+      state: request
+    - map: ["computerLayerKeys"]
+      state: generic_keys
+    - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+      state: generic_panel_open
+  - type: CybercreditTerminal
+  - type: ActivatableUI
+    key: enum.CybercreditTerminalUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.CybercreditTerminalUiKey.Key:
+        type: CybercreditTerminalBoundUserInterface
+      enum.WiresUiKey.Key:
+        type: WiresBoundUserInterface
+  - type: PointLight
+    color: "#b89f25"
+
+- type: entity
+  parent: BaseComputerCircuitboard
+  id: CybercreditTerminalCircuitboard
+  name: cybercredit terminal board
+  description: A computer printed circuit board for a cybercredit terminal.
+  components:
+  - type: Sprite
+    state: cpu_supply
+  - type: ComputerBoard
+    prototype: ComputerCybercreditTerminal

@@ -32,4 +32,19 @@ public sealed partial class RatbiteCVars
     public static readonly CVarDef<float> PointerScale = CVarDef.Create("accessibility.pointer_scale", 1f, CVar.CLIENTONLY | CVar.ARCHIVE);
 
     public static readonly CVarDef<bool> PointerOutline = CVarDef.Create("accessibility.pointer_outline", false, CVar.CLIENTONLY | CVar.ARCHIVE);
+
+    public static readonly CVarDef<bool> CybercreditsEnabled =
+        CVarDef.Create("cybercredits.enabled", false, CVar.SERVER | CVar.REPLICATED);
+
+    public static readonly CVarDef<int> CybercreditsBalanceMin =
+        CVarDef.Create("cybercredits.balance_min", -100000, CVar.SERVER | CVar.REPLICATED);
+
+    public static readonly CVarDef<int> CybercreditsBalanceMax =
+        CVarDef.Create("cybercredits.balance_max", 100000, CVar.SERVER | CVar.REPLICATED);
+
+    public static readonly CVarDef<int> CybercreditsRoundCap =
+        CVarDef.Create("cybercredits.round_cap", 1000, CVar.SERVER | CVar.REPLICATED);
+
+    public static readonly CVarDef<float> CybercreditsDepositFee =
+        CVarDef.Create("cybercredits.deposit_fee", 0.9f, CVar.SERVER | CVar.REPLICATED);
 }
