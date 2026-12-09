@@ -140,6 +140,19 @@
     - type: Loadout
       prototypes: [ BotanistReinforcement ]
 
+- type: entity
+  parent: BaseReinforcementBeacon
+  id: ReinforcementBeaconJanitor
+  suffix: Janitor
+  components:
+  - type: DelayedGhostRole
+    job: Bartender
+    name: ghost-role-information-reinforcement-janitor-name
+  - type: GhostCharacterSpawner
+    components:
+    - type: Loadout
+      prototypes: [ BartenderReinforcement ]
+
 # Engi
 
 - type: entity

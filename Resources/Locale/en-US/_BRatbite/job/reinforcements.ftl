@@ -6,6 +6,7 @@ ghost-role-information-reinforcement-specialist-sec-name = Security reinforcemen
 ghost-role-information-reinforcement-bartender-name = Bartender reinforcement
 ghost-role-information-reinforcement-chef-name = Chef reinforcement
 ghost-role-information-reinforcement-botanist-name = Botanist reinforcement
+ghost-role-information-reinforcement-janitor-name = Janitor reinforcement
 ghost-role-information-reinforcement-engi-name = Engineer reinforcement
 ghost-role-information-reinforcement-atmos-name = Atmospheric technician reinforcement
 ghost-role-information-reinforcement-sci-name = Scientist reinforcement
