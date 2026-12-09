@@ -1,0 +1,15 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc 'cybercredit-terminal-title'}"
+                      MinSize="320 180">
+    <BoxContainer Orientation="Vertical" Margin="10">
+        <Label Name="BalanceLabel" />
+        <Label Name="CapLabel" />
+        <Label Name="FeeLabel" />
+        <controls:HLine Color="#404040" Thickness="2" Margin="0 5" />
+        <BoxContainer Orientation="Horizontal">
+            <LineEdit Name="AmountEdit" HorizontalExpand="True" PlaceHolder="{Loc 'cybercredit-terminal-amount'}" />
+            <Button Name="WithdrawButton" Text="{Loc 'cybercredit-terminal-withdraw'}" Margin="5 0 0 0" />
+        </BoxContainer>
+    </BoxContainer>
+</controls:FancyWindow>

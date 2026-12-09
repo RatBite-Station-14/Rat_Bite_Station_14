@@ -1,0 +1,11 @@
+<BoxContainer xmlns="https://spacestation14.io"
+              Orientation="Vertical"
+              HorizontalAlignment="Center"
+              Margin="0 5 0 0">
+    <Label Name="BalanceLabel" HorizontalAlignment="Center" />
+    <BoxContainer Orientation="Horizontal" HorizontalAlignment="Center">
+        <Button Name="MinusButton" Text="-" MinWidth="30" />
+        <LineEdit Name="AmountEdit" MinWidth="80" />
+        <Button Name="PlusButton" Text="+" MinWidth="30" />
+    </BoxContainer>
+</BoxContainer>

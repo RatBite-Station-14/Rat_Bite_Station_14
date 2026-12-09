@@ -2098,6 +2098,48 @@ INSERT INTO player_round (players_id, rounds_id) VALUES ({players[player]}, {id}
 
         #endregion
 
+        // Ratbite start - Cybercredits
+        #region Cybercredits
+
+        public async Task<int> GetCybercredits(NetUserId userId)
+        {
+            await using var db = await GetDb();
+
+            return await db.DbContext.Player
+                .Where(dbPlayer => dbPlayer.UserId == userId)
+                .Select(dbPlayer => dbPlayer.Cybercredits)
+                .SingleOrDefaultAsync();
+        }
+
+        public async Task<int?> SetCybercredits(NetUserId userId, int balance)
+        {
+            await using var db = await GetDb();
+
+            var dbPlayer = await db.DbContext.Player.Where(dbPlayer => dbPlayer.UserId == userId).SingleOrDefaultAsync();
+            if (dbPlayer == null)
+                return null;
+
+            dbPlayer.Cybercredits = balance;
+            await db.DbContext.SaveChangesAsync();
+            return dbPlayer.Cybercredits;
+        }
+
+        public async Task<int?> ModifyCybercredits(NetUserId userId, int delta, int min, int max)
+        {
+            await using var db = await GetDb();
+
+            var dbPlayer = await db.DbContext.Player.Where(dbPlayer => dbPlayer.UserId == userId).SingleOrDefaultAsync();
+            if (dbPlayer == null)
+                return null;
+
+            dbPlayer.Cybercredits = (int) Math.Clamp((long) dbPlayer.Cybercredits + delta, min, max);
+            await db.DbContext.SaveChangesAsync();
+            return dbPlayer.Cybercredits;
+        }
+
+        #endregion
+        // Ratbite end
+
 
         #region Goob Polls
 
