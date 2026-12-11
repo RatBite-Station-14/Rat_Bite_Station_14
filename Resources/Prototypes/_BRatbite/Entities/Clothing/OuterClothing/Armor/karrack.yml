@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingOuterArmorBasic
+  id: ClothingOuterArmorBasicKSC
+  name: KSC armor vest
+  description: A job standard armored vest for KSC emloyees.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/OuterClothing/Armor/KSCVest.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/OuterClothing/Armor/KSCVest.rsi

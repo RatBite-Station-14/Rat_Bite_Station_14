@@ -1,0 +1,29 @@
+- type: entity
+  parent: [ClothingHeadHelmetArmoredBase, BaseSecurityContraband]
+  id: ClothingHeadHelmetKSC
+  name: KSC security helmet
+  description: Standard security gear for KSC employees.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Helmets/KSCHelmet.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Helmets/KSCHelmet.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+    - SecurityHelmet
+
+- type: entity
+  parent: [ClothingHeadHelmetArmoredBase, BaseSecurityContraband]
+  id: ClothingHeadHelmetKSCAlt
+  name: KSC security helmet
+  description: Standard security gear for KSC employees.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Helmets/KSCHelmetAlt.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Helmets/KSCHelmetAlt.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+    - SecurityHelmet
