@@ -1,0 +1,4 @@
+- type: loadout
+  id: ReporterJumpsuitAlt
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitReporterAlt

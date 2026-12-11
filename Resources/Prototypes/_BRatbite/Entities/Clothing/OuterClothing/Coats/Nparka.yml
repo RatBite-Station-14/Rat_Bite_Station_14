@@ -1,0 +1,17 @@
+- type: entity
+  parent: [ClothingOuterWinterCoat, AllowSuitStorageClothing]
+  id: ClothingOuterCoatNParka
+  name: N Parka
+  suffix: Nep
+  description: A white parka with a purple N. It smells of pudding.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/OuterClothing/Coats/NParka.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/OuterClothing/Coats/NParka.rsi
+  - type: Tag
+    tags:
+    - ClothMade
+    - Recyclable
+    - WinterCoat # Goobstation
+    - WhitelistChameleon

@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingUniformJumpsuitReporter
+  id: ClothingUniformJumpsuitBellhop
+  name: bellhop uniform
+  description: A fresh uniform for those in the hospitality industry.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/Bellhop.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/Bellhop.rsi

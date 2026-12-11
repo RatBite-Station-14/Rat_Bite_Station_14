@@ -1,0 +1,21 @@
+- type: entity
+  parent: [ClothingUniformBase, BaseSecurityContraband]
+  id: ClothingUniformJumpsuitKarrackAgent
+  name: KSC agent jumpsuit
+  description: A standard issued jumpsuit for KSC agents.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/KSCAgent.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/KSCAgent.rsi
+
+- type: entity
+  parent: [ClothingUniformBase, BaseSecurityContraband]
+  id: ClothingUniformJumpsuitKarrackCadet
+  name: KSC cadet jumpsuit
+  description: A standard issued jumpsuit for KSC cadets.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/KSCCadet.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/KSCCadet.rsi
