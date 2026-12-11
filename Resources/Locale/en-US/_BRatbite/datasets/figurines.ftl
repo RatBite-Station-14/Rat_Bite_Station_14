@@ -23,6 +23,22 @@ plushies-batch-8 = Oh twatting hell
 plushies-batch-9 = Why do we have to call ERT for this one fucking Heretic I swear to fuck
 plushies-batch-10 = I'm watching you.
 
+plushies-danbongos-1 = ZZZ-Zzzz-ZZzzz-hngGGggh- I'M AWAKE I'M AWAKE
+plushies-danbongos-2 = Good Lord, they're just killing each other! Again!
+plushies-danbongos-3 = I'll clear your permas for your Yoke of Mind and Life... cmoooon.
+plushies-danbongos-4 = Would you sell your soul to be evil? I figured as much...
+plushies-danbongos-5 = What do you mean security is already dead?
+plushies-danbongos-6 = BARKBARKBARKBARKBARK
+plushies-danbongos-7 = No I am NOT Cash Houser!
+plushies-danbongos-8 = No no no, the visitors TOTALLY wont shuttle ram this time..
+plushies-danbongos-9 = Womp Womp
+plushies-danbongos-10 = CentComm ain't gonna believe this one
+plushies-danbongos-11 = Bingo Bongo
+plushies-danbongos-12 = You should be shot
+plushies-danbongos-13 = Never in my twelve years of Central Command...
+plushies-danbongos-14 = That blue lizard still owes me a beer...
+
+
 plushies-sleeperbot-1 = Clanker? I hardly know 'er!
 plushies-sleeperbot-2 = Whole station mad.
 plushies-sleeperbot-3 = THIS IS FOR CLANK NATION!!
