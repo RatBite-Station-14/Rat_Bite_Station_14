@@ -40,7 +40,7 @@
   - type: FireProtection
     reduction: 0.1
   - type: FaceHuggerBlocker
-    
+
 - type: entity
   parent: ClothingHeadHatHoodHeretic
   id: ClothingHeadHatHoodHereticVoid
@@ -50,6 +50,9 @@
     state: icon
   - type: Clothing
     sprite: _Goobstation/Heretic/Clothing/Head/void_hood.rsi
+  - type: PressureProtection # Ratbite: Void heretic pressure resist
+    highPressureMultiplier: 0.6
+    lowPressureMultiplier: 1000
 
 - type: entity
   parent: ClothingHeadHatHoodHeretic
