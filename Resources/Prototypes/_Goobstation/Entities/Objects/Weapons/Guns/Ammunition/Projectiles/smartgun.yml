@@ -20,3 +20,60 @@
       shader: unshaded
   - type: HomingProjectile
     homingSpeed: 540
+
+# Ratbite Incen/Uranium Smart Ammo
+
+- type: entity
+  id: BulletSmart
+  name: bullet (.160 smart incendiary)
+  parent: BaseBulletIncendiary
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 4 # Ratbite balance
+        Heat: 4
+  - type: Sprite
+    sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/smartgun.rsi
+    layers:
+    - state: smartgun
+      shader: unshaded
+  - type: HomingProjectile
+    homingSpeed: 540
+
+- type: entity
+  id: BulletSmart
+  name: bullet (.160 smart uranium)
+  parent: BaseBulletUranium
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Radiation: 2 #Ratbite balance
+        Piercing: 10 #Ratbite balance
+      armorPenetration: 0.20 # Ratbite - Uranium ammo rework
+  - type: Sprite
+    sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/smartgun.rsi
+    layers:
+    - state: smartgun
+      shader: unshaded
+  - type: HomingProjectile
+    homingSpeed: 540
+  # <Ratbite> - uranium rounds arent INSTANT radiation (ignoring the fact that DU is significantly less radioactive than natural uranium..), duh.
+  - type: RefillableSolution
+    solution: ammo
+  - type: DrainableSolution
+    solution: ammo
+  - type: SolutionInjectOnProjectileHit
+    transferAmount: 2
+    solution: ammo
+  - type: InjectableSolution
+    solution: ammo
+  - type: SolutionContainerManager
+    solutions:
+      ammo:
+        reagents:
+        - ReagentId: DepletedUranium
+          Quantity: 0.8
