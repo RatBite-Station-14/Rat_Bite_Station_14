@@ -42,7 +42,7 @@
   parent: CartridgeSmart
   id: CartridgeSmartUranium
   name: cartridge (.160 smart uranium)
-  description: A .160 smart incendiary bullet with a small charge of booster propellant at the bottom and firey payload to set targets ablaze.
+  description: A .160 smart uranium bullet with a small charge of booster propellant at the bottom tipped with depleted uranium.
   components:
   - type: CartridgeAmmo
     proto: BulletSmartIncendiary
