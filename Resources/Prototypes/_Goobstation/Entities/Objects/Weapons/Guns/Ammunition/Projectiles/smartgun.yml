@@ -24,7 +24,7 @@
 # Ratbite Incen/Uranium Smart Ammo
 
 - type: entity
-  id: BulletSmart
+  id: BulletSmartIncendiary
   name: bullet (.160 smart incendiary)
   parent: BaseBulletIncendiary
   categories: [ HideSpawnMenu ]
@@ -37,13 +37,13 @@
   - type: Sprite
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/smartgun.rsi
     layers:
-    - state: smartgun
+    - state: smartgun-incendiary
       shader: unshaded
   - type: HomingProjectile
     homingSpeed: 540
 
 - type: entity
-  id: BulletSmart
+  id: BulletSmartUranium
   name: bullet (.160 smart uranium)
   parent: BaseBulletUranium
   categories: [ HideSpawnMenu ]
@@ -57,7 +57,7 @@
   - type: Sprite
     sprite: _Goobstation/Objects/Weapons/Guns/Projectiles/smartgun.rsi
     layers:
-    - state: smartgun
+    - state: smartgun-uranium
       shader: unshaded
   - type: HomingProjectile
     homingSpeed: 540

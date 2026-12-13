@@ -22,3 +22,33 @@
   - type: SpentAmmoVisuals
   - type: StaticPrice
     price: 20
+
+- type: entity
+  parent: CartridgeSmart
+  id: CartridgeSmartIncendiary
+  name: cartridge (.160 smart incendiary)
+  description: A .160 smart incendiary bullet with a small charge of booster propellant at the bottom and firey payload to set targets ablaze.
+  components:
+  - type: CartridgeAmmo
+    proto: BulletSmartIncendiary
+  - type: Sprite
+    layers:
+      - state: base-incendiary
+        map: [ "enum.AmmoVisualLayers.Base" ]
+  - type: SpentAmmoVisuals
+    state: "base-incendiary"
+
+- type: entity
+  parent: CartridgeSmart
+  id: CartridgeSmartUranium
+  name: cartridge (.160 smart uranium)
+  description: A .160 smart incendiary bullet with a small charge of booster propellant at the bottom and firey payload to set targets ablaze.
+  components:
+  - type: CartridgeAmmo
+    proto: BulletSmartIncendiary
+  - type: Sprite
+    layers:
+      - state: base-uranium
+        map: [ "enum.AmmoVisualLayers.Base" ]
+  - type: SpentAmmoVisuals
+    state: "base-uranium"

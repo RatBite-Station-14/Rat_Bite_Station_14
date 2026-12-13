@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/80ab61c8c7741e1d95e5f168357a9e6e61b38f2c",
+  "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/80ab61c8c7741e1d95e5f168357a9e6e61b38f2c, incen and uranium variants by FustlingBungus (Discord)",
   "size": {
     "x": 32,
     "y": 32
@@ -12,6 +12,18 @@
     },
     {
       "name": "base-spent"
+    },
+    {
+      "name": "base-incendiary"
+    },
+    {
+      "name": "base-incendiary-spent"
+    },
+    {
+      "name": "base-uranium"
+    },
+    {
+      "name": "base-uranium-spent"
     }
   ]
 }
