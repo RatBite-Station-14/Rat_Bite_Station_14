@@ -23,6 +23,8 @@
   - type: StaticPrice
     price: 20
 
+# Ratbite Smartgun Incen/Uranium ammo
+
 - type: entity
   parent: CartridgeSmart
   id: CartridgeSmartIncendiary
