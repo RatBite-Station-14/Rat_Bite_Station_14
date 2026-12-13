@@ -39,6 +39,7 @@
   components:
     - type: Lightning
       canArc: true
+    - type: EventHorizonIgnore
 
 - type: entity
   name: spooky lightning
