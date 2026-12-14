@@ -1,7 +1,7 @@
 - type: gameMap
   id: Shoukou
   mapName: 'Shōkō'
-  mapPath: /Maps/_DV/shoukou.yml
+  mapPath: /Maps/_BRatbite/Ratbite_Supported/shoukou.yml
   minPlayers: 0
   maxPlayers: 40
   stations:
@@ -54,7 +54,7 @@
             Warden: [ 1, 1 ]
             SecurityCadet: [ 1, 3 ]
             Brigmedic: [ 1, 1 ]
-           # Prisoner: [ 2, 2 ] # nuh uh.
+            Prisoner: [ 2, 2 ] # ratbite
           #Science
             ResearchDirector: [ 1, 1 ]
             Scientist: [ 2, 4 ]
@@ -64,7 +64,6 @@
           #Logistics
             Quartermaster: [ 1, 1 ]
             SalvageSpecialist: [ 2, 2 ]
-            ShaftMiner: [ 2, 2 ]
             CargoTechnician: [ 2, 3 ]
           # Silicon
             StationAi: [ 1, 1 ]
