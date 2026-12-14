@@ -8,6 +8,10 @@
   name: "allulalo body part"
   abstract: true
   components:
+  - type: Icon # Shitmed Change
+    sprite: _Impstation/Mobs/Species/Allulalo/parts.rsi
+  - type: BodyPart # Shitmed Change
+    species: Allulalo
   - type: Extractable
     juiceSolution:
       reagents:
