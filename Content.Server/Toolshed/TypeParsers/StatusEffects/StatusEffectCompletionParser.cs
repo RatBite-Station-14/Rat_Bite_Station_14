@@ -9,8 +9,10 @@ namespace Content.Server.Toolshed.TypeParsers.StatusEffects;
 
 public sealed class StatusEffectCompletionParser : CustomCompletionParser<EntProtoId>
 {
+    [Dependency] private readonly IEntitySystemManager _sysMan = default!;
     public override CompletionResult? TryAutocomplete(ParserContext ctx, CommandArgument? arg)
     {
-        return CompletionResult.FromHintOptions(StatusEffectsSystem.StatusEffectPrototypes, GetArgHint(arg));
+        var effects = _sysMan.GetEntitySystem<StatusEffectsSystem>();
+        return CompletionResult.FromHintOptions(effects.StatusEffectPrototypes, GetArgHint(arg));
     }
 }
