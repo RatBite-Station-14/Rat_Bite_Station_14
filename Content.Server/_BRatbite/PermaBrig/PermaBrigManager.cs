@@ -416,7 +416,7 @@ namespace Content.Server._BRatbite.PermaBrig
         /// <returns>The players PPpoint total.</returns>
         public int GetPPpoints(NetUserId userId)
         {
-            return Task.Run(() => GetPPpoints(userId)).GetAwaiter().GetResult();
+            return Task.Run(() => GetPPpointsAsync(userId)).GetAwaiter().GetResult();
         }
 
         #region INTERNAL/ASYNC
