@@ -66,6 +66,36 @@
           description: thunderdome-desc-mosin
           category: thunderdome-category-snipers
           sprite: WeaponSniperMosin
+        - gear: ThunderdomeMusket
+          name: thunderdome-loadout-musket
+          description: thunderdome-desc-musket
+          category: thunderdome-category-snipers
+          sprite: Musket
+        - gear: ThunderdomePieCannon
+          name: thunderdome-loadout-piecannon
+          description: thunderdome-desc-piecannon
+          category: thunderdome-category-silly
+          sprite: LauncherCreamPieRegenerating
+        - gear: ThunderdomeCorporateJudo
+          name: thunderdome-loadout-cjudo
+          description: thunderdome-desc-cjudo
+          category: thunderdome-category-melee
+          sprite: ClothingBeltCorporateJudo
+        - gear: ThunderdomeCorporateJudo
+          name: thunderdome-loadout-cqc
+          description: thunderdome-desc-cqc
+          category: thunderdome-category-melee
+          sprite: CQCManual
+        - gear: ThunderdomeEchoKatana
+          name: thunderdome-loadout-ekatana
+          description: thunderdome-desc-ekatana
+          category: thunderdome-category-melee
+          sprite: EchoKatana
+        - gear: ThunderdomeDualetta
+          name: thunderdome-loadout-dualetta
+          description: thunderdome-desc-dualetta
+          category: thunderdome-category-revolvers
+          sprite: WeaponPistolDualetta
     - type: LoadMapRule
       mapPath: /Maps/_Goobstation/Nonstations/dm01-entryway.yml
     - type: RuleGrids

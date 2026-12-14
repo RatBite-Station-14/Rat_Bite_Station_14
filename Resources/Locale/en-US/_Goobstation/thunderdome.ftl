@@ -12,9 +12,10 @@ thunderdome-loadout-confirm = Enter Arena
 thunderdome-category-shotguns = Shotguns
 thunderdome-category-smgs = SMGs
 thunderdome-category-rifles = Rifles
-thunderdome-category-revolvers = Revolvers
+thunderdome-category-revolvers = Revolvers/Pistols
 thunderdome-category-snipers = Snipers
 thunderdome-category-melee = Melee
+thunderdome-category-silly = Silly
 
 # Weapon names
 thunderdome-loadout-shotgun = Kammerer
@@ -29,6 +30,13 @@ thunderdome-loadout-hristov = Hristov
 thunderdome-loadout-esword = Energy Sword
 thunderdome-loadout-capo = Capoeira
 thunderdome-loadout-mosin = Kardashev-Mosin
+thunderdome-loadout-musket = Musket
+thunderdome-loadout-piecannon = Pie Cannon
+thunderdome-loadout-cjudo = Corporate Judo
+thunderdome-loadout-cqc = Close Quarters Combat
+thunderdome-loadout-ekatana = Echo Katana
+thunderdome-loadout-dualetta = Dualetta
+thunderdome-loadout-atreides = Atreides
 
 # Weapon descriptions (tooltips)
 thunderdome-desc-shotgun = Pump shotgun + 1 box buckshot, 1 box slugs
@@ -43,6 +51,13 @@ thunderdome-desc-hristov = Anti-materiel sniper + 2 spare magazines
 thunderdome-desc-esword = Energy sword + 2 hyperzine injectors
 thunderdome-desc-capo = Capoeira manual + 2 injector pens
 thunderdome-desc-mosin = Kardashev-Mosin + 2 spare magazines + ushanka + a vodka
+thunderdome-desc-musket = Musket + 2 boxes of ammo
+thunderdome-desc-piecannon = Pie cannon + clowning supplies
+thunderdome-desc-cjudo = Corporate Judo belt + 2 injector pens
+thunderdome-desc-CQC = CQC manual + 2 injector pens
+thunderdome-desc-ekatana = Echo Katana + 2 injector pens
+thunderdome-desc-dualetta = 2 Dualetta pistols + 2 spare magazines
+thunderdome-desc-atreides = Atreides + 2 spare magazines
 
 # Kill streak announcements
 thunderdome-streak-3 = {$player} is on a Killing Spree!
