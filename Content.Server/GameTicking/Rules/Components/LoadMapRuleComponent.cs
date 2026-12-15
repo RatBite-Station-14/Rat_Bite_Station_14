@@ -27,6 +27,12 @@ public sealed partial class LoadMapRuleComponent : Component
     public ResPath? MapPath;
 
     /// <summary>
+    /// Ratbite: Loads a random map from the list.
+    /// </summary>
+    [DataField]
+    public List<ResPath>? MapPool;
+
+    /// <summary>
     /// A grid to load on a new map.
     /// </summary>
     [DataField]
