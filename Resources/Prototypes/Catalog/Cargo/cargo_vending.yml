@@ -33,7 +33,7 @@
     sprite: Objects/Specific/Service/vending_machine_restock.rsi
     state: base
   product: CrateVendingMachineRestockClothesFilled
-  cost: 5300
+  cost: 6000 # Ratbite: 5300->6000 no Abritrage
   category: cargoproduct-category-name-service
   group: market
 
