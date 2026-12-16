@@ -26,11 +26,12 @@ public sealed partial class PseudoItemComponent : Component
     [DataField, AutoNetworkedField]
     public Vector2i StoredOffset;
 
+    [DataField, AutoNetworkedField]
     public bool Active = false;
 
     /// <summary>
     /// Action for sleeping while inside a container with <see cref="AllowsSleepInsideComponent"/>.
     /// </summary>
-    [DataField]
+    [DataField, AutoNetworkedField]
     public EntityUid? SleepAction;
 }
