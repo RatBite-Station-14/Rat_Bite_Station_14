@@ -78,10 +78,10 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
             return;
         // Ratbite: skip stowaway records
         if (HasComp<StowawayComponent>(args.Mob)) return;
-        await CreateGeneralRecord(args.Station, args.Mob, args.Profile, args.JobId, stationRecords, args.Player);
+        CreateGeneralRecord(args.Station, args.Mob, args.Profile, args.JobId, stationRecords, args.Player);
     }
 
-    private async Task FillPlayerDefaultCriminalRecord(EntityUid station,
+    private void FillPlayerDefaultCriminalRecord(EntityUid station,
         String name,
         StationRecordsComponent records,
         ICommonSession session)
@@ -94,14 +94,7 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
 
         var stationRecordKey = new StationRecordKey(uid, station);
 
-        var data = await _locator.LookupIdByNameOrIdAsync(session.Name);
-
-        if (data == null || TerminatingOrDeleted(station))
-        {
-            return;
-        }
-
-        var roleBans = _banManager.GetJobBans(data.UserId)?.Select(job => job.ToString()).ToList() ?? [];
+        var roleBans = _banManager.GetJobBans(session.UserId)?.Select(job => job.ToString()).ToList() ?? [];
 
         if (roleBans.Count > 0)
         {
@@ -148,7 +141,7 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
         }
     }
 
-    private async Task CreateGeneralRecord(EntityUid station,
+    private void CreateGeneralRecord(EntityUid station,
         EntityUid player,
         HumanoidCharacterProfile profile,
         string? jobId,
@@ -181,7 +174,7 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
         if (!_criminalRecordEnabled)
             return;
 
-        await FillPlayerDefaultCriminalRecord(station,
+        FillPlayerDefaultCriminalRecord(station,
             profile.Name,
             records,
             session);
