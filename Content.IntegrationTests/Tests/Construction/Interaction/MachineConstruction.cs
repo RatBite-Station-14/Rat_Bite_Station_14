@@ -37,7 +37,6 @@ public sealed class MachineConstruction : InteractionTest
             var wireComp = SEntMan.GetComponent<WiresComponent>(uid);
             boltable.Bolted = false;
             SEntMan.RemoveComponent<WiresComponent>(uid);
-            SEntMan.Dirty(uid, wireComp);
             SEntMan.Dirty(uid, boltable);
         });
         await RunTicks(5);
@@ -67,7 +66,6 @@ public sealed class MachineConstruction : InteractionTest
             var wireComp = SEntMan.GetComponent<WiresComponent>(uid);
             boltable.Bolted = false;
             SEntMan.RemoveComponent<WiresComponent>(uid);
-            SEntMan.Dirty(uid, wireComp);
             SEntMan.Dirty(uid, boltable);
         });
         await RunTicks(5);
