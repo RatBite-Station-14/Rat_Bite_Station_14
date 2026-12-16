@@ -76,7 +76,7 @@
     damageContainer: Inorganic
     integrity: 250 # Ratbite 200->250
     integrityCap: 250 # Ratbite 200->250
-    thresholds:
+    thresholds: # Ratbite: proportionally increased thresholds
       Minor: 225
       Moderate: 150
       Severe: 75
