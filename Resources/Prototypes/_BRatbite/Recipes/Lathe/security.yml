@@ -12,3 +12,12 @@
   materials:
     Steel: 1000
     Plastic: 500
+
+- type: latheRecipe
+  id: JetpackSecurity
+  result: JetpackSecurity
+  completetime: 12
+  materials:
+    Steel: 2000
+    Plastic: 1500
+    Glass: 500
