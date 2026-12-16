@@ -60997,10 +60997,6 @@ entities:
     - type: Configuration
       config:
         tag: Cargo
-    - type: UserInterface
-      actors:
-        enum.MailingUnitUiKey.Key:
-        - invalid
     - type: ActiveUserInterface
   - uid: 8863
     components:
