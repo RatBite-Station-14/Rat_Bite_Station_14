@@ -1025,7 +1025,7 @@ BloodredCasette: BloodredCassette
 ClothingNeckCloakCe: ClothingNeckCloakWhiteCe
 ClothingNeckMantleCE: ClothingNeckMantleWhiteCE
 SpawnPointShaftMiner: SpawnPointSalvageSpecialist
-DVSmartFridge:
+DVSmartFridge: SmartFridge
 MailCosplayMaid: null
 MailCosplayTacticalMaid: null
 SpawnMobXenoEasy: SpawnMobXenoDrone
