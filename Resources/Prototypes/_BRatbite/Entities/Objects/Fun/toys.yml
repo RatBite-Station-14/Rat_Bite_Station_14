@@ -360,34 +360,64 @@
 
 - type: entity
   parent: BaseTalkingPlushie
-  id: PlushieDanBongos #Made by ColonelNothing for JohnnySalami
-  name: Dan Bongos Plush
-  description: A plush of one of CentComm's most enigmatic employees. Smells of alcoholic lemonade and makes you crave a cigarette.
+  id: PlushieSleeperbot #Made by Crumbsss, with help from ColonelNothing, and my33222233
+  name: Sleeperbot-BOOT Plushie
+  description: Beloved IPC and friend to many. He's been made into a plushie for your enjoyment! Yay! (Warning, this plushie may cause harm, handle with care.)
   components:
   - type: Sprite
-    sprite: _BRatBites/Objects/Fun/Plushies/danbongos.rsi
-    state: icon
+    sprite: _BRatBites/Objects/Fun/toys.rsi
+    state: plushieSleeperbot
   - type: Item
-    sprite: _BRatBites/Objects/Fun/Plushies/danbongos.rsi
-    inhandVisuals:
-      left:
-      - state: inhand-left
-        shader: shaded
-      right:
-      - state: inhand-right
-        shader: shaded
+    heldPrefix: plushieSleeperbot
   - type: SpeakOnTrigger
-    pack: PlushiesDanBongos
+    pack: plushieSleeperbot
   - type: Speech
-    speechSounds: Vulpkanin
+    speechSounds: SyndieBorg
   - type: EmitSoundOnLand
     sound:
-      path: /Audio/_EinsteinEngines/Voice/Vulpkanin/vulpscream2.ogg
+      path: /Audio/Effects/explosion1.ogg
   - type: EmitSoundOnCollide
     sound:
-      path: /Audio/_EinsteinEngines/Voice/Vulpkanin/vulpscream2.ogg
+      path: /Audio/Effects/explosion1.ogg
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 1
+    soundHit:
+      path: /Audio/Voice/Silicon/syndieborg_laugh.ogg
+  - type: TriggerOnLand
+    keyOut: explode
+  - type: RandomChanceTriggerCondition
+    successChance: 0.001
+    keys:
+    - explode
+  - type: ExplodeOnTrigger
+    keysIn:
+    - explode
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 10
+    intensitySlope: 1
+    totalIntensity: 10
+    canCreateVacuum: false
+    deleteAfterExplosion: false
+    repeatable: true
+  - type: Extractable
+    grindableSolutionName: grindable
+  - type: SolutionContainerManager
+    solutions:
+      grindable:
+        maxVol: 40
+        reagents:
+        - ReagentId: MindbreakerToxin
+          Quantity: 30
+        - ReagentId: Fiber
+          Quantity: 10
   - type: Edible
     requiresSpecialDigestion: true
+    solution: grindable
+    transferAmount: 40
+    destroyOnEmpty: true
     useSound:
       path: /Audio/_EinsteinEngines/Voice/Vulpkanin/vulpscream2.ogg
   - type: MeleeWeapon
@@ -518,3 +548,4 @@
     tags:
     - Payload
     - ClothMade
+      path: /Audio/Voice/Xenoborg/xenoborg_scream.ogg

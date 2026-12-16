@@ -1,0 +1,21 @@
+- type: entity
+  parent: ClothingUniformJumpskirtReporter
+  id: ClothingUniformJumpskirtCentcomm
+  name: centcomm press dress
+  description: For when the death squad operation goes really bad.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/centcomdress.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/centcomdress.rsi
+
+- type: entity
+  parent: ClothingUniformJumpskirtReporter
+  id: ClothingUniformJumpskirtOutercom
+  name: outer command press dress
+  description: For when the planetary bombardment operation goes really bad.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/outercomdress.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/outercomdress.rsi

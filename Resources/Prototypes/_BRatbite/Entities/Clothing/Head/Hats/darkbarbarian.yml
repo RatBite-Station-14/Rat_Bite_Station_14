@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingHeadHatJester
+  id: ClothingHeadHatDarkBarbarian
+  name: dark barbarian hat
+  description: Gives you +10 to confidence.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Hats/darkbarbarian.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Hats/darkbarbarian.rsi

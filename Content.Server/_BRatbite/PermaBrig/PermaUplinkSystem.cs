@@ -19,9 +19,7 @@ public sealed class PermaUplinkSystem : EntitySystem
 
     private static readonly ProtoId<StoreCategoryPrototype>[] Categories =
     [
-        "PermaEntertainment",
-        "PermaBotany",
-        "PermaMusic",
+        "PermaWearables",
     ];
 
     [Dependency] private readonly SharedActionsSystem _actions = default!;

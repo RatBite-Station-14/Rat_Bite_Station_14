@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingUniformJumpsuitReporter
+  id: ClothingUniformJumpsuitDarkBarbarian
+  name: dark barbarian uniform
+  description: You can't deny a weapon its purpose.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/darkbarbarian.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/darkbarbarian.rsi

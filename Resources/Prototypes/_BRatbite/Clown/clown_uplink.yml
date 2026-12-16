@@ -1,0 +1,667 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: npcFaction
+  id: Honk
+
+- type: currency
+  id: HonkCredit
+  displayName: store-currency-display-honkcredit
+  canWithdraw: false
+
+- type: storeCategory
+  id: ClownSabotage
+  name: store-category-clown-sabotage
+  priority: 0
+
+- type: storeCategory
+  id: ClownAllies
+  name: store-category-clown-allies
+  priority: 1
+
+- type: storeCategory
+  id: ClownWeapons
+  name: store-category-clown-weapons
+  priority: 2
+
+- type: storeCategory
+  id: ClownSpecial
+  name: store-category-clown-special
+  priority: 3
+
+- type: storeCategory
+  id: ClownWearables
+  name: store-category-clown-wearables
+  priority: 4
+
+- type: entity
+  parent: BaseAction
+  id: ActionOpenClownUplink
+  name: Open Clown Uplink
+  description: Opens the clown uplink hidden in your big red nose.
+  components:
+  - type: Action
+    itemIconStyle: BigAction
+    priority: -20
+    icon:
+      sprite: Clothing/Mask/clown.rsi
+      state: icon
+  - type: InstantAction
+    event: !type:OpenUplinkImplantEvent
+
+- type: entity
+  parent: BaseSubdermalImplant
+  id: ClownUplinkImplant
+  name: clown uplink implant
+  description: This implant lets a clown access the clown uplink while wearing their mask.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: SubdermalImplant
+  - type: Store
+    name: store-preset-name-clown-uplink
+    categories:
+    - ClownSabotage
+    - ClownAllies
+    - ClownWeapons
+    - ClownSpecial
+    - ClownWearables
+    - UplinkSales
+    currencyWhitelist:
+    - HonkCredit
+    sales:
+      enabled: true
+      minMultiplier: 0.25
+      maxMultiplier: 0.75
+      minItems: 2
+      maxItems: 4
+      salesCategory: UplinkSales
+    balance:
+      HonkCredit: 0
+  - type: UserInterface
+    interfaces:
+      enum.StoreUiKey.Key:
+        type: StoreBoundUserInterface
+
+- type: entity
+  parent: HonkmotherMaw
+  id: HonkmotherMawClown
+  suffix: Clown uplink
+  components:
+  - type: Item
+    size: Large
+    shape:
+    - 0,0,2,2
+
+- type: entity
+  parent: LubeGrenade
+  id: LubeGrenadeClown
+  suffix: Clown uplink
+  components:
+  - type: SmokeOnTrigger
+    duration: 5
+    spreadAmount: 5
+    smokePrototype: Foam
+    solution:
+      reagents:
+      - ReagentId: SpaceLube
+        Quantity: 20
+
+- type: entity
+  parent: GlueGrenade
+  id: GlueGrenadeClown
+  suffix: Clown uplink
+  components:
+  - type: SmokeOnTrigger
+    duration: 5
+    spreadAmount: 5
+    smokePrototype: Smoke
+    solution:
+      reagents:
+      - ReagentId: SpaceGlue
+        Quantity: 20
+
+- type: entity
+  parent: MechHonkerFilled
+  id: MechHonkerFilledClown
+  suffix: Clown uplink
+  components:
+  - type: MechAir # normal mechs spawn with an empty tank
+    air:
+      volume: 70
+      moles:
+        Oxygen: 0.611
+        Nitrogen: 2.299
+      temperature: 293.15
+
+- type: entity
+  parent: FoodSnackLollypopWrappedHyperzine
+  id: FoodSnackLollypopWrappedHyperzineClown
+  suffix: Clown uplink
+  components:
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodSnackLollypopTrashSyndicate
+    - id: FoodSnackLollypopHyperzineClown
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: FoodSnackLollypopHyperzine
+  id: FoodSnackLollypopHyperzineClown
+  suffix: Clown uplink
+  components:
+  - type: PassiveConsumable
+    amount: 15
+
+# allies only have the honk faction so they never start fights themselves
+# rat servant branch is what picks up the pointed target
+- type: htnCompound
+  id: ClownAllyCompound
+  branches:
+  - tasks:
+    - !type:HTNCompoundTask
+      task: RatServantCombatCompound
+  - tasks:
+    - !type:HTNCompoundTask
+      task: MeleeCombatCompound
+  - tasks:
+    - !type:HTNCompoundTask
+      task: IdleCompound
+
+- type: entity
+  parent: [ BaseItem, BaseMinorContraband ]
+  id: LollyChopClown
+  name: lollychop
+  description: Fill your buddies' tummies with this delicious candy, harmlessly!
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Weapons/Melee/lollychop.rsi
+    state: icon
+  - type: Item
+    size: Huge
+  - type: Clothing
+    sprite: _Goobstation/Objects/Weapons/Melee/lollychop.rsi
+    quickEquip: false
+    slots:
+    - back
+    - suitStorage
+  - type: MeleeWeapon
+    wideAnimationRotation: 135
+    swingLeft: true
+    attackRate: 0.75
+    damage:
+      types:
+        Blunt: 0
+    soundHit:
+      path: /Audio/Effects/slip.ogg
+  - type: MeleeThrowOnHit
+    distance: 2.5
+    speed: 4.5
+  - type: KnockdownOnHit
+    duration: 1.5
+  - type: StaminaDamageOnHit # bit under a stun prod
+    damage: 18
+
+- type: startingGear
+  id: ClownMonkeyGear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitClown
+    mask: ClothingMaskClown
+
+- type: entity
+  parent: MobMonkey
+  id: MobClownMonkeyAlly
+  name: clown monkey
+  description: A monkey in a clown suit. It looks very pleased with itself.
+  components:
+  - type: HTN
+    rootTask:
+      task: ClownAllyCompound
+  - type: NPCRetaliation
+    attackMemoryLength: 30
+  - type: Loadout
+    prototypes: [ ClownMonkeyGear ]
+  - type: NpcFactionMember
+    factions:
+    - Honk
+  - type: GhostRole
+    makeSentient: true
+    allowSpeech: true
+    allowMovement: true
+    name: ghost-role-information-clown-monkey-name
+    description: ghost-role-information-clown-monkey-description
+    rules: ghost-role-information-clown-ally-rules
+    mindRoles:
+    - MindRoleGhostRoleFamiliar
+    raffle:
+      settings: short
+
+- type: entity
+  parent: MobHonkBot
+  id: MobHonkBotAlly
+  suffix: Clown uplink
+  components:
+  - type: HTN
+    rootTask:
+      task: ClownAllyCompound
+  - type: NPCRetaliation
+    attackMemoryLength: 30
+  - type: NpcFactionMember
+    factions:
+    - Honk
+  - type: GhostRole
+    makeSentient: true
+    name: ghost-role-information-honkbot-name
+    description: ghost-role-information-honkbot-description
+    rules: ghost-role-information-clown-ally-rules
+    mindRoles:
+    - MindRoleGhostRoleFamiliar
+    raffle:
+      settings: short
+
+- type: entity
+  parent: MobClownSpider
+  id: MobClownSpiderAlly
+  suffix: Clown uplink
+  components:
+  - type: HTN
+    rootTask:
+      task: ClownAllyCompound
+  - type: NPCRetaliation
+    attackMemoryLength: 30
+  - type: NpcFactionMember
+    factions:
+    - Honk
+  - type: MeleeWeapon
+    altDisarm: false
+    angle: 0
+    animation: WeaponArcBite
+    soundHit:
+      path: /Audio/Effects/bite.ogg
+    damage:
+      types:
+        Piercing: 12
+  - type: SolutionRegeneration
+    solution: melee
+    generated:
+      reagents:
+      - ReagentId: Laughter
+        Quantity: 1
+  - type: GhostRole
+    makeSentient: true
+    name: ghost-role-information-clown-spider-name
+    description: ghost-role-information-clown-spider-description
+    rules: ghost-role-information-clown-ally-rules
+    mindRoles:
+    - MindRoleGhostRoleFamiliar
+    raffle:
+      settings: short
+
+- type: entity
+  parent: MobClownGoblin
+  id: MobClownGoblinAlly
+  suffix: Clown uplink
+  components:
+  - type: HTN
+    rootTask:
+      task: ClownAllyCompound
+  - type: NPCRetaliation
+    attackMemoryLength: 30
+  - type: NpcFactionMember
+    factions:
+    - Honk
+  - type: GhostRole
+    makeSentient: true
+    allowSpeech: true
+    allowMovement: true
+    name: ghost-role-information-clown-goblin-name
+    description: ghost-role-information-clown-goblin-description
+    rules: ghost-role-information-clown-ally-rules
+    mindRoles:
+    - MindRoleGhostRoleFamiliar
+    raffle:
+      settings: short
+
+- type: listing
+  id: ClownUplinkBananaPeel
+  productEntity: TrashBananaPeel
+  description: clown-uplink-banana-peel-desc
+  cost:
+    HonkCredit: 1
+  categories:
+  - ClownSabotage
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkWhoopieCushion
+  productEntity: WhoopieCushion
+  cost:
+    HonkCredit: 1
+  categories:
+  - ClownSabotage
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkBananaCreamPie
+  productEntity: FoodPieBananaCream
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownSabotage
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkSnapPopBox
+  productEntity: SnapPopBox
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownSabotage
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkSoap
+  productEntity: Soap
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownSabotage
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkMousetrapBox
+  productEntity: BoxMousetrap
+  cost:
+    HonkCredit: 3
+  categories:
+  - ClownSabotage
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkCrazyGlue
+  productEntity: CrazyGlue
+  cost:
+    HonkCredit: 6
+  categories:
+  - ClownSabotage
+
+- type: listing
+  id: ClownUplinkCrazyLube
+  productEntity: CrazyLube
+  cost:
+    HonkCredit: 6
+  categories:
+  - ClownSabotage
+
+- type: listing
+  id: ClownUplinkGlueGrenade
+  productEntity: GlueGrenadeClown
+  cost:
+    HonkCredit: 20
+  categories:
+  - ClownSabotage
+
+- type: listing
+  id: ClownUplinkLubeGrenade
+  productEntity: LubeGrenadeClown
+  cost:
+    HonkCredit: 25
+  categories:
+  - ClownSabotage
+
+- type: listing
+  id: ClownUplinkHolopeelProjector
+  productEntity: HoloprojectorClownBorg
+  cost:
+    HonkCredit: 40
+  categories:
+  - ClownSabotage
+
+- type: listing
+  id: ClownUplinkClownMonkey
+  productEntity: MobClownMonkeyAlly
+  icon: { sprite: /Textures/Clothing/Mask/clown.rsi, state: icon }
+  cost:
+    HonkCredit: 50
+  categories:
+  - ClownAllies
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkClownGoblin
+  productEntity: MobClownGoblinAlly
+  description: clown-uplink-clown-goblin-desc
+  cost:
+    HonkCredit: 30
+  categories:
+  - ClownAllies
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkHonkbot
+  productEntity: MobHonkBotAlly
+  description: clown-uplink-honkbot-desc
+  cost:
+    HonkCredit: 35
+  categories:
+  - ClownAllies
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkClownSpider
+  productEntity: MobClownSpiderAlly
+  description: clown-uplink-clown-spider-desc
+  cost:
+    HonkCredit: 90
+  categories:
+  - ClownAllies
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkRubberHammer
+  productEntity: ToyHammer
+  cost:
+    HonkCredit: 3
+  categories:
+  - ClownWeapons
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkCapGun
+  productEntity: RevolverCapGun
+  cost:
+    HonkCredit: 6
+  categories:
+  - ClownWeapons
+
+- type: listing
+  id: ClownUplinkDartBox
+  productEntity: BoxDarts
+  cost:
+    HonkCredit: 5
+  categories:
+  - ClownWeapons
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkPushHorn
+  productEntity: PushHorn
+  cost:
+    HonkCredit: 20
+  categories:
+  - ClownWeapons
+
+- type: listing
+  id: ClownUplinkPieCannon
+  productEntity: BorgLauncherCreamPie
+  cost:
+    HonkCredit: 40
+  categories:
+  - ClownWeapons
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkHonkmotherMaw
+  productEntity: HonkmotherMawClown
+  cost:
+    HonkCredit: 65
+  categories:
+  - ClownWeapons
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkBananiumSword
+  productEntity: BananiumSword
+  cost:
+    HonkCredit: 50
+  categories:
+  - ClownWeapons
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkLollyChop
+  productEntity: LollyChopClown
+  cost:
+    HonkCredit: 180
+  categories:
+  - ClownWeapons
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkBananiumHorn
+  productEntity: BananiumHorn
+  cost:
+    HonkCredit: 8
+  categories:
+  - ClownSpecial
+
+- type: listing
+  id: ClownUplinkHyperzineLollipop
+  productEntity: FoodSnackLollypopWrappedHyperzineClown
+  name: clown-uplink-hyperzine-lollypop-name
+  cost:
+    HonkCredit: 50
+  categories:
+  - ClownSpecial
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkClownCar
+  productEntity: CrateFunClownCarCargo
+  cost:
+    HonkCredit: 80
+  categories:
+  - ClownSpecial
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
+  id: ClownUplinkHonkMech
+  productEntity: MechHonkerFilledClown
+  cost:
+    HonkCredit: 200
+  categories:
+  - ClownSpecial
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+  conditions:
+  - !type:ListingLimitedStockCondition
+    stock: 1
+
+- type: listing
+  id: ClownUplinkMegaphone
+  productEntity: ClownMegaphone
+  cost:
+    HonkCredit: 10
+  categories:
+  - ClownSpecial
+
+- type: listing
+  id: ClownUplinkGoldenSoap
+  productEntity: SoapGold
+  cost:
+    HonkCredit: 1000
+  categories:
+  - ClownSpecial
+  conditions:
+  - !type:ListingLimitedStockCondition
+    stock: 1
+
+- type: listing
+  id: ClownUplinkMaskSexyClown
+  productEntity: ClothingMaskSexyClown
+  cost:
+    HonkCredit: 1
+  categories:
+  - ClownWearables
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkShoesClownLarge
+  productEntity: ClothingShoesClownLarge
+  cost:
+    HonkCredit: 1
+  categories:
+  - ClownWearables
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkMaskClownBanana
+  productEntity: ClothingMaskClownBanana
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownWearables
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkShoesClownBanana
+  productEntity: ClothingShoesClownBanana
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownWearables
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkUniformJumpsuitClownBanana
+  productEntity: ClothingUniformJumpsuitClownBanana
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownWearables
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkBlingNecklace
+  productEntity: ClothingNeckBling
+  cost:
+    HonkCredit: 3
+  categories:
+  - ClownWearables
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkShoesBling
+  productEntity: ClothingShoesBling
+  cost:
+    HonkCredit: 3
+  categories:
+  - ClownWearables
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkOuterHardsuitClown
+  productEntity: ClothingOuterHardsuitClown
+  cost:
+    HonkCredit: 35
+  categories:
+  - ClownWearables
