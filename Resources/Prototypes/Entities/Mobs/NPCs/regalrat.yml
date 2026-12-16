@@ -13,6 +13,8 @@
     baseSprintSpeed : 5.00
   - type: InputMover
   - type: MobMover
+  - type: Puller
+    needsHands: false
   - type: HTN
     rootTask:
       task: SimpleHostileCompound
@@ -112,6 +114,12 @@
   - type: MobsterAccent
   - type: Speech
     speechVerb: SmallMob
+    allowedEmotes: ['Squeak']
+  - type: Vocal
+    sounds:
+      Male: MaleRodentia
+      Female: FemaleRodentia
+      Unsexed: MaleRodentia
   - type: LanguageKnowledge # Einstein Engines - Languages
     speaks:
     - TauCetiBasic

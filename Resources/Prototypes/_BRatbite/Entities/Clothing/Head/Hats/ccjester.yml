@@ -1,0 +1,10 @@
+- type: entity
+  parent: [ ClothingHeadHatJester, BaseCentcommContraband ]
+  id: ClothingHeadHatJesterCentcomm
+  name: CentComm jester hat
+  description: Feels good being the king's boss's fool.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Hats/ccjester.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Hats/ccjester.rsi

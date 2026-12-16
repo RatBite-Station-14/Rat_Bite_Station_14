@@ -1,0 +1,14 @@
+# EMP Gloves
+- type: entity
+  parent: ClothingHandsGlovesCombat
+  id: ClothingHandsGlovesKSC
+  name: KSC gloves
+  description: A pair of combat gloves for KSC employees.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Hands/Gloves/KSCGloves.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Hands/Gloves/KSCGloves.rsi
+  - type: Insulated
+  - type: Fiber
+    fiberMaterial: fibers-insulative

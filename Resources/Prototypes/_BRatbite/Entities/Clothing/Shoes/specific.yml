@@ -54,3 +54,12 @@
   suffix: No-slip
   components:
   - type: NoSlip
+  parent: [ ClothingShoesJester, BaseCentcommContraband ]
+  id: ClothingShoesJesterCentcomm
+  name: CentComm jester shoes
+  description: It's got spurs that jingle jangle jingle.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Shoes/Specific/ccjester.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Shoes/Specific/ccjester.rsi

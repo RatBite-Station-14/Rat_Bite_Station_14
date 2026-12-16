@@ -207,6 +207,14 @@ public sealed partial class MoveToOperator : HTNOperator, IHtnConditionalShutdow
         if (!_entManager.TryGetComponent<NPCSteeringComponent>(owner, out var steering))
             return HTNOperatorStatus.Failed;
 
+        if (_entManager.TryGetComponent<TransformComponent>(owner, out var xform) &&
+            xform.Anchored &&
+            xform.Coordinates.TryDistance(_entManager, steering.Coordinates, out var distance) &&
+            distance <= steering.Range)
+        {
+            return HTNOperatorStatus.Finished;
+        }
+
         // Just keep moving in the background and let the other tasks handle it.
         if (ShutdownState == HTNPlanState.PlanFinished && steering.Status == SteeringStatus.Moving)
         {

@@ -29,3 +29,10 @@
     hue: [ 0.056, 0.125 ]
     saturation: [ 0, 1.0 ]
     value: [ 0, 1 ]
+
+- type: skinColoration
+  id: TajaranFur # Okay fuck off I'm just porting the old values here but these are borderline uncapped so if you're here to change them then yeah, please do.
+  strategy: !type:ClampedHsvColoration
+    hue: [ 0, 1 ]
+    saturation: [ 0, 1 ]
+    value: [ 0, 1 ]

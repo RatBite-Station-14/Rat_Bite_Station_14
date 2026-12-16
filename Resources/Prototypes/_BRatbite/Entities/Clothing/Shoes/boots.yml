@@ -10,3 +10,14 @@
     sprite: _BRatBites/Clothing/Shoes/Boots/snakeskin.rsi
   - type: ClothingSlowOnDamageModifier
     modifier: 0.5
+
+- type: entity
+  parent: ClothingShoesBootsWork
+  id: ClothingShoesBootsIron
+  name: iron boots
+  description: A cheap copy of an ancient king's shoes.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Shoes/Boots/ironboots.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Shoes/Boots/ironboots.rsi
