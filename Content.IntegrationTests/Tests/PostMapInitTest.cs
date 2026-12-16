@@ -156,7 +156,7 @@ namespace Content.IntegrationTests.Tests
             "Tram2",
             "TestTeg",        // Dev map
             "Terrapin",
-            "Train"           // Not in pool
+            "Train",           // Not in pool
             // Goob end
         };
         // Goobstation edit start, yeah i know, but this is easier and less load than loading protoman or something.
@@ -207,7 +207,7 @@ namespace Content.IntegrationTests.Tests
               "Snowball",
               "Terrapin",
               "Tram2",
-              "Train"
+              "Train",
         };
         // Goobstation edit end
 
