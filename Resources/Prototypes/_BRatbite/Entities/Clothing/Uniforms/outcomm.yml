@@ -1,0 +1,21 @@
+- type: entity
+  parent: ClothingUniformJumpsuitCentcomOfficial
+  id: ClothingUniformJumpsuitOutcommOfficial
+  name: outer command official's jumpsuit
+  description: It's a jumpsuit worn by Outer Command officials.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/outcom_official.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/outcom_official.rsi
+
+- type: entity
+  parent: ClothingUniformJumpsuitCentcomOfficer
+  id: ClothingUniformJumpsuitOutcommOfficer
+  name: outer command officer's jumpsuit
+  description: It's a jumpsuit worn by Outer Command officers.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/outcom_officer.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/outcom_officer.rsi

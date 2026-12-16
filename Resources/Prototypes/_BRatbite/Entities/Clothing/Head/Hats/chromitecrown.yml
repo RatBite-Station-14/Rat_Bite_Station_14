@@ -1,0 +1,10 @@
+- type: entity
+  parent: [ ClothingHeadHatBeret, BaseCentcommContraband ]
+  id: ClothingHeadHatChromiteCrown
+  name: chromite crown
+  description: Forged from highly secretive materials, helps the wearer concentrate.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Hats/chromitecrown.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Hats/chromitecrown.rsi

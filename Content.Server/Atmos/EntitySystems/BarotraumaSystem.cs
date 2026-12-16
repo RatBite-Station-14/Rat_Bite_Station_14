@@ -64,6 +64,9 @@ namespace Content.Server.Atmos.EntitySystems
         // Goobstation - Modsuits - Update component state on toggle
         private void OnPressureProtectionChanged(EntityUid uid, PressureProtectionComponent pressureProtection, EntityEventArgs args)
         {
+            if (TerminatingOrDeleted(uid)) // Ratbite: Don't trigger on deleting entities
+                return;
+
             var protectionTarget = uid;
             string? slotTarget = null;
 

@@ -640,6 +640,8 @@ namespace Content.Server.Database
         public bool Inpatient { get; set; } //Ratbite - Perma Brigs
         public int PPpoints  { get; set; } //Ratbite - Perma Brigs
 
+        public int Cybercredits { get; set; } // Ratbite - Cybercredits
+
         public DateTime? LastReadRules { get; set; }
 
         public List<AdminNote> AdminNotesReceived { get; set; } = null!;

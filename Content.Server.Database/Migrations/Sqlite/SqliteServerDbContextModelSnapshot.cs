@@ -906,6 +906,10 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("INTEGER")
                         .HasColumnName("brig_time");
 
+                    b.Property<int>("Cybercredits")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("cybercredits");
+
                     b.Property<DateTime>("FirstSeenTime")
                         .HasColumnType("TEXT")
                         .HasColumnName("first_seen_time");

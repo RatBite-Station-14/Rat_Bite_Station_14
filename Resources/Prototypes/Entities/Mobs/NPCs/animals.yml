@@ -1588,6 +1588,7 @@
   - type: Emoting
   - type: BodyEmotes
     soundsId: GeneralBodyEmotes
+  - type: Carriable # Ratbite
 
 - type: entity
   name: monkey

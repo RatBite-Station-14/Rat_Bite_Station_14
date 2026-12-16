@@ -3,49 +3,41 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 - type: listing
-  id: PermaUplinkChess
-  productEntity: ChessBoard
+  id: PermaUplinkCheapSunglasses
+  productEntity: ClothingEyesGlassesCheapSunglasses
   cost:
     PermaPoint: 1
   categories:
-  - PermaEntertainment
+  - PermaWearables
 
 - type: listing
-  id: PermaUplinkDice
-  productEntity: DiceBag
+  id: PermaUplinkBandanaPurple
+  productEntity: ClothingMaskBandPurple
   cost:
     PermaPoint: 1
   categories:
-  - PermaEntertainment
-
-#- type: listing
-#  id: PermaUplinkBotanyStarter
-#  productEntity: CratePermaBotanyStarter
-#  cost:
-#    PermaPoint: 3
-#  categories:
-#  - PermaBotany - Pending Rework
-
-#- type: listing
-#  id: PermaUplinkGuitar
-#  productEntity: AcousticGuitarInstrument
-#  cost:
-#    PermaPoint: 1
-#  categories:
-#  - PermaMusic - Pending Rework
+  - PermaWearables
 
 - type: listing
-  id: PermaUplinkHeadphones
-  productEntity: ClothingMultipleHeadphones
+  id: PermaUplinkBandanaGreen
+  productEntity: ClothingMaskBandGreen
   cost:
     PermaPoint: 1
   categories:
-  - PermaMusic
+  - PermaWearables
 
-#- type: listing
-#  id: PermaUplinkJukebox
-#  productEntity: Jukebox
-#  cost:
-#    PermaPoint: 3
-#  categories:
-#  - PermaMusic - Pending Rework
+- type: listing
+  id: PermaUplinkCapPurple
+  productEntity: ClothingHeadHatPurplesoftFlipped
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaWearables
+
+- type: listing
+  id: PermaUplinkCapGreen
+  productEntity: ClothingHeadHatGreensoftFlipped
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaWearables
