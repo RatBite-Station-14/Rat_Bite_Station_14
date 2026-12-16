@@ -344,7 +344,7 @@
   id: ClownUplinkBananaCreamPie
   productEntity: FoodPieBananaCream
   cost:
-    HonkCredit: 2
+    HonkCredit: 20
   categories:
   - ClownSabotage
   saleBlacklist: true
@@ -353,7 +353,7 @@
   id: ClownUplinkSnapPopBox
   productEntity: SnapPopBox
   cost:
-    HonkCredit: 2
+    HonkCredit: 12
   categories:
   - ClownSabotage
   saleBlacklist: true
@@ -388,7 +388,7 @@
   id: ClownUplinkCrazyLube
   productEntity: CrazyLube
   cost:
-    HonkCredit: 6
+    HonkCredit: 20
   categories:
   - ClownSabotage
 
@@ -404,7 +404,7 @@
   id: ClownUplinkLubeGrenade
   productEntity: LubeGrenadeClown
   cost:
-    HonkCredit: 25
+    HonkCredit: 36
   categories:
   - ClownSabotage
 
@@ -498,7 +498,7 @@
   id: ClownUplinkPieCannon
   productEntity: BorgLauncherCreamPie
   cost:
-    HonkCredit: 40
+    HonkCredit: 200
   categories:
   - ClownWeapons
   resetRestockOnPurchase: true
@@ -547,7 +547,7 @@
   productEntity: FoodSnackLollypopWrappedHyperzineClown
   name: clown-uplink-hyperzine-lollypop-name
   cost:
-    HonkCredit: 50
+    HonkCredit: 65
   categories:
   - ClownSpecial
   resetRestockOnPurchase: true
