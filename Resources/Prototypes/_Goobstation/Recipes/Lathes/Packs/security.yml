@@ -66,6 +66,8 @@
   - EnergyMagRifleDisabler
   - EnergyMagRifleLethal
   - MagazineSmart
+  - MagazineSmartIncendiary # Ratbite
+  - MagazineSmartUranium # Ratbite
   - MagazineBoxShotgunIncendiaryHighCaliber
   - MagazineBoxShotgunBeanbagHighCaliber
   - MagazineBoxShotgunUraniumHighCaliber

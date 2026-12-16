@@ -207,6 +207,23 @@
   materials:
     Steel: 550
 
+- type: latheRecipe # Ratbite
+  parent: BaseAmmoRecipe
+  id: MagazineSmartIncendiary
+  result: MagazineSmartIncendiary
+  materials:
+    Steel: 50
+    Plastic: 500
+
+- type: latheRecipe # Ratbite
+  parent: BaseAmmoRecipe
+  id: MagazineSmartUranium
+  result: MagazineSmartUranium
+  materials:
+    Steel: 50
+    Plastic: 450
+    Uranium: 450
+
 # Mech Weapons
 - type: latheRecipe
   id: WeaponMechCombatImmolationGun
@@ -734,4 +751,3 @@
     Steel: 500
     Plastic: 250
     Cloth: 200
-
