@@ -22,10 +22,14 @@
     head: ClothingHeadHelmetRSOLaw #I. AM. THE. LAW!
 
 - type: loadout
+  id: RedsightOverseerLawHelmAlt
+  equipment:
+    head: ClothingHeadHelmetRSOLawAlt
+
+- type: loadout
   id: RedsightOverseerCap
   equipment:
     head: ClothingHeadHatCapRedsight
-
 
 # Jumpsuits
 

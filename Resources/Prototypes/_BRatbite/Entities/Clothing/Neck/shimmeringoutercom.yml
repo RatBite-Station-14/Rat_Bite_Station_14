@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingNeckCloakGoldenCentComm
+  id: ClothingNeckCloakShimmeringOutercom
+  name: shimmering outer command cloak
+  description: An ethereal looking cloak worn by the most highest of Terra-Gov.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Neck/Cloaks/shimmeringoutercom.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Neck/Cloaks/shimmeringoutercom.rsi

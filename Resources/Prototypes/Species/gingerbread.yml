@@ -10,12 +10,16 @@
   dollPrototype: MobGingerbreadDummy
   skinColoration: HumanToned
   defaultSkinTone: "#9a7c5a"
+  maleFirstNames: NamesGingerbreadFirst
+  femaleFirstNames: NamesGingerbreadFirst
+  lastNames: NamesGingerbreadLast
 
 - type: speciesBaseSprites
   id: MobGingerbreadSprites
   sprites:
     TailBehind: MobHumanoidAnyMarking # floof
     TailOversuit: MobHumanoidAnyMarking # floof
+    TailBehindBackpack: MobHumanoidAnyMarking
     Head: MobGingerbreadHead
     Face: MobGingerbreadAnyMarking
     Hair: MobGingerbreadAnyMarking
@@ -35,6 +39,7 @@
     RLeg: MobGingerbreadRLeg
     LFoot: MobGingerbreadLFoot
     RFoot: MobGingerbreadRFoot
+    Tail: MobHumanoidAnyMarking
 
 - type: markingPoints
   id: MobGingerbreadMarkingLimits
@@ -45,6 +50,9 @@
       required: false
     FacialHair:
       points: 1
+      required: false
+    Face:
+      points: 5
       required: false
     HeadTop:
       points: 1
@@ -61,29 +69,39 @@
     Chest:
       points: 5
       required: false
-    RightLeg:
-      points: 2
-      required: false
     RightFoot:
       points: 2
-      required: false
-    LeftLeg:
-      points: 2
-      required: false
+      required: true
+      defaultMarkings: [ MobGingerbreadRFootDefault ]
     LeftFoot:
-      points: 2
-      required: false
+      points: 1
+      required: true
+      defaultMarkings: [ MobGingerbreadLFootDefault ]
     RightArm:
       points: 2
       required: false
     RightHand:
       points: 3
       required: false
+    RightLeg:
+      points: 1
+      required: true
+      defaultMarkings: [ MobGingerbreadRLegDefault ]
     LeftArm:
       points: 2
       required: false
     LeftHand:
       points: 3
+      required: false
+    LeftLeg:
+      points: 1
+      required: true
+      defaultMarkings: [ MobGingerbreadLLegDefault ]
+    Legs:
+      points: 1
+      required: false
+    Tail:
+      points: 1
       required: false
 
 - type: humanoidBaseSprite
@@ -155,8 +173,16 @@
 
 - type: humanoidBaseSprite
   id: MobGingerbreadLLeg
-  baseSprite:
-    sprite: Mobs/Species/Gingerbread/parts.rsi
+
+- type: marking
+  id: MobGingerbreadLLegDefault
+  bodyPart: LLeg
+  markingCategory: LeftLeg
+  speciesRestriction: [ Gingerbread ]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+  - sprite: Mobs/Species/Gingerbread/parts.rsi
     state: l_leg
 
 - type: humanoidBaseSprite
@@ -173,14 +199,30 @@
 
 - type: humanoidBaseSprite
   id: MobGingerbreadLFoot
-  baseSprite:
-    sprite: Mobs/Species/Gingerbread/parts.rsi
+
+- type: marking
+  id: MobGingerbreadLFootDefault
+  bodyPart: LFoot
+  markingCategory: LeftFoot
+  speciesRestriction: [ Gingerbread ]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+  - sprite: Mobs/Species/Gingerbread/parts.rsi
     state: l_foot
 
 - type: humanoidBaseSprite
   id: MobGingerbreadRLeg
-  baseSprite:
-    sprite: Mobs/Species/Gingerbread/parts.rsi
+
+- type: marking
+  id: MobGingerbreadRLegDefault
+  bodyPart: RLeg
+  markingCategory: RightLeg
+  speciesRestriction: [ Gingerbread ]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+  - sprite: Mobs/Species/Gingerbread/parts.rsi
     state: r_leg
 
 - type: humanoidBaseSprite
@@ -197,6 +239,14 @@
 
 - type: humanoidBaseSprite
   id: MobGingerbreadRFoot
-  baseSprite:
-    sprite: Mobs/Species/Gingerbread/parts.rsi
+
+- type: marking
+  id: MobGingerbreadRFootDefault
+  bodyPart: RFoot
+  markingCategory: RightFoot
+  speciesRestriction: [ Gingerbread ]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+  - sprite: Mobs/Species/Gingerbread/parts.rsi
     state: r_foot

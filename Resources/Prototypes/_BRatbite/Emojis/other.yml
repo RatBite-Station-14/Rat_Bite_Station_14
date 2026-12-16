@@ -9,3 +9,15 @@
   sprite:
     sprite: /Textures/_BRatBites/Emojis/ltg.rsi
     state: icon
+
+- type: emoji
+  id: what
+  sprite:
+    sprite: /Textures/_BRatBites/Emojis/whatcat.rsi
+    state: icon
+
+- type: emoji
+  id: whatthehell
+  sprite:
+    sprite: /Textures/_BRatBites/Emojis/whatthehellcat.rsi
+    state: icon
