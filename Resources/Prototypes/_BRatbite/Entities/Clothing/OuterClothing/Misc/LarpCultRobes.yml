@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingOuterRobesCult
+  id: ClothingOuterRobesCultLarp
+  name: larp cult robes
+  description: Empowers your roleplay potential.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/OuterClothing/Misc/larpcultrobes.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/OuterClothing/Misc/larpcultrobes.rsi

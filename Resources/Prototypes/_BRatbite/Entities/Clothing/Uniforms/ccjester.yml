@@ -1,0 +1,11 @@
+- type: entity
+  parent: ClothingUniformJumpsuitCentcomOfficial
+  id: ClothingUniformJumpsuitJesterCentcomm
+  name: CentComm clown suit
+  description: HONK!
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/ccjester.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/ccjester.rsi
+

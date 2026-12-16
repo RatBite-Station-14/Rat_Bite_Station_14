@@ -409,6 +409,7 @@
   - BartenderJumpsuit
   - BartenderJumpskirt
   - BartenderJumpsuitPurple
+  - BartenderAltSuit # ratbite
   - ServiceMJ # goob
 
 - type: loadoutGroup
@@ -418,6 +419,7 @@
   - BartenderJumpsuit
   - BartenderJumpskirt
   - BartenderJumpsuitPurple
+  - BartenderAltSuit #ratbite
   - ServiceMJ
   - TacticoolJumpsuit
   - TacticoolJumpskirt
@@ -1874,6 +1876,7 @@
   loadouts:
   - ReporterJumpsuit
   - JournalistJumpsuit
+  - ReporterJumpsuitAlt #ratbite
   - ReporterDress
 
 - type: loadoutGroup

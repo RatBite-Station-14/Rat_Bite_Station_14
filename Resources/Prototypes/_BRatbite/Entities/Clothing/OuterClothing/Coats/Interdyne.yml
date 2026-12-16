@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterSuitJacketInterdyne
+  name: interdyne labcoat
+  description: The perfect coat to cover up any morally grey action you may have taken.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/OuterClothing/Coats/labcoat_interdyne.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/OuterClothing/Coats/labcoat_interdyne.rsi

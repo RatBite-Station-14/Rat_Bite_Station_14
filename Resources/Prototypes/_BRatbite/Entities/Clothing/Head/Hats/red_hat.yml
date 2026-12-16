@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingHeadHatJester
+  id: ClothingHeadHatRedHat
+  name: red hat
+  description: A perfect hat for dealing with a prefecture of vampires.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Hats/red_hat.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Hats/red_hat.rsi

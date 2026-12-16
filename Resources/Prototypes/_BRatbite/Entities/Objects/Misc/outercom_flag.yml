@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+- type: entity
+  parent: BaseItem
+  id: outercomHandheldFlag
+  name: outer command flag
+  description: "A flag to show Terra-Gov you really mean it."
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Misc/Outercom_Flag
+    state: icon
+  - type: Item
+    sprite: _BRatBites/Objects/Misc/Outercom_Flag
+

@@ -19,6 +19,12 @@
     ClothingHeadHatPropeller: 2
     ClothingHeadHatGreyFlatcap: 3
     ClothingHeadHatBrownFlatcap: 3
+    #Gang clothing // Ratbite
+    ClothingMaskBandGreen: 3
+    ClothingMaskBandPurple: 3
+    ClothingOuterCoatJacketLettermanGang2: 3
+    ClothingOuterCoatJacketLettermanGang1: 3
+    # Regular stuff
     ClothingUniformJumpsuitColorGrey: 8
     ClothingUniformJumpskirtColorGrey: 8
     ClothingUniformJumpsuitColorWhite: 3
