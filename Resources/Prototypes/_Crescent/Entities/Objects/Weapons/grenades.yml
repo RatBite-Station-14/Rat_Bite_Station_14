@@ -73,6 +73,7 @@
       path: /Audio/_Crescent/Weapons/Grenades/troll_nade/trigger.ogg
       params:
         variation: 0.25
+  - type: ContainerContainer
 
 # <Ratbite>
 
