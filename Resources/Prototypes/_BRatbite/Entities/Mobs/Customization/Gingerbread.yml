@@ -555,3 +555,13 @@
           - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
             state: mothears
 
+- type: marking
+  id: lizardears
+  bodyPart: Head
+  markingCategory: HeadTop
+  speciesRestriction: [Gingerbread]
+  followSkinColor: true
+  forcedColoring: true
+  sprites:
+          - sprite: _BRatBites/Entities/Mobs/Customization/gingerbread_markings.rsi
+            state: lizardears

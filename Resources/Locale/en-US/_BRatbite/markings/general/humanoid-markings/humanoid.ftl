@@ -44,6 +44,7 @@ marking-mothtail = Moth Wings
 marking-mothneck = Whipped Cream
 marking-vulpears = Vulpkanin Ears
 marking-catears = Tajaran Ears
+marking-lizardears = Horns
 marking-mothears = Moth Antennae
 marking-digilegl = Haunch (Left)
 marking-digilegr = Haunch (Right)
