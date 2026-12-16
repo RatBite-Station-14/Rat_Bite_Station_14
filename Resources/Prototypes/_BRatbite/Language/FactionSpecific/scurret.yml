@@ -1,7 +1,6 @@
 # Used by scurret WAWA.
 - type: language
-  id: language-Wawa-name # wawa # okay i dont know what good name for this or description so i just put wawa
-  description: language-Wawa-description
+  id: Wawa # wawa # okay i dont know what good name for this or description so i just put wawa
   speech:
     color: "#bfbfbf"
   obfuscation:
