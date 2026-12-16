@@ -420,10 +420,6 @@
     destroyOnEmpty: true
     useSound:
       path: /Audio/_EinsteinEngines/Voice/Vulpkanin/vulpscream2.ogg
-  - type: MeleeWeapon
-    wideAnimationRotation: 180
-    soundHit:
-      path: /Audio/_DV/Voice/Vulpkanin/dog_bark1.ogg
   - type: Clothing
     clothingVisuals:
       head:
