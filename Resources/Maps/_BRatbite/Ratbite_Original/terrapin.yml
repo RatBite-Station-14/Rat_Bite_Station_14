@@ -39671,11 +39671,6 @@ entities:
     - type: Transform
       pos: 25.5,25.5
       parent: 2
-    - type: UserInterface
-      actors:
-        enum.StorageUiKey.Key:
-        - invalid
-    - type: ActiveUserInterface
 - proto: DrinkBeerBottleFull
   entities:
   - uid: 6157
