@@ -116,6 +116,22 @@
   restockAfterPurchase: 60
 
 - type: listing
+  id: ReinforcementBeaconJanitor
+  name: Hire Janitor
+  description: Hire a janitor, basic cleaning supplies included. Minimum arrival time of three minutes.
+  productEntity: ReinforcementBeaconJanitor
+  icon:
+    sprite: Markers/jobs.rsi
+    state: janitor
+  cost:
+    Spesos: 1250
+  categories:
+  - ServiceHoP
+  restockTime: 0
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 60
+
+- type: listing
   id: ReinforcementBeaconEngineer
   name: Hire Engineer
   description: Hire an engineer, tools included. Minimum arrival time of three minutes.
@@ -242,4 +258,3 @@
   restockTime: 0
   resetRestockOnPurchase: true
   restockAfterPurchase: 60
-
