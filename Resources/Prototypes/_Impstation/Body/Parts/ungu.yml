@@ -8,8 +8,6 @@
   name: "ungu body part"
   abstract: true
   components:
-  - type: Icon # Shitmed Change
-    sprite: _Impstation/Mobs/Species/Ungu/parts.rsi
   - type: BodyPart # Shitmed Change
     species: Ungu
   - type: Extractable
