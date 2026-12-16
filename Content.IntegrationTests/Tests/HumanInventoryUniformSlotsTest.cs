@@ -121,12 +121,12 @@ namespace Content.IntegrationTests.Tests
                 {
                     // Items have been dropped!
                     Assert.That(IsDescendant(uniform, human, entityMan), Is.False);
-                    Assert.That(IsDescendant(idCard, human, entityMan), Is.False);
+                    Assert.That(IsDescendant(idCard, human, entityMan), Is.True); // Ratbite: True instead of false
                     Assert.That(IsDescendant(pocketItem, human, entityMan), Is.False);
 
                     // Ensure everything null here.
                     Assert.That(!invSystem.TryGetSlotEntity(human, "jumpsuit", out _));
-                    Assert.That(!invSystem.TryGetSlotEntity(human, "id", out _));
+                    Assert.That(invSystem.TryGetSlotEntity(human, "id", out _)); // Ratbite: True instead of false
                     Assert.That(!invSystem.TryGetSlotEntity(human, "pocket1", out _));
                 });
 
