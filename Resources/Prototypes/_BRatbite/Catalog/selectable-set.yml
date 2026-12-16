@@ -33,3 +33,13 @@
   - WeaponSubMachineSmart
   - MagazineSmart
   - MagazineSmart
+
+- type: selectableSet
+  id: WeaponSelectorRSOXZeroZero
+  name: selectable-set-rso-weaponkit-xzerozero-name
+  description: selectable-set-rso-weaponkit-xzerozero-desc
+  sprite:
+    sprite: _Goobstation/Objects/Specific/Security/hosundetermined.rsi
+    state: icon
+  content:
+  - HeadOfSecurityWeaponUndetermined

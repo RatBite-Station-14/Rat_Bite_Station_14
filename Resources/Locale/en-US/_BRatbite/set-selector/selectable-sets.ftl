@@ -18,3 +18,8 @@ selectable-set-rso-weaponkit-smartgun-name = Abielle Smart-SMG Set
 selectable-set-rso-weaponkit-smartgun-desc =
     you will never miss with this weapon.
     Include : Abielle Smart-SMG and 2 smart magazine.
+
+selectable-set-rso-weaponkit-xzerozero-name = X-00 Selector
+selectable-set-rso-weaponkit-xzerozero-desc =
+    Old tools of the trade.
+    Include : X-00 Series Box
