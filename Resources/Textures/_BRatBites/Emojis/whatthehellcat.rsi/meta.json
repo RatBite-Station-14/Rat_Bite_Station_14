@@ -1,6 +1,7 @@
 ﻿{
     "version": 1,
-    "license": "CC-0",
+    "license": "CC0-1.0",
+    "copyright": "By Berd (Github)",
     "size": {
         "x": 16,
         "y": 16
