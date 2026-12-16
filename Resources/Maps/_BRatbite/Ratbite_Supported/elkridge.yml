@@ -64731,8 +64731,6 @@ entities:
       pos: 41.5,7.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 18761
 - proto: Fireplace
@@ -83078,8 +83076,6 @@ entities:
       pos: 41.5,5.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 18761
 - proto: GasVentPumpFreezer
@@ -84411,8 +84407,6 @@ entities:
       pos: 40.5,5.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 18761
 - proto: GasVentScrubberFreezer
