@@ -74,6 +74,11 @@
       params:
         variation: 0.25
   - type: ContainerContainer
+    containers:
+      cluster-payload: !type:Container
+        showEnts: False
+        occludes: True
+        ents: []
 
 # <Ratbite>
 
