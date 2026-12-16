@@ -54,6 +54,8 @@
   suffix: No-slip
   components:
   - type: NoSlip
+
+- type: entity
   parent: [ ClothingShoesJester, BaseCentcommContraband ]
   id: ClothingShoesJesterCentcomm
   name: CentComm jester shoes

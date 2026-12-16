@@ -38,7 +38,7 @@
     - id: FoodMeat
       amount: 3
   - type: WaddleAnimation
-    runAnimationLengthMultipler: 0.4
+    runAnimationLengthMultiplier: 0.4
     tumbleIntensity: 5
   - type: LanguageKnowledge # Einstein Engines - Language
     speaks:
