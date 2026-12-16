@@ -2,6 +2,7 @@
 
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+using System.Threading.Tasks;
 using Content.Server._BRatbite.PermaBrig;
 using Content.Server._BRatbite.Spawners;
 using Content.Server.Access.Systems;
@@ -9,6 +10,7 @@ using Content.Server.Administration;
 using Content.Server.Administration.Managers;
 using Content.Server.CriminalRecords.Systems;
 using Content.Server.Database;
+using Content.Shared._BRatbite.CCVar;
 using Content.Shared.Access.Components;
 using Content.Shared.Forensics.Components;
 using Content.Shared.GameTicking;
@@ -18,6 +20,7 @@ using Content.Shared.Preferences;
 using Content.Shared.Roles;
 using Content.Shared.Security;
 using Content.Shared.StationRecords;
+using Robust.Shared.Configuration;
 using Robust.Shared.Enums;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
@@ -56,6 +59,8 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
     [Dependency] private readonly IServerDbManager _dbManager = default!;
     [Dependency] private readonly IPlayerLocator _locator = default!;
     [Dependency] private readonly PermaBrigManager _permaBrigManager = default!;
+    [Dependency] private readonly IConfigurationManager _cfg = default!;
+    private bool _criminalRecordEnabled; // Ratbite
 
     public override void Initialize()
     {
@@ -63,18 +68,20 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
 
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnPlayerSpawn);
         SubscribeLocalEvent<EntityRenamedEvent>(OnRename);
+
+        Subs.CVar(_cfg, RatbiteCVars.CriminalRecordEnabled, v => _criminalRecordEnabled = v, true); // Ratbite
     }
 
-    public void OnPlayerSpawn(PlayerSpawnCompleteEvent args)
+    public async void OnPlayerSpawn(PlayerSpawnCompleteEvent args)
     {
         if (!TryComp<StationRecordsComponent>(args.Station, out var stationRecords))
             return;
         // Ratbite: skip stowaway records
         if (HasComp<StowawayComponent>(args.Mob)) return;
-        CreateGeneralRecord(args.Station, args.Mob, args.Profile, args.JobId, stationRecords, args.Player);
+        await CreateGeneralRecord(args.Station, args.Mob, args.Profile, args.JobId, stationRecords, args.Player);
     }
 
-    private async void FillPlayerDefaultCriminalRecord(EntityUid station,
+    private async Task FillPlayerDefaultCriminalRecord(EntityUid station,
         String name,
         StationRecordsComponent records,
         ICommonSession session)
@@ -89,7 +96,7 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
 
         var data = await _locator.LookupIdByNameOrIdAsync(session.Name);
 
-        if (data == null)
+        if (data == null || TerminatingOrDeleted(station))
         {
             return;
         }
@@ -141,7 +148,7 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
         }
     }
 
-    private void CreateGeneralRecord(EntityUid station,
+    private async Task CreateGeneralRecord(EntityUid station,
         EntityUid player,
         HumanoidCharacterProfile profile,
         string? jobId,
@@ -171,7 +178,10 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
             profile,
             records);
 
-        FillPlayerDefaultCriminalRecord(station,
+        if (!_criminalRecordEnabled)
+            return;
+
+        await FillPlayerDefaultCriminalRecord(station,
             profile.Name,
             records,
             session);
