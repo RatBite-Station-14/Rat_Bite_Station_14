@@ -18,15 +18,17 @@ public partial class SharedPseudoItemSystem
         if (!Resolve(itemEnt, ref itemEnt.Comp) || !Resolve(storageEnt, ref storageEnt.Comp))
             return false;
 
-        if (!TryComp<MetaDataComponent>(itemEnt, out var metadata))
-            return false;
+        // if (!TryComp<MetaDataComponent>(itemEnt, out var metadata)) // Ratbite: Unused
+        //     return false;
 
         TryComp<ItemComponent>(itemEnt, out var item);
         // If the entity doesn't have an item comp, create a fake one
         // The fake component is never actually added to the entity
         item ??= new ItemComponent
         {
+#pragma warning disable CS0618 // If Owner ever gets nuked this will break but there's no better way to do this
             Owner = itemEnt,
+#pragma warning restore CS0618
             Shape = itemEnt.Comp.Shape,
             Size = itemEnt.Comp.Size,
             StoredOffset = itemEnt.Comp.StoredOffset
