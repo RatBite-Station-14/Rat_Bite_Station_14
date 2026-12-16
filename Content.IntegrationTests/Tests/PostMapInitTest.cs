@@ -139,7 +139,7 @@ namespace Content.IntegrationTests.Tests
             "Meta",           // Not in pool
             "MeteorArena",    // Deathmatch
             "Oasis",
-            "OasisHighPop",
+            // "OasisHighPop",// Ratbite: killed
             "Omega",
             "Opticon", // Ratbite original work
             "Origin",         // Not in pool
@@ -148,7 +148,7 @@ namespace Content.IntegrationTests.Tests
             "Prison",         // Not in pool
             "Reach",
             "Saltern",
-            "Serpentcrest",
+            //"Serpentcrest", // Ratbite: Killed
             "Snowball",
             "TestTeg",        // Dev map
             "Train"           // Not in pool
@@ -174,7 +174,7 @@ namespace Content.IntegrationTests.Tests
             //"Europa",         // Not in pool.
               "Exo",
             //  "Fland",        // kill due to mem
-              "FlandHighPop",
+            //"FlandHighPop",   // Ratbite: Removed
               "Kettle",
             //"Lambda",         // Not in pool
               "Lavatest",       // Dev map
@@ -195,7 +195,7 @@ namespace Content.IntegrationTests.Tests
             //"Prison",         // Not in pool
               "Reach",
               "Saltern",
-              "Serpentcrest",
+            //"Serpentcrest",   // Ratbite: Killed
              // "Snowball", // fuck off not in pool
         };
         // Goobstation edit end
