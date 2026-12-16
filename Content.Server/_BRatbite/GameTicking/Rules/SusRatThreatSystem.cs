@@ -44,6 +44,13 @@ public sealed class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
         new("SusRatCorporateAgent", 2, ["SusRatCorporateAgent"], MinimumPopulation: 40),
     ];
 
+    private static readonly AntagOption[] SingleRoundstartOptions =
+    [
+        new("SusRatTraitor", 8, ["SusRatTraitor"], MinimumPopulation: 10),
+        new("SusRatChangeling", 8, ["SusRatChangeling"], MinimumPopulation: 10),
+        new("SusRatHeretic", 3, ["SusRatHeretic"], MinimumPopulation: 17),
+    ];
+
     private static readonly AntagOption[] MidroundOptions =
     [
         new("TraitorMidround", 4, ["SusRatTraitor", "Traitor", "TraitorMidround"]),
@@ -88,7 +95,10 @@ public sealed class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
         component.MidroundTime = _timing.CurTime + Vary(component.MidroundDelay, component.MidroundVariance);
         component.RoundEnderTime = _timing.CurTime + Vary(component.RoundEnderDelay, component.RoundEnderVariance);
 
-        RollAntags(RoundstartOptions, minTypes: 2, minCount: 1);
+        if (_random.Prob(0.25f) && AntagBudget(_antag.GetTotalPlayerCount(_players.Sessions), 1) >= 2)
+            RollAntags(RoundstartOptions, minTypes: 2, maxTypes: 3, minCount: 1);
+        else
+            RollAntags(SingleRoundstartOptions, minTypes: 1, maxTypes: 1, minCount: 1);
     }
 
     public override void Update(float frameTime)
@@ -100,7 +110,7 @@ public sealed class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
         {
             if (_timing.CurTime >= component.MidroundTime)
             {
-                RollAntags(MidroundOptions, minTypes: 1, minCount: 0);
+                RollAntags(MidroundOptions, minTypes: 1, maxTypes: 3, minCount: 0);
                 component.MidroundTime = _timing.CurTime + Vary(component.MidroundDelay, component.MidroundVariance);
             }
 
@@ -117,7 +127,12 @@ public sealed class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
         return delay * _random.NextFloat(1f - variance, 1f + variance);
     }
 
-    private void RollAntags(AntagOption[] options, int minTypes, int minCount)
+    private static int AntagBudget(int population, int minCount)
+    {
+        return Math.Max(minCount, (int) MathF.Round(population * 0.8f / 10f, MidpointRounding.AwayFromZero));
+    }
+
+    private void RollAntags(AntagOption[] options, int minTypes, int maxTypes, int minCount)
     {
         var population = _antag.GetTotalPlayerCount(_players.Sessions);
         var chaplainPresent = HasAliveJob(ChaplainJob);
@@ -128,9 +143,8 @@ public sealed class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
             .ToList();
 
         _random.Shuffle(eligible);
-        var typeCount = Math.Min(_random.Next(minTypes, 4), eligible.Count);
-        var globalMax = Math.Max(minCount, (int) MathF.Round(population * 0.8f / 10f, MidpointRounding.AwayFromZero));
-        var remainingGlobal = Math.Max(0, globalMax - CountAliveAntags());
+        var typeCount = Math.Min(_random.Next(minTypes, maxTypes + 1), eligible.Count);
+        var remainingGlobal = Math.Max(0, AntagBudget(population, minCount) - CountAliveAntags());
 
         var reserved = typeCount * minCount;
 
