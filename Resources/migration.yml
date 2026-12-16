@@ -1019,3 +1019,6 @@ Gauze10Lingering: Gauze
 
 #2026-08-28 Ratbite: Combat Training removal
 BookCombatTraining: null
+
+#2026-12-16 Ratbite: BloodredCassette got renamed
+BloodredCasette: BloodredCassette
