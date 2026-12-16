@@ -207,7 +207,7 @@ namespace Content.IntegrationTests.Tests
               "Snowball",
               "Terrapin",
               "Tram2",
-            //"Train"           // Not in pool
+              "Train"
         };
         // Goobstation edit end
 
