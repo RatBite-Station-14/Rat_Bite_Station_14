@@ -48,17 +48,8 @@
   parent: BaseGameRule
   components:
   - type: SusRatThreat
-  - type: SubGamemodes
-    rules:
-    - id: SusRatTraitor
-      prob: 1
-      orGroup: SusRatAntag
-    - id: SusRatChangeling
-      prob: 1
-      orGroup: SusRatAntag
-    - id: SusRatHeretic
-      prob: 1
-      orGroup: SusRatAntag
+    midroundDelay: 5400
+    roundEnderDelay: 13500
 
 - type: entity
   id: SusRatTraitor
@@ -131,6 +122,27 @@
       components:
       - type: WeakToHoly
       - type: CanEnchant
+
+- type: entity
+  id: SusRatRevolutionary
+  parent: Revolutionary
+  components:
+  - type: GameRule
+    minPlayers: 0
+
+- type: entity
+  id: SusRatDevil
+  parent: Devil
+  components:
+  - type: GameRule
+    minPlayers: 0
+
+- type: entity
+  id: SusRatCorporateAgent
+  parent: CorporateAgent
+  components:
+  - type: GameRule
+    minPlayers: 0
 
 
 #Ratbite end
