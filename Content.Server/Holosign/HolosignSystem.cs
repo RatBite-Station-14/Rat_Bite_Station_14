@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Server._BRatbite.Clown;
 using Content.Shared.Examine;
 using Content.Shared.Coordinates.Helpers;
 using Content.Shared.PowerCell;
@@ -23,6 +24,7 @@ public sealed class HolosignSystem : EntitySystem
     [Dependency] private readonly SharedMapSystem _map = default!;
     [Dependency] private readonly TagSystem _tag = default!;
     [Dependency] private readonly IMapManager _mapManager = default!;
+    [Dependency] private readonly ClownSystem _clown = default!;
 
     private EntityQuery<PhysicsComponent> _physicsQuery;
     // Goobstation end
@@ -87,6 +89,7 @@ public sealed class HolosignSystem : EntitySystem
             return;
         var holoUid = Spawn(component.SignProto, coords);
         // Goob edit end
+        _clown.ClaimPrank(args.User, holoUid);
         var xform = Transform(holoUid);
         // TODO: Just make the prototype anchored
         if (!xform.Anchored)
