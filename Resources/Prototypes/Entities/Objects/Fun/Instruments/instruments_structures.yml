@@ -156,6 +156,7 @@
   description: Cutting edge music technology, straight from the 90s.
   components:
   - type: Sprite
+    sprite: Objects/Fun/Instruments/daw.rsi
     layers:
     - state: daw-base
     - state: daw-display
@@ -170,3 +171,40 @@
   - type: Instrument
     allowPercussion: true
     allowProgramChange: true
+  - type: Item
+    sprite: Objects/Fun/Instruments/daw.rsi
+    size: Huge
+  - type: MultiHandedItem
+  - type: MeleeWeapon
+    attackRate: 0.6
+    soundHit:
+      collection: MetalBreak
+    damage:
+      types:
+        Blunt: 15
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Blunt: 10
+  - type: DamageOnHit
+    damage:
+      types:
+        Blunt: 10
+  - type: DamageOnLand
+    damage:
+      types:
+        Blunt: 40
+  - type: EmitSoundOnLand
+    sound:
+      collection: MetalBreak
+      params:
+        variation: 0.25
+  - type: HeldSpeedModifier
+    walkModifier: 0.6
+    sprintModifier: 0.6
+  - type: Clothing
+    quickEquip: true
+    slots:
+    - back
+    - suitStorage
+  - type: DamageExaminable
