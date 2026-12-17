@@ -30,10 +30,13 @@ public sealed partial class ClownComponent : Component
     [DataField]
     public EntProtoId PushHorn = "PushHorn";
 
+    [DataField]
+    public float PushStaminaDamage = 25f;
+
     // prevent farming your friends, or atleast making it more annoying to do
 
     [DataField]
-    public FixedPoint2 VictimCap = 5;
+    public FixedPoint2 VictimCap = 10;
 
     [DataField]
     public TimeSpan VictimCapWindow = TimeSpan.FromMinutes(3);
@@ -42,22 +45,53 @@ public sealed partial class ClownComponent : Component
     public TimeSpan StamcritCooldown = TimeSpan.FromSeconds(20);
 
     [DataField]
+    public FixedPoint2 PassiveReward = 3;
+
+    [DataField]
+    public TimeSpan PassiveInterval = TimeSpan.FromMinutes(1);
+
+    [DataField]
+    public TimeSpan SlipHitCooldown = TimeSpan.FromSeconds(10);
+
+    [DataField]
+    public float OwnerlessRange = 15f;
+
+    [DataField]
     public Dictionary<ProtoId<JobPrototype>, float> JobMultipliers = new()
     {
-        { "SecurityCadet", 2f },
-        { "SecurityOfficer", 2f },
-        { "Detective", 2f },
-        { "Warden", 2f },
-        { "RedsightOverseer", 2.5f },
-        { "BlueshieldOfficer", 2.5f },
-        { "NanotrasenRepresentative", 2.5f },
-        { "HeadOfPersonnel", 2.5f },
-        { "ChiefEngineer", 2.5f },
-        { "ChiefMedicalOfficer", 2.5f },
-        { "ResearchDirector", 2.5f },
-        { "Quartermaster", 2.5f },
-        { "Captain", 3f },
-        { "HeadOfSecurity", 3f },
+        { "Janitor", 2f },
+        { "SecurityCadet", 2.5f },
+        { "SecurityOfficer", 2.5f },
+        { "Detective", 2.5f },
+        { "Warden", 2.5f },
+        { "MedOrderly", 2.5f },
+        { "CargoInsurance", 2.5f },
+        { "ScicurityGuard", 2.5f },
+        { "EngiSentry", 2.5f },
+        { "RedsightOverseer", 3.5f },
+        { "BlueshieldOfficer", 3.5f },
+        { "NanotrasenRepresentative", 3.5f },
+        { "HeadOfPersonnel", 3.5f },
+        { "ChiefEngineer", 3.5f },
+        { "ChiefMedicalOfficer", 3.5f },
+        { "ResearchDirector", 3.5f },
+        { "Quartermaster", 3.5f },
+        { "Captain", 3.5f },
+        { "HeadOfSecurity", 3.5f },
+        { "CentralCommandOfficial", 5f },
+        { "NanotrasenCareerTrainer", 5f },
+    };
+
+    [DataField]
+    public HashSet<EntProtoId> SlipWeapons = new()
+    {
+        "BananiumSword",
+    };
+
+    [DataField]
+    public HashSet<EntProtoId> IgnoredSlippers = new()
+    {
+        "WhoopieCushion",
     };
 
     [DataField]
@@ -94,6 +128,9 @@ public sealed partial class ClownComponent : Component
     public EntityUid? UplinkActionEntity;
 
     [ViewVariables]
+    public TimeSpan NextPassiveReward;
+
+    [ViewVariables]
     public Dictionary<EntityUid, TimeSpan> VictimWindowEnd = new();
 
     [ViewVariables]
@@ -101,4 +138,7 @@ public sealed partial class ClownComponent : Component
 
     [ViewVariables]
     public Dictionary<EntityUid, TimeSpan> NextStamcritReward = new();
+
+    [ViewVariables]
+    public Dictionary<EntityUid, TimeSpan> NextSlipHitReward = new();
 }
