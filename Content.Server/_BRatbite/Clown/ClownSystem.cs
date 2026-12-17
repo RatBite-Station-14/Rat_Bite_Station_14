@@ -239,7 +239,7 @@ public sealed class ClownSystem : EntitySystem
         else if (TryComp<ClownAllyComponent>(ent, out var ally))
             owner = ally.Clown;
         else if (IsLubePuddle(ent))
-            owner = FindNearestClown(ent);
+            owner = FindNearestClown(ent, limitRange: false);
 
         if (owner is not { } clownUid || !TryComp<ClownComponent>(clownUid, out var clown))
             return;
@@ -257,7 +257,7 @@ public sealed class ClownSystem : EntitySystem
             && solution.ContainsPrototype(Lube);
     }
 
-    private EntityUid? FindNearestClown(EntityUid near)
+    private EntityUid? FindNearestClown(EntityUid near, bool limitRange = true)
     {
         var nearPos = _transform.GetMapCoordinates(near);
         EntityUid? best = null;
@@ -270,11 +270,12 @@ public sealed class ClownSystem : EntitySystem
                 continue;
 
             var pos = _transform.GetMapCoordinates(uid, xform);
-            if (pos.MapId != nearPos.MapId)
+            var sameMap = pos.MapId == nearPos.MapId;
+            if (!sameMap && limitRange)
                 continue;
 
-            var dist = (pos.Position - nearPos.Position).Length();
-            if (dist > clown.OwnerlessRange || dist >= bestDist)
+            var dist = sameMap ? (pos.Position - nearPos.Position).Length() : float.MaxValue / 2;
+            if ((limitRange && dist > clown.OwnerlessRange) || dist >= bestDist)
                 continue;
 
             best = uid;
