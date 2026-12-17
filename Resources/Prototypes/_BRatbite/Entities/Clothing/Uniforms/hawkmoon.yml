@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitHawkmoon
+  name: hawkmoon jumpsuit
+  description: Muddy colors to hide the blood and dirt you'll rack up wearing it.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/hawkmoon.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/hawkmoon.rsi

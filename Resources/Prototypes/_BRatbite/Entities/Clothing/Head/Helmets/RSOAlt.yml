@@ -1,0 +1,14 @@
+- type: entity
+  parent: [ClothingHeadHelmetArmoredBase, BaseSecurityContraband]
+  id: ClothingHeadHelmetRSOLawAlt
+  name: RSO "Law" helmet
+  description: A helmet often worn by redsight overseers to understate their individual identity and overstate THE LAW.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Helmets/RSOLawhelmAlt.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Helmets/RSOLawhelmAlt.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+    - SecurityHelmet

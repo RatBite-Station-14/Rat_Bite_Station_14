@@ -74,13 +74,13 @@
         id: lungs
   - type: Woundable
     damageContainer: Inorganic
-    integrity: 200
-    integrityCap: 200
-    thresholds:
-      Minor: 180
-      Moderate: 120
-      Severe: 60
-      Critical: 30
+    integrity: 250 # Ratbite 200->250
+    integrityCap: 250 # Ratbite 200->250
+    thresholds: # Ratbite: proportionally increased thresholds
+      Minor: 225
+      Moderate: 150
+      Severe: 75
+      Critical: 37.5
       Mangled: 0
   - type: WoundableVisuals
     thresholds: [ 10, 20, 30, 50, 70, 100 ]

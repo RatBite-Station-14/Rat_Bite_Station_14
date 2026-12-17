@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using Content.IntegrationTests.Tests.Interaction;
+using Content.Shared._BRatbite.Machines;
 
 namespace Content.IntegrationTests.Tests.Construction.Interaction;
 
@@ -27,6 +28,14 @@ public sealed class MachineConstruction : InteractionTest
     [Test]
     public async Task DeconstructProtolathe()
     {
+        await Server.WaitPost(() => // Ratbite: account for Bolting
+        {
+            var uid = SEntMan.GetEntity(Target!.Value);
+            var boltable = SEntMan.GetComponent<BoltableMachineComponent>(uid);
+            boltable.Bolted = false;
+            SEntMan.Dirty(uid, boltable); // remove if the component isn't networked
+        });
+        await RunTicks(5);
         await StartDeconstruction(Protolathe);
         await Interact(Screw, Pry);
         AssertPrototype(MachineFrame);
@@ -47,6 +56,13 @@ public sealed class MachineConstruction : InteractionTest
     {
         // Partially deconstruct a protolathe.
         await SpawnTarget(Protolathe);
+        await Server.WaitPost(() => // Ratbite: account for Bolting
+        {
+            var uid = SEntMan.GetEntity(Target!.Value);
+            var boltable = SEntMan.GetComponent<BoltableMachineComponent>(uid);
+            boltable.Bolted = false;
+            SEntMan.Dirty(uid, boltable); // remove if the component isn't networked
+        });
         await Interact(Screw, Pry, Pry);
         AssertPrototype(MachineFrame);
 

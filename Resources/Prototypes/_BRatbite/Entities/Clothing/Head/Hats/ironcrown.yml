@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingHeadHatBeret
+  id: ClothingHeadHatIronCrown
+  name: iron crown
+  description: A flimsy recreation of the helm of an old king.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Hats/ironcrown.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Hats/ironcrown.rsi

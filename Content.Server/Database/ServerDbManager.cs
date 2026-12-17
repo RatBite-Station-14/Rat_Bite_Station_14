@@ -402,6 +402,12 @@ namespace Content.Server.Database
 
         #endregion
 
+        // Ratbite start - Cybercredits
+        Task<int> GetCybercredits(NetUserId userId);
+        Task<int?> SetCybercredits(NetUserId userId, int balance);
+        Task<int?> ModifyCybercredits(NetUserId userId, int delta, int min, int max);
+        // Ratbite end
+
     }
 
     /// <summary>
@@ -744,6 +750,26 @@ namespace Content.Server.Database
             DbReadOpsMetric.Inc();
             return RunDbCommand(() => _db.ModifyPPpoints(userId, permaSentence));
         }
+
+        // Ratbite start - Cybercredits
+        public Task<int> GetCybercredits(NetUserId userId)
+        {
+            DbReadOpsMetric.Inc();
+            return RunDbCommand(() => _db.GetCybercredits(userId));
+        }
+
+        public Task<int?> SetCybercredits(NetUserId userId, int balance)
+        {
+            DbWriteOpsMetric.Inc();
+            return RunDbCommand(() => _db.SetCybercredits(userId, balance));
+        }
+
+        public Task<int?> ModifyCybercredits(NetUserId userId, int delta, int min, int max)
+        {
+            DbWriteOpsMetric.Inc();
+            return RunDbCommand(() => _db.ModifyCybercredits(userId, delta, min, max));
+        }
+        // Ratbite end
 
         public Task<int> AddConnectionLogAsync(
             NetUserId userId,
