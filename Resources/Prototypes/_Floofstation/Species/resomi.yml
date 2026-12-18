@@ -21,10 +21,10 @@
   # resomi sprites look very wrong when too big or too wide #ratbite: increased max size slightly
   minHeight: 0.80
   defaultHeight: 0.90
-  maxHeight: 1.1
+  maxHeight: 1.15
   minWidth: 0.85
   defaultWidth: 1
-  maxWidth: 1.1
+  maxWidth: 1.15
   # end Goobstation: port EE height/width sliders
 
 - type: speciesBaseSprites
