@@ -4,8 +4,8 @@ meta:
   engineVersion: 270.1.0
   forkId: ""
   forkVersion: ""
-  time: 12/02/2026 12:48:33
-  entityCount: 9859
+  time: 12/18/2026 23:28:31
+  entityCount: 9874
 maps:
 - 1
 grids:
@@ -3599,7 +3599,7 @@ entities:
       pos: 105.5,72.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -77541.56
+      secondsUntilStateChange: -78237.32
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -3637,14 +3637,15 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 92.5,85.5
       parent: 2
-- proto: AirlockBarKitchenLocked
+- proto: AirlockBarKitchenGlassLocked
   entities:
-  - uid: 3135
+  - uid: 885
     components:
     - type: Transform
-      rot: -1.5707963267948966 rad
       pos: 91.5,73.5
       parent: 2
+- proto: AirlockBarKitchenLocked
+  entities:
   - uid: 3136
     components:
     - type: Transform
@@ -3731,19 +3732,19 @@ entities:
       rot: 3.141592653589793 rad
       pos: 101.5,54.5
       parent: 2
-- proto: AirlockChiefEngineerGlassLocked
-  entities:
-  - uid: 4199
-    components:
-    - type: Transform
-      pos: 89.5,48.5
-      parent: 2
 - proto: AirlockChiefEngineerLocked
   entities:
   - uid: 6430
     components:
     - type: Transform
       pos: 72.5,93.5
+      parent: 2
+- proto: AirlockChiefMedicalOfficerGlassLocked
+  entities:
+  - uid: 759
+    components:
+    - type: Transform
+      pos: 89.5,48.5
       parent: 2
 - proto: AirlockCommandGlassLocked
   entities:
@@ -4598,7 +4599,7 @@ entities:
       pos: 106.5,51.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -10903.378
+      secondsUntilStateChange: -11599.134
       state: Opening
     - type: DeviceLinkSink
       invokeCounter: 1
@@ -4759,7 +4760,7 @@ entities:
       pos: 68.5,69.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -34774.86
+      secondsUntilStateChange: -35470.617
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -4779,7 +4780,7 @@ entities:
       pos: 103.5,67.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -28034.768
+      secondsUntilStateChange: -28730.525
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -4909,15 +4910,15 @@ entities:
       parent: 2
 - proto: AnomalyScanner
   entities:
-  - uid: 761
-    components:
-    - type: Transform
-      pos: 72.69543,70.25987
-      parent: 2
   - uid: 762
     components:
     - type: Transform
-      pos: 72.52114,70.4892
+      pos: 73.412766,74.623825
+      parent: 2
+  - uid: 4199
+    components:
+    - type: Transform
+      pos: 73.67058,74.3582
       parent: 2
 - proto: APCBasic
   entities:
@@ -6049,18 +6050,32 @@ entities:
     - type: Transform
       pos: 100.565506,89.33983
       parent: 2
-- proto: Biofabricator
+- proto: Biogenerator
   entities:
   - uid: 2562
     components:
     - type: Transform
       pos: 102.5,81.5
       parent: 2
+    - type: TechnologyDatabase
+      supportedDisciplines:
+      - Industrial
+      - Arsenal
+      - Experimental
+      - CivilianServices
+      - LEGAL
   - uid: 3755
     components:
     - type: Transform
       pos: 75.5,74.5
       parent: 2
+    - type: TechnologyDatabase
+      supportedDisciplines:
+      - Industrial
+      - Arsenal
+      - Experimental
+      - CivilianServices
+      - LEGAL
 - proto: BlastDoor
   entities:
   - uid: 643
@@ -6148,17 +6163,24 @@ entities:
     - type: Transform
       pos: 70.469154,82.70854
       parent: 2
+- proto: BodyBagFolded
+  entities:
+  - uid: 9874
+    components:
+    - type: Transform
+      pos: 94.37395,49.69996
+      parent: 2
 - proto: BookRandom
   entities:
   - uid: 7458
     components:
     - type: Transform
-      pos: 112.63408,60.67331
+      pos: 110.61701,60.53967
       parent: 2
   - uid: 7459
     components:
     - type: Transform
-      pos: 112.40752,60.67331
+      pos: 110.406075,60.406857
       parent: 2
 - proto: BookRandomStory
   entities:
@@ -6201,11 +6223,6 @@ entities:
     - type: Transform
       pos: 108.5,59.5
       parent: 2
-  - uid: 4297
-    components:
-    - type: Transform
-      pos: 109.5,59.5
-      parent: 2
 - proto: BoozeDispenser
   entities:
   - uid: 2053
@@ -6241,6 +6258,11 @@ entities:
     components:
     - type: Transform
       pos: 109.64954,82.645615
+      parent: 2
+  - uid: 9873
+    components:
+    - type: Transform
+      pos: 94.678635,49.70777
       parent: 2
 - proto: BoxFolderBlueThreePapers
   entities:
@@ -24684,6 +24706,13 @@ entities:
     - type: Transform
       pos: 93.5,41.5
       parent: 2
+- proto: ClosetRadiationSuitFilled
+  entities:
+  - uid: 6773
+    components:
+    - type: Transform
+      pos: 67.5,74.5
+      parent: 2
 - proto: ClothingBackpackLMGBattery
   entities:
   - uid: 2147
@@ -24924,6 +24953,38 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 80.5,85.5
       parent: 2
+- proto: ComputerCargoOrdersMedical
+  entities:
+  - uid: 9867
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 102.5,53.5
+      parent: 2
+- proto: ComputerCargoOrdersScience
+  entities:
+  - uid: 4250
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 74.5,71.5
+      parent: 2
+- proto: ComputerCargoOrdersSecurity
+  entities:
+  - uid: 761
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 109.5,76.5
+      parent: 2
+- proto: ComputerCargoOrdersService
+  entities:
+  - uid: 9866
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 101.5,59.5
+      parent: 2
 - proto: ComputerComms
   entities:
   - uid: 1437
@@ -25056,7 +25117,8 @@ entities:
   - uid: 8284
     components:
     - type: Transform
-      pos: 67.5,74.5
+      rot: -1.5707963267948966 rad
+      pos: 67.5,73.5
       parent: 2
     - type: TechnologyDatabase
       supportedDisciplines:
@@ -29879,7 +29941,7 @@ entities:
       pos: 85.5,48.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -15133.474
+      secondsUntilStateChange: -15829.2295
       state: Closing
     - type: Firelock
       emergencyCloseCooldown: 5721.0276143
@@ -43504,7 +43566,7 @@ entities:
   - uid: 9421
     components:
     - type: Transform
-      pos: 72.50255,70.718544
+      pos: 66.20359,74.65589
       parent: 2
 - proto: HolopadAiCore
   entities:
@@ -44240,6 +44302,13 @@ entities:
     components:
     - type: Transform
       pos: 94.5,73.5
+      parent: 2
+- proto: LockerBotanistFilled
+  entities:
+  - uid: 9869
+    components:
+    - type: Transform
+      pos: 78.5,78.5
       parent: 2
 - proto: LockerBrigmedicFilled
   entities:
@@ -45014,6 +45083,11 @@ entities:
     components:
     - type: Transform
       pos: 118.5,67.5
+      parent: 2
+  - uid: 9860
+    components:
+    - type: Transform
+      pos: 112.5,60.5
       parent: 2
 - proto: PaperBin5
   entities:
@@ -45922,13 +45996,6 @@ entities:
     - type: Transform
       pos: 91.5,71.5
       parent: 2
-- proto: PottedPlant20
-  entities:
-  - uid: 759
-    components:
-    - type: Transform
-      pos: 74.5,71.5
-      parent: 2
 - proto: PottedPlant21
   entities:
   - uid: 3159
@@ -45981,19 +46048,12 @@ entities:
     - type: Transform
       pos: 99.5,49.5
       parent: 2
-- proto: PottedPlant28
-  entities:
-  - uid: 4307
-    components:
-    - type: Transform
-      pos: 90.5,53.5
-      parent: 2
 - proto: PottedPlant29
   entities:
-  - uid: 4250
+  - uid: 9868
     components:
     - type: Transform
-      pos: 102.5,53.5
+      pos: 102.5,52.5
       parent: 2
 - proto: PottedPlant3
   entities:
@@ -46029,6 +46089,13 @@ entities:
     components:
     - type: Transform
       pos: 74.5,80.5
+      parent: 2
+- proto: PowerCellRecharger
+  entities:
+  - uid: 9864
+    components:
+    - type: Transform
+      pos: 98.5,51.5
       parent: 2
 - proto: PoweredDimSmallLight
   entities:
@@ -46273,6 +46340,11 @@ entities:
     - type: Transform
       rot: 1.5707963267948966 rad
       pos: 95.5,39.5
+      parent: 2
+  - uid: 9871
+    components:
+    - type: Transform
+      pos: 58.5,60.5
       parent: 2
 - proto: PoweredFloorLight
   entities:
@@ -49717,6 +49789,11 @@ entities:
     - type: Transform
       pos: 120.924286,72.46267
       parent: 2
+  - uid: 9863
+    components:
+    - type: Transform
+      pos: 72.65495,70.561325
+      parent: 2
 - proto: SheetPlasma
   entities:
   - uid: 6500
@@ -49752,6 +49829,11 @@ entities:
       parent: 2
 - proto: SheetPlastic
   entities:
+  - uid: 4297
+    components:
+    - type: Transform
+      pos: 72.24197,70.66178
+      parent: 2
   - uid: 9377
     components:
     - type: Transform
@@ -49778,6 +49860,11 @@ entities:
     components:
     - type: Transform
       pos: 121.70597,72.64757
+      parent: 2
+  - uid: 9862
+    components:
+    - type: Transform
+      pos: 72.39822,70.52897
       parent: 2
 - proto: SheetUranium
   entities:
@@ -51833,15 +51920,15 @@ entities:
     - type: Transform
       pos: 58.5,69.5
       parent: 2
-  - uid: 6773
-    components:
-    - type: Transform
-      pos: 67.5,73.5
-      parent: 2
   - uid: 8188
     components:
     - type: Transform
       pos: 70.5,75.5
+      parent: 2
+  - uid: 9870
+    components:
+    - type: Transform
+      pos: 66.5,73.5
       parent: 2
 - proto: SpawnPointResearchDirector
   entities:
@@ -53514,6 +53601,16 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 120.5,70.5
       parent: 2
+  - uid: 9865
+    components:
+    - type: Transform
+      pos: 98.5,51.5
+      parent: 2
+  - uid: 9872
+    components:
+    - type: Transform
+      pos: 94.5,49.5
+      parent: 2
 - proto: TableWood
   entities:
   - uid: 1435
@@ -54235,6 +54332,13 @@ entities:
     - type: Transform
       pos: 87.5,80.5
       parent: 2
+- proto: VendingMachineChemDrobe
+  entities:
+  - uid: 4307
+    components:
+    - type: Transform
+      pos: 90.5,53.5
+      parent: 2
 - proto: VendingMachineChemicals
   entities:
   - uid: 4213
@@ -54287,6 +54391,13 @@ entities:
     - type: Transform
       pos: 90.5,72.5
       parent: 2
+- proto: VendingMachineCuraDrobe
+  entities:
+  - uid: 9861
+    components:
+    - type: Transform
+      pos: 109.5,59.5
+      parent: 2
 - proto: VendingMachineDinnerware
   entities:
   - uid: 3152
@@ -54315,13 +54426,6 @@ entities:
     - type: Transform
       pos: 74.5,86.5
       parent: 2
-- proto: VendingMachineHydrobe
-  entities:
-  - uid: 885
-    components:
-    - type: Transform
-      pos: 80.5,77.5
-      parent: 2
 - proto: VendingMachineJaniDrobe
   entities:
   - uid: 4110
@@ -54349,6 +54453,13 @@ entities:
     components:
     - type: Transform
       pos: 61.5,61.5
+      parent: 2
+- proto: VendingMachineNutri
+  entities:
+  - uid: 3135
+    components:
+    - type: Transform
+      pos: 80.5,77.5
       parent: 2
 - proto: VendingMachinePwrGame
   entities:
@@ -61653,7 +61764,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -3873.7322
+      secondsUntilStateChange: -4569.489
       state: Opening
     - type: Airlock
       autoClose: False
