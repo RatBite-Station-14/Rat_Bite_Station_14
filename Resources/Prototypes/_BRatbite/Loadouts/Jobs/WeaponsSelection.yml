@@ -85,6 +85,14 @@
     proto: EnergyPistolUnlock
   equipment:
     gloves: ClothingHandsGlovesKravMaga
+
+- type: loadout
+  id: SecurityEnviroKravGloves
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: EnergyPistolUnlock
+  equipment:
+    gloves: ClothingHandsGlovesEnviroglovesKravMaga
 # Security Head Longarms
 
 - type: loadout
