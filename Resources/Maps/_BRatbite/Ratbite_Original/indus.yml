@@ -4,8 +4,8 @@ meta:
   engineVersion: 270.1.0
   forkId: ""
   forkVersion: ""
-  time: 12/17/2026 21:38:30
-  entityCount: 9865
+  time: 12/18/2026 02:04:11
+  entityCount: 9868
 maps:
 - 1
 grids:
@@ -3599,7 +3599,7 @@ entities:
       pos: 105.5,72.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -77846.31
+      secondsUntilStateChange: -77983.805
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -3738,9 +3738,9 @@ entities:
     - type: Transform
       pos: 72.5,93.5
       parent: 2
-- proto: AirlockChiefMedicalOfficerLocked
+- proto: AirlockChiefMedicalOfficerGlassLocked
   entities:
-  - uid: 761
+  - uid: 759
     components:
     - type: Transform
       pos: 89.5,48.5
@@ -4598,7 +4598,7 @@ entities:
       pos: 106.5,51.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -11208.129
+      secondsUntilStateChange: -11345.619
       state: Opening
     - type: DeviceLinkSink
       invokeCounter: 1
@@ -4759,7 +4759,7 @@ entities:
       pos: 68.5,69.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -35079.61
+      secondsUntilStateChange: -35217.1
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -4779,7 +4779,7 @@ entities:
       pos: 103.5,67.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -28339.52
+      secondsUntilStateChange: -28477.01
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -24919,6 +24919,38 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 80.5,85.5
       parent: 2
+- proto: ComputerCargoOrdersMedical
+  entities:
+  - uid: 9867
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 102.5,53.5
+      parent: 2
+- proto: ComputerCargoOrdersScience
+  entities:
+  - uid: 4250
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 74.5,71.5
+      parent: 2
+- proto: ComputerCargoOrdersSecurity
+  entities:
+  - uid: 761
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 109.5,76.5
+      parent: 2
+- proto: ComputerCargoOrdersService
+  entities:
+  - uid: 9866
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 101.5,59.5
+      parent: 2
 - proto: ComputerComms
   entities:
   - uid: 1437
@@ -29874,7 +29906,7 @@ entities:
       pos: 85.5,48.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -15438.225
+      secondsUntilStateChange: -15575.715
       state: Closing
     - type: Firelock
       emergencyCloseCooldown: 5721.0276143
@@ -45922,13 +45954,6 @@ entities:
     - type: Transform
       pos: 91.5,71.5
       parent: 2
-- proto: PottedPlant20
-  entities:
-  - uid: 759
-    components:
-    - type: Transform
-      pos: 74.5,71.5
-      parent: 2
 - proto: PottedPlant21
   entities:
   - uid: 3159
@@ -45983,10 +46008,10 @@ entities:
       parent: 2
 - proto: PottedPlant29
   entities:
-  - uid: 4250
+  - uid: 9868
     components:
     - type: Transform
-      pos: 102.5,53.5
+      pos: 102.5,52.5
       parent: 2
 - proto: PottedPlant3
   entities:
@@ -49760,7 +49785,7 @@ entities:
   - uid: 4297
     components:
     - type: Transform
-      pos: 72.308784,70.09004
+      pos: 72.24197,70.66178
       parent: 2
   - uid: 9377
     components:
@@ -49792,7 +49817,7 @@ entities:
   - uid: 9862
     components:
     - type: Transform
-      pos: 72.49089,70.217575
+      pos: 72.39822,70.52897
       parent: 2
 - proto: SheetUranium
   entities:
@@ -61687,7 +61712,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -4178.4834
+      secondsUntilStateChange: -4315.974
       state: Opening
     - type: Airlock
       autoClose: False
