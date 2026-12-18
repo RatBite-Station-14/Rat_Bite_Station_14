@@ -4,8 +4,8 @@ meta:
   engineVersion: 270.1.0
   forkId: ""
   forkVersion: ""
-  time: 12/18/2026 02:04:11
-  entityCount: 9868
+  time: 12/18/2026 16:24:30
+  entityCount: 9869
 maps:
 - 1
 grids:
@@ -3599,7 +3599,7 @@ entities:
       pos: 105.5,72.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -77983.805
+      secondsUntilStateChange: -78094.055
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -3637,14 +3637,15 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 92.5,85.5
       parent: 2
-- proto: AirlockBarKitchenLocked
+- proto: AirlockBarKitchenGlassLocked
   entities:
-  - uid: 3135
+  - uid: 885
     components:
     - type: Transform
-      rot: -1.5707963267948966 rad
       pos: 91.5,73.5
       parent: 2
+- proto: AirlockBarKitchenLocked
+  entities:
   - uid: 3136
     components:
     - type: Transform
@@ -4598,7 +4599,7 @@ entities:
       pos: 106.5,51.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -11345.619
+      secondsUntilStateChange: -11455.869
       state: Opening
     - type: DeviceLinkSink
       invokeCounter: 1
@@ -4759,7 +4760,7 @@ entities:
       pos: 68.5,69.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -35217.1
+      secondsUntilStateChange: -35327.35
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -4779,7 +4780,7 @@ entities:
       pos: 103.5,67.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -28477.01
+      secondsUntilStateChange: -28587.26
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -29906,7 +29907,7 @@ entities:
       pos: 85.5,48.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -15575.715
+      secondsUntilStateChange: -15685.965
       state: Closing
     - type: Firelock
       emergencyCloseCooldown: 5721.0276143
@@ -44268,6 +44269,13 @@ entities:
     - type: Transform
       pos: 94.5,73.5
       parent: 2
+- proto: LockerBotanistFilled
+  entities:
+  - uid: 9869
+    components:
+    - type: Transform
+      pos: 78.5,78.5
+      parent: 2
 - proto: LockerBrigmedicFilled
   entities:
   - uid: 2473
@@ -54374,13 +54382,6 @@ entities:
     - type: Transform
       pos: 74.5,86.5
       parent: 2
-- proto: VendingMachineHydrobe
-  entities:
-  - uid: 885
-    components:
-    - type: Transform
-      pos: 80.5,77.5
-      parent: 2
 - proto: VendingMachineJaniDrobe
   entities:
   - uid: 4110
@@ -54408,6 +54409,13 @@ entities:
     components:
     - type: Transform
       pos: 61.5,61.5
+      parent: 2
+- proto: VendingMachineNutri
+  entities:
+  - uid: 3135
+    components:
+    - type: Transform
+      pos: 80.5,77.5
       parent: 2
 - proto: VendingMachinePwrGame
   entities:
@@ -61712,7 +61720,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -4315.974
+      secondsUntilStateChange: -4426.224
       state: Opening
     - type: Airlock
       autoClose: False
