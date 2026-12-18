@@ -4,8 +4,8 @@ meta:
   engineVersion: 270.1.0
   forkId: ""
   forkVersion: ""
-  time: 12/18/2026 16:24:30
-  entityCount: 9869
+  time: 12/18/2026 23:28:31
+  entityCount: 9874
 maps:
 - 1
 grids:
@@ -3599,7 +3599,7 @@ entities:
       pos: 105.5,72.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -78094.055
+      secondsUntilStateChange: -78237.32
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -4599,7 +4599,7 @@ entities:
       pos: 106.5,51.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -11455.869
+      secondsUntilStateChange: -11599.134
       state: Opening
     - type: DeviceLinkSink
       invokeCounter: 1
@@ -4760,7 +4760,7 @@ entities:
       pos: 68.5,69.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -35327.35
+      secondsUntilStateChange: -35470.617
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -4780,7 +4780,7 @@ entities:
       pos: 103.5,67.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -28587.26
+      secondsUntilStateChange: -28730.525
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -6050,18 +6050,32 @@ entities:
     - type: Transform
       pos: 100.565506,89.33983
       parent: 2
-- proto: Biofabricator
+- proto: Biogenerator
   entities:
   - uid: 2562
     components:
     - type: Transform
       pos: 102.5,81.5
       parent: 2
+    - type: TechnologyDatabase
+      supportedDisciplines:
+      - Industrial
+      - Arsenal
+      - Experimental
+      - CivilianServices
+      - LEGAL
   - uid: 3755
     components:
     - type: Transform
       pos: 75.5,74.5
       parent: 2
+    - type: TechnologyDatabase
+      supportedDisciplines:
+      - Industrial
+      - Arsenal
+      - Experimental
+      - CivilianServices
+      - LEGAL
 - proto: BlastDoor
   entities:
   - uid: 643
@@ -6148,6 +6162,13 @@ entities:
     components:
     - type: Transform
       pos: 70.469154,82.70854
+      parent: 2
+- proto: BodyBagFolded
+  entities:
+  - uid: 9874
+    components:
+    - type: Transform
+      pos: 94.37395,49.69996
       parent: 2
 - proto: BookRandom
   entities:
@@ -6237,6 +6258,11 @@ entities:
     components:
     - type: Transform
       pos: 109.64954,82.645615
+      parent: 2
+  - uid: 9873
+    components:
+    - type: Transform
+      pos: 94.678635,49.70777
       parent: 2
 - proto: BoxFolderBlueThreePapers
   entities:
@@ -24680,6 +24706,13 @@ entities:
     - type: Transform
       pos: 93.5,41.5
       parent: 2
+- proto: ClosetRadiationSuitFilled
+  entities:
+  - uid: 6773
+    components:
+    - type: Transform
+      pos: 67.5,74.5
+      parent: 2
 - proto: ClothingBackpackLMGBattery
   entities:
   - uid: 2147
@@ -25084,7 +25117,8 @@ entities:
   - uid: 8284
     components:
     - type: Transform
-      pos: 67.5,74.5
+      rot: -1.5707963267948966 rad
+      pos: 67.5,73.5
       parent: 2
     - type: TechnologyDatabase
       supportedDisciplines:
@@ -29907,7 +29941,7 @@ entities:
       pos: 85.5,48.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -15685.965
+      secondsUntilStateChange: -15829.2295
       state: Closing
     - type: Firelock
       emergencyCloseCooldown: 5721.0276143
@@ -46307,6 +46341,11 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 95.5,39.5
       parent: 2
+  - uid: 9871
+    components:
+    - type: Transform
+      pos: 58.5,60.5
+      parent: 2
 - proto: PoweredFloorLight
   entities:
   - uid: 3483
@@ -51881,15 +51920,15 @@ entities:
     - type: Transform
       pos: 58.5,69.5
       parent: 2
-  - uid: 6773
-    components:
-    - type: Transform
-      pos: 67.5,73.5
-      parent: 2
   - uid: 8188
     components:
     - type: Transform
       pos: 70.5,75.5
+      parent: 2
+  - uid: 9870
+    components:
+    - type: Transform
+      pos: 66.5,73.5
       parent: 2
 - proto: SpawnPointResearchDirector
   entities:
@@ -53566,6 +53605,11 @@ entities:
     components:
     - type: Transform
       pos: 98.5,51.5
+      parent: 2
+  - uid: 9872
+    components:
+    - type: Transform
+      pos: 94.5,49.5
       parent: 2
 - proto: TableWood
   entities:
@@ -61720,7 +61764,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -4426.224
+      secondsUntilStateChange: -4569.489
       state: Opening
     - type: Airlock
       autoClose: False
