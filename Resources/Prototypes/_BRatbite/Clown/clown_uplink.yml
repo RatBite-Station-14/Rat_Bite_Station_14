@@ -168,7 +168,7 @@
       task: IdleCompound
 
 - type: entity
-  parent: [ BaseItem, BaseMinorContraband ]
+  parent: [ BaseItem, BaseHonkraband ]
   id: LollyChopClown
   name: lollychop
   description: Fill your buddies' tummies with this delicious candy, harmlessly!
@@ -218,6 +218,7 @@
       task: ClownAllyCompound
   - type: NPCRetaliation
     attackMemoryLength: 30
+  - type: ClownAlly
   - type: Loadout
     prototypes: [ ClownMonkeyGear ]
   - type: NpcFactionMember
@@ -245,6 +246,7 @@
       task: ClownAllyCompound
   - type: NPCRetaliation
     attackMemoryLength: 30
+  - type: ClownAlly
   - type: NpcFactionMember
     factions:
     - Honk
@@ -268,6 +270,7 @@
       task: ClownAllyCompound
   - type: NPCRetaliation
     attackMemoryLength: 30
+  - type: ClownAlly
   - type: NpcFactionMember
     factions:
     - Honk
@@ -306,6 +309,7 @@
       task: ClownAllyCompound
   - type: NPCRetaliation
     attackMemoryLength: 30
+  - type: ClownAlly
   - type: NpcFactionMember
     factions:
     - Honk
@@ -344,7 +348,7 @@
   id: ClownUplinkBananaCreamPie
   productEntity: FoodPieBananaCream
   cost:
-    HonkCredit: 20
+    HonkCredit: 3
   categories:
   - ClownSabotage
   saleBlacklist: true
@@ -361,6 +365,15 @@
 - type: listing
   id: ClownUplinkSoap
   productEntity: Soap
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownSabotage
+  saleBlacklist: true
+
+- type: listing
+  id: ClownUplinkCrayonBox
+  productEntity: CrayonBox
   cost:
     HonkCredit: 2
   categories:
@@ -454,7 +467,7 @@
   productEntity: MobClownSpiderAlly
   description: clown-uplink-clown-spider-desc
   cost:
-    HonkCredit: 90
+    HonkCredit: 75
   categories:
   - ClownAllies
   resetRestockOnPurchase: true
@@ -478,6 +491,15 @@
   - ClownWeapons
 
 - type: listing
+  id: ClownUplinkCapGunAmmo
+  productEntity: SpeedLoaderCap
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownWeapons
+  saleBlacklist: true
+
+- type: listing
   id: ClownUplinkDartBox
   productEntity: BoxDarts
   cost:
@@ -498,7 +520,7 @@
   id: ClownUplinkPieCannon
   productEntity: BorgLauncherCreamPie
   cost:
-    HonkCredit: 200
+    HonkCredit: 110
   categories:
   - ClownWeapons
   resetRestockOnPurchase: true
@@ -539,6 +561,14 @@
   productEntity: BananiumHorn
   cost:
     HonkCredit: 8
+  categories:
+  - ClownSpecial
+
+- type: listing
+  id: ClownUplinkBananaPhone
+  productEntity: BananaPhoneInstrument
+  cost:
+    HonkCredit: 15
   categories:
   - ClownSpecial
 

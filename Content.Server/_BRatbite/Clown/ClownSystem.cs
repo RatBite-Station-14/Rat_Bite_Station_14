@@ -4,6 +4,7 @@ using System.Diagnostics.CodeAnalysis;
 using Content.Goobstation.Common.MartialArts;
 using Content.Goobstation.Maths.FixedPoint;
 using Content.Goobstation.Shared.Vehicles.Clowncar;
+using Content.Server._Goobstation.Wizard.Store;
 using Content.Server.NPC;
 using Content.Server.NPC.Components;
 using Content.Server.NPC.HTN;
@@ -17,11 +18,14 @@ using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Containers;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Components;
+using Content.Shared.Damage.Systems;
 using Content.Shared.Fluids.Components;
 using Content.Shared.Hands;
 using Content.Shared.Hands.EntitySystems;
+using Content.Shared.Humanoid;
 using Content.Shared.Implants.Components;
 using Content.Shared.Inventory;
+using Content.Shared.Item.ItemToggle;
 using Content.Shared.Mind;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
@@ -32,6 +36,7 @@ using Content.Shared.Pointing;
 using Content.Shared.Popups;
 using Content.Shared.Roles.Jobs;
 using Content.Shared.Slippery;
+using Content.Shared.SSDIndicator;
 using Content.Shared.Store;
 using Content.Shared.Store.Components;
 using Content.Shared.Stunnable;
@@ -68,6 +73,9 @@ public sealed class ClownSystem : EntitySystem
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedSolutionContainerSystem _solution = default!;
     [Dependency] private readonly StoreSystem _store = default!;
+    [Dependency] private readonly ItemToggleSystem _toggle = default!;
+    [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private readonly SharedStaminaSystem _stamina = default!;
 
     public override void Initialize()
     {
@@ -85,10 +93,33 @@ public sealed class ClownSystem : EntitySystem
         SubscribeLocalEvent<DragInsertContainerComponent, EntInsertedIntoContainerMessage>(OnInserted);
         SubscribeLocalEvent<ClownComponent, EntInsertedIntoContainerMessage>(OnClownInserted);
         SubscribeLocalEvent<ClownComponent, EntRemovedFromContainerMessage>(OnClownRemoved);
+        SubscribeLocalEvent<ClownAllyComponent, ItemPurchasedEvent>(OnAllyPurchased);
+        SubscribeLocalEvent<ClownAllyComponent, DidUnequipHandEvent>(OnAllyLetGo);
+        SubscribeLocalEvent<ClownAllyComponent, ComboAttackPerformedEvent>(OnAllyAttack);
+        SubscribeLocalEvent<ClownAllyComponent, ThrowEvent>(OnAllyPushed);
+    }
+
+    public override void Update(float frameTime)
+    {
+        base.Update(frameTime);
+
+        var now = _timing.CurTime;
+        var query = EntityQueryEnumerator<ClownComponent>();
+        while (query.MoveNext(out var uid, out var clown))
+        {
+            if (now < clown.NextPassiveReward)
+                continue;
+
+            clown.NextPassiveReward = now + clown.PassiveInterval;
+
+            if (_mobState.IsAlive(uid))
+                Pay((uid, clown), clown.PassiveReward);
+        }
     }
 
     private void OnStartup(Entity<ClownComponent> ent, ref ComponentStartup args)
     {
+        ent.Comp.NextPassiveReward = _timing.CurTime + ent.Comp.PassiveInterval;
         _faction.AddFaction(ent.Owner, HonkFaction);
     }
 
@@ -141,18 +172,59 @@ public sealed class ClownSystem : EntitySystem
         return false;
     }
 
+    public void ClaimPrank(EntityUid user, EntityUid item)
+    {
+        if (ResolveClown(user) is { } clown)
+            EnsureComp<PrankOwnerComponent>(item).Clown = clown;
+    }
+
+    private EntityUid? ResolveClown(EntityUid user)
+    {
+        if (HasComp<ClownComponent>(user))
+            return user;
+
+        if (TryComp<ClownAllyComponent>(user, out var ally) && HasComp<ClownComponent>(ally.Clown))
+            return ally.Clown;
+
+        return null;
+    }
+
+    private void OnAllyPurchased(Entity<ClownAllyComponent> ent, ref ItemPurchasedEvent args)
+    {
+        ent.Comp.Clown = args.Buyer;
+    }
+
     private void OnLetGo(Entity<ClownComponent> ent, ref DidUnequipHandEvent args)
     {
-        if (HasComp<SlipperyComponent>(args.Unequipped)
-            || HasComp<CreamPieComponent>(args.Unequipped)
-            || IsThrownPrank(ent, args.Unequipped))
+        if (IsPrankItem(ent, args.Unequipped))
             EnsureComp<PrankOwnerComponent>(args.Unequipped).Clown = ent.Owner;
+    }
+
+    private void OnAllyLetGo(Entity<ClownAllyComponent> ent, ref DidUnequipHandEvent args)
+    {
+        if (ent.Comp.Clown is not { } clownUid || !TryComp<ClownComponent>(clownUid, out var clown))
+            return;
+
+        if (IsPrankItem((clownUid, clown), args.Unequipped))
+            EnsureComp<PrankOwnerComponent>(args.Unequipped).Clown = clownUid;
+    }
+
+    private bool IsPrankItem(Entity<ClownComponent> clown, EntityUid item)
+    {
+        return HasComp<SlipperyComponent>(item)
+            || HasComp<CreamPieComponent>(item)
+            || IsThrownPrank(clown, item);
     }
 
     private void OnPickedUp(Entity<PrankOwnerComponent> ent, ref GotEquippedHandEvent args)
     {
-        if (args.User != ent.Comp.Clown)
-            RemCompDeferred<PrankOwnerComponent>(ent);
+        if (args.User == ent.Comp.Clown)
+            return;
+
+        if (TryComp<ClownAllyComponent>(args.User, out var ally) && ally.Clown == ent.Comp.Clown)
+            return;
+
+        RemCompDeferred<PrankOwnerComponent>(ent);
     }
 
     private void OnSlip(Entity<SlipperyComponent> ent, ref SlipEvent args)
@@ -161,24 +233,56 @@ public sealed class ClownSystem : EntitySystem
         if (HasComp<KnockedDownComponent>(args.Slipped))
             return;
 
+        EntityUid? owner = null;
         if (TryComp<PrankOwnerComponent>(ent, out var prank))
-        {
-            if (TryComp<ClownComponent>(prank.Clown, out var prankClown))
-                TryReward((prank.Clown, prankClown), args.Slipped, prankClown.SlipReward);
+            owner = prank.Clown;
+        else if (TryComp<ClownAllyComponent>(ent, out var ally))
+            owner = ally.Clown;
+        else if (IsLubePuddle(ent))
+            owner = FindNearestClown(ent, limitRange: false);
+
+        if (owner is not { } clownUid || !TryComp<ClownComponent>(clownUid, out var clown))
             return;
+
+        if (MetaData(ent).EntityPrototype is { } proto && clown.IgnoredSlippers.Contains(proto.ID))
+            return;
+
+        TryReward((clownUid, clown), args.Slipped, clown.SlipReward);
+    }
+
+    private bool IsLubePuddle(Entity<SlipperyComponent> ent)
+    {
+        return TryComp<PuddleComponent>(ent, out var puddle)
+            && _solution.ResolveSolution(ent.Owner, puddle.SolutionName, ref puddle.Solution, out var solution)
+            && solution.ContainsPrototype(Lube);
+    }
+
+    private EntityUid? FindNearestClown(EntityUid near, bool limitRange = true)
+    {
+        var nearPos = _transform.GetMapCoordinates(near);
+        EntityUid? best = null;
+        var bestDist = float.MaxValue;
+
+        var query = EntityQueryEnumerator<ClownComponent, TransformComponent>();
+        while (query.MoveNext(out var uid, out var clown, out var xform))
+        {
+            if (!_mobState.IsAlive(uid) || !TryGetUplink(uid, out _))
+                continue;
+
+            var pos = _transform.GetMapCoordinates(uid, xform);
+            var sameMap = pos.MapId == nearPos.MapId;
+            if (!sameMap && limitRange)
+                continue;
+
+            var dist = sameMap ? (pos.Position - nearPos.Position).Length() : float.MaxValue / 2;
+            if ((limitRange && dist > clown.OwnerlessRange) || dist >= bestDist)
+                continue;
+
+            best = uid;
+            bestDist = dist;
         }
 
-        // puddles don't track who spilled them
-        if (!TryComp<PuddleComponent>(ent, out var puddle))
-            return;
-
-        var query = EntityQueryEnumerator<ClownComponent>();
-        if (!query.MoveNext(out var clownUid, out var clown) || !CanReward((clownUid, clown), args.Slipped))
-            return;
-
-        if (_solution.ResolveSolution(ent.Owner, puddle.SolutionName, ref puddle.Solution, out var solution)
-            && solution.ContainsPrototype(Lube))
-            Reward((clownUid, clown), args.Slipped, clown.SlipReward);
+        return best;
     }
 
     private void OnThrowHit(Entity<PrankOwnerComponent> ent, ref ThrowDoHitEvent args)
@@ -199,11 +303,33 @@ public sealed class ClownSystem : EntitySystem
 
     private void OnPushed(Entity<ClownComponent> ent, ref ThrowEvent args)
     {
-        if (_hands.GetActiveItem(ent.Owner) is not { } held
-            || MetaData(held).EntityPrototype?.ID != ent.Comp.PushHorn.Id)
+        Pushed(ent, ent, args.Thrown);
+    }
+
+    private void OnAllyPushed(Entity<ClownAllyComponent> ent, ref ThrowEvent args)
+    {
+        if (ent.Comp.Clown is { } clownUid && TryComp<ClownComponent>(clownUid, out var clown))
+            Pushed((clownUid, clown), ent, args.Thrown);
+    }
+
+    private void Pushed(Entity<ClownComponent> clown, EntityUid user, EntityUid thrown)
+    {
+        if (_hands.GetActiveItem(user) is not { } held
+            || held == thrown
+            || MetaData(held).EntityPrototype?.ID != clown.Comp.PushHorn.Id)
             return;
 
-        TryReward(ent, args.Thrown, ent.Comp.PushReward);
+        _stamina.TakeStaminaDamage(thrown, clown.Comp.PushStaminaDamage, source: user, with: held);
+
+        if (TryComp<StaminaComponent>(thrown, out var stamina) && stamina.Critical
+            && (!clown.Comp.NextStamcritReward.TryGetValue(thrown, out var next) || _timing.CurTime >= next))
+        {
+            clown.Comp.NextStamcritReward[thrown] = _timing.CurTime + clown.Comp.StamcritCooldown;
+            TryReward(clown, thrown, clown.Comp.StamcritReward);
+            return;
+        }
+
+        TryReward(clown, thrown, clown.Comp.PushReward);
     }
 
     // clown car doesn't track who stuffed someone in
@@ -212,8 +338,7 @@ public sealed class ClownSystem : EntitySystem
         if (!TryComp<ClowncarComponent>(ent, out var car) || args.Container.ID != car.Container)
             return;
 
-        var query = EntityQueryEnumerator<ClownComponent>();
-        if (query.MoveNext(out var clownUid, out var clown))
+        if (FindNearestClown(ent) is { } clownUid && TryComp<ClownComponent>(clownUid, out var clown))
             TryReward((clownUid, clown), args.Entity, clown.KidnapReward);
     }
 
@@ -224,13 +349,38 @@ public sealed class ClownSystem : EntitySystem
 
     private void OnAttack(Entity<ClownComponent> ent, ref ComboAttackPerformedEvent args)
     {
-        if (MetaData(args.Weapon).EntityPrototype is not { } weaponProto
-            || !ent.Comp.Toys.Contains(weaponProto.ID)
+        Attacked(ent, args);
+    }
+
+    private void OnAllyAttack(Entity<ClownAllyComponent> ent, ref ComboAttackPerformedEvent args)
+    {
+        if (ent.Comp.Clown is { } clownUid && TryComp<ClownComponent>(clownUid, out var clown))
+            Attacked((clownUid, clown), args);
+    }
+
+    private void Attacked(Entity<ClownComponent> ent, ComboAttackPerformedEvent args)
+    {
+        if (MetaData(args.Weapon).EntityPrototype is not { } weaponProto)
+            return;
+
+        var now = _timing.CurTime;
+
+        if (ent.Comp.SlipWeapons.Contains(weaponProto.ID)
+            && args.Type is ComboAttackType.Harm or ComboAttackType.HarmLight
+            && _toggle.IsActivated(args.Weapon))
+        {
+            if (!ent.Comp.NextSlipHitReward.TryGetValue(args.Target, out var nextSlip) || now >= nextSlip)
+            {
+                ent.Comp.NextSlipHitReward[args.Target] = now + ent.Comp.SlipHitCooldown;
+                TryReward(ent, args.Target, ent.Comp.SlipReward);
+            }
+        }
+
+        if (!ent.Comp.Toys.Contains(weaponProto.ID)
             || !TryComp<StaminaComponent>(args.Target, out var stamina)
             || !stamina.Critical)
             return;
 
-        var now = _timing.CurTime;
         if (ent.Comp.NextStamcritReward.TryGetValue(args.Target, out var next) && now < next)
             return;
 
@@ -283,18 +433,36 @@ public sealed class ClownSystem : EntitySystem
 
     private void TryReward(Entity<ClownComponent> clown, EntityUid victim, FixedPoint2 baseAmount)
     {
-        if (CanReward(clown, victim))
-            Reward(clown, victim, baseAmount);
+        if (!IsValidVictim(victim))
+            return;
+
+        if (IsCapped(clown, victim))
+        {
+            _popup.PopupEntity(Loc.GetString("clown-honk-credits-capped"), clown, clown);
+            return;
+        }
+
+        Reward(clown, victim, baseAmount);
     }
 
-    private bool CanReward(Entity<ClownComponent> clown, EntityUid victim)
+    private bool IsValidVictim(EntityUid victim)
     {
-        if (HasComp<ClownComponent>(victim) || !HasComp<ActorComponent>(victim) || !_mobState.IsAlive(victim))
+        if (HasComp<ClownComponent>(victim)
+            || HasComp<ClownAllyComponent>(victim)
+            || _faction.IsMember(victim, HonkFaction)
+            || !HasComp<HumanoidAppearanceComponent>(victim)
+            || !HasComp<ActorComponent>(victim)
+            || !_mobState.IsAlive(victim))
             return false;
 
-        return !clown.Comp.VictimWindowEnd.TryGetValue(victim, out var windowEnd)
-            || _timing.CurTime >= windowEnd
-            || clown.Comp.VictimEarned[victim] < clown.Comp.VictimCap;
+        return !TryComp<SSDIndicatorComponent>(victim, out var ssd) || !ssd.IsSSD;
+    }
+
+    private bool IsCapped(Entity<ClownComponent> clown, EntityUid victim)
+    {
+        return clown.Comp.VictimWindowEnd.TryGetValue(victim, out var windowEnd)
+            && _timing.CurTime < windowEnd
+            && clown.Comp.VictimEarned.GetValueOrDefault(victim) >= clown.Comp.VictimCap;
     }
 
     private void Reward(Entity<ClownComponent> clown, EntityUid victim, FixedPoint2 baseAmount)
@@ -316,7 +484,11 @@ public sealed class ClownSystem : EntitySystem
 
         var amount = baseAmount * multiplier;
         clown.Comp.VictimEarned[victim] += amount;
+        Pay(clown, amount);
+    }
 
+    private void Pay(Entity<ClownComponent> clown, FixedPoint2 amount)
+    {
         if (!TryGetUplink(clown, out var uplink))
             return;
 
