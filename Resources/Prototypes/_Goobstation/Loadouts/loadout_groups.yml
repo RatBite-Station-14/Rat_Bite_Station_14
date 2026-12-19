@@ -1640,6 +1640,7 @@
   hidden: true
   loadouts:
   - LoadoutSpeciesPlasma
+  - LoadoutSpeciesPlasmaSecurity
 
 # Virologist
 
