@@ -11,6 +11,7 @@
   - GrenadeDummy
   - LegalFakeNukeDisk
   - LegalSyndieTrickyBomb
+  - LegalLanternFlash
   position: -6,-6 # Goobstation R&D Console rework
   technologyPrerequisites:
   - AlternativeResearch
