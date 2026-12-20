@@ -20,3 +20,10 @@
   values:
     prefix: plushies-sleeperbot-
     count: 17
+
+- type: localizedDataset
+  id: PlushiesDanBongos
+  values:
+    prefix: plushies-danbongos-
+    count: 14
+    

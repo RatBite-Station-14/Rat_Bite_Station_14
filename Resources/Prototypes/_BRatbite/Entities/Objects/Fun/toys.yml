@@ -402,6 +402,18 @@
     canCreateVacuum: false
     deleteAfterExplosion: false
     repeatable: true
+
+- type: entity
+  parent: BaseTalkingPlushie
+  id: PlushieDanBongos #Made by ColonelNothing for JohnnySalami
+  name: Dan Bongos Plush
+  description: A plush of one of CentComm's most enigmatic employees. Smells of alcoholic lemonade and makes you crave a cigarette.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Fun/Plushies/danbongos.rsi
+    state: icon
+  - type: Item
+    sprite: _BRatBites/Objects/Fun/Plushies/danbongos.rsi
   - type: Extractable
     grindableSolutionName: grindable
   - type: SolutionContainerManager
@@ -439,7 +451,7 @@
 
 - type: entity
   parent: BasePlushie
-  id: PlushieCalico
+  id: PlushieCalico #Made by colonelnothing
   name: calico martin plushie
   description: A cute marketable plushie of Calico Martin.
   components:
@@ -493,7 +505,7 @@
 
 - type: entity
   parent: BasePlushie
-  id: PlushieYacko
+  id: PlushieYacko #Made by ColonelNothing 
   name: yacko shav plushie
   description: A cute marketable plushie of Yacko Shav.
   components:
