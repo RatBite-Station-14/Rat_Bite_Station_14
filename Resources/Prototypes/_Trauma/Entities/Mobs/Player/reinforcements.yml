@@ -61,6 +61,17 @@
     back: ClothingBackpackHydroponics
 
 - type: startingGear
+  id: JanitorReinforcement
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitJanitor
+    shoes: ClothingShoesGaloshes
+    id: JanitorPDA
+    ears: ClothingHeadsetService
+    back: ClothingBackpack
+    gloves: ClothingHandsGlovesJanitor
+    belt: ClothingBeltJanitorFilled
+
+- type: startingGear
   id: EngineerReinforcement
   equipment:
     jumpsuit: ClothingUniformJumpsuitEngineering

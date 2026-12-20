@@ -15,7 +15,7 @@ namespace Content.IntegrationTests.Tests.Chemistry
     [TestOf(typeof(ReactionPrototype))]
     public sealed class TryAllReactionsTest
     {
-        [TestPrototypes]
+        [TestPrototypes] // Ratbite: increases max test solutionn container volume to 1000
         private const string Prototypes = @"
 - type: entity
   id: TestSolutionContainer
@@ -23,7 +23,7 @@ namespace Content.IntegrationTests.Tests.Chemistry
   - type: SolutionContainerManager
     solutions:
       beaker:
-        maxVol: 50
+        maxVol: 1000
         canMix: true";
 
         [Test]

@@ -1,0 +1,9 @@
+- type: entity
+  parent: ClothingUniformJumpsuitReporter
+  id: ClothingUniformJumpsuitReporterAlt
+  description: I want pictures of Owlman on my desk, damnit.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Uniforms/ReporterAlt.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Uniforms/ReporterAlt.rsi

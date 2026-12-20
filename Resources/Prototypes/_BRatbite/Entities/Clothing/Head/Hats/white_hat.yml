@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingHeadHatJester
+  id: ClothingHeadHatWhiteHat
+  name: white hat
+  description: Wearing this makes you want to bet it all on 17 black.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Head/Hats/white_hat.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/Head/Hats/white_hat.rsi

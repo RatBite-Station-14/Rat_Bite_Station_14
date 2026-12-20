@@ -1,6 +1,7 @@
 ﻿{
     "version": 1,
-    "license": "CC-0",
+    "license": "CC0-1.0",
+    "copyright": "By verdant (Github)",
     "size": {
         "x": 16,
         "y": 16

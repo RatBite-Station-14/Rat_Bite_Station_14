@@ -176,7 +176,7 @@ public sealed class BodySetupTest
             {
                 Assert.That(dummy, Is.Not.EqualTo(EntityUid.Invalid));
                 var handCount = handsSys.EnumerateHands(dummy).Count();
-                Assert.That(handCount, Is.GreaterThanOrEqualTo(2), $"hands {speciesPrototype.ID}({speciesPrototype.Prototype})");
+                Assert.That(handCount, Is.GreaterThanOrEqualTo(1), $"hands {speciesPrototype.ID}({speciesPrototype.Prototype})"); // 2->1 Ratbite: Alulalo
             });
 
         }
@@ -403,7 +403,8 @@ public sealed class BodySetupTest
                 }
 
                 Assert.That(mobStateSystem.IsDead(entity, mobState),
-                    $"Entity {entityProto.ID} should be dead after taking lethal damage ({lethalDamage}), but isn't.");
+                    $"Entity {entityProto.ID} should be dead after taking lethal damage ({lethalDamage}), but isn't. " +
+                    $"Total={damageable.TotalDamage}, state={mobState.CurrentState}, body={body?.BodyType}");
             }
         });
 

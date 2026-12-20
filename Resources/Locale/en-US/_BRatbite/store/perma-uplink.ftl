@@ -6,6 +6,4 @@ store-preset-name-perma-uplink = Perma Uplink
 
 store-currency-display-permapoint = Perma Points
 
-store-category-perma-entertainment = Entertainment
-store-category-perma-botany = Botany
-store-category-perma-music = Music
+store-category-perma-wearables = Wearables

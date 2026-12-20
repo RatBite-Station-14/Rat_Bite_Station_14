@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingOuterPonchoClassic
+  id: ClothingOuterRobesPurpleCloth
+  name: purple cloth
+  description: A cheap imitation of a royal's rags.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/OuterClothing/Misc/purplecloth.rsi
+  - type: Clothing
+    sprite: _BRatBites/Clothing/OuterClothing/Misc/purplecloth.rsi

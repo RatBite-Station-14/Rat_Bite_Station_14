@@ -101,8 +101,8 @@
   - type: RandomHumanoidAppearance
   - type: RandomMetadata
     nameSegments:
-    - NamesFirst
-    - NamesLast
+    - NamesGingerbreadFirst
+    - NamesGingerbreadLast
     nameFormat: name-format-standard
 
 - type: entity
