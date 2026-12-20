@@ -110,11 +110,12 @@ public sealed class ChasingWalkSystem : VirtualController
         }
     }
 
-    // Ratbite
+    // Ratbite begin
     public bool SetReverse(Entity<ChasingWalkComponent?> ent, bool value)
     {
-        if (!Resolve(ent.Owner, ref ent.Comp)) return false;
+        if (!Resolve(ent.Owner, ref ent.Comp, false)) return false; // Ratbite: Don't log missing
         ent.Comp.Reverse = value;
         return true;
     }
+    // Ratbite end
 }
