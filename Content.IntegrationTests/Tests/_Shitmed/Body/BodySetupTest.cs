@@ -403,7 +403,8 @@ public sealed class BodySetupTest
                 }
 
                 Assert.That(mobStateSystem.IsDead(entity, mobState),
-                    $"Entity {entityProto.ID} should be dead after taking lethal damage ({lethalDamage}), but isn't.");
+                    $"Entity {entityProto.ID} should be dead after taking lethal damage ({lethalDamage}), but isn't. " +
+                    $"Total={damageable.TotalDamage}, state={mobState.CurrentState}, body={body?.BodyType}");
             }
         });
 

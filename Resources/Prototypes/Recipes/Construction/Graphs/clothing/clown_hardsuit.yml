@@ -11,6 +11,9 @@
             - material: Cloth
               amount: 5
               doAfter: 1
+            - material: Steel
+              amount: 5
+              doAfter: 1
             - tag: SuitEVA
               name: construction-graph-tag-eva-suit
               icon:
