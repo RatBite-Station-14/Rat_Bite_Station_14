@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using Content.IntegrationTests.Tests.Interaction;
+using Content.Server.Wires;
+using Content.Shared._BRatbite.Machines;
 
 namespace Content.IntegrationTests.Tests.Construction.Interaction;
 
@@ -28,6 +30,16 @@ public sealed class MachineConstruction : InteractionTest
     public async Task DeconstructProtolathe()
     {
         await StartDeconstruction(Protolathe);
+        await Server.WaitPost(() => // Ratbite: account for Bolting/Wires
+        {
+            var uid = SEntMan.GetEntity(Target!.Value);
+            var boltable = SEntMan.GetComponent<BoltableMachineComponent>(uid);
+            var wireComp = SEntMan.GetComponent<WiresComponent>(uid);
+            boltable.Bolted = false;
+            SEntMan.RemoveComponent<WiresComponent>(uid);
+            SEntMan.Dirty(uid, boltable);
+        });
+        await RunTicks(5);
         await Interact(Screw, Pry);
         AssertPrototype(MachineFrame);
         await Interact(Pry, Cut);
@@ -47,6 +59,16 @@ public sealed class MachineConstruction : InteractionTest
     {
         // Partially deconstruct a protolathe.
         await SpawnTarget(Protolathe);
+        await Server.WaitPost(() => // Ratbite: account for Bolting/Wires
+        {
+            var uid = SEntMan.GetEntity(Target!.Value);
+            var boltable = SEntMan.GetComponent<BoltableMachineComponent>(uid);
+            var wireComp = SEntMan.GetComponent<WiresComponent>(uid);
+            boltable.Bolted = false;
+            SEntMan.RemoveComponent<WiresComponent>(uid);
+            SEntMan.Dirty(uid, boltable);
+        });
+        await RunTicks(5);
         await Interact(Screw, Pry, Pry);
         AssertPrototype(MachineFrame);
 
