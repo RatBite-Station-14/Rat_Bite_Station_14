@@ -7,10 +7,12 @@ using Content.Shared.Chemistry;
 using Content.Shared.Chemistry.Events;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.CombatMode;
+using Content.Shared.Damage;  // Ratbite
 using Content.Shared.Damage.Systems;
 using Content.Shared.EntityConditions;
 using Content.Shared.EntityConditions.Conditions.Body;
-using Content.Shared.EntityEffects.Effects.Damage;
+using Content.Shared.EntityEffects.Effects;  // Ratbite
+// using Content.Shared.EntityEffects.Effects.Damage;    Ratbite - doesnt exist here
 using Content.Shared.Examine;
 using Content.Shared.Humanoid;
 using Content.Shared.IdentityManagement;

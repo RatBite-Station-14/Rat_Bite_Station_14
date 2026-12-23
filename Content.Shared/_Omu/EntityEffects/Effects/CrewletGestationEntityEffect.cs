@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 
-using Content.Shared.FixedPoint;
+using Content.Goobstation.Maths.FixedPoint; // Ratbite
+// using Content.Shared.FixedPoint;            Ratbite - doesnt exist here
 using Content.Shared.EntityEffects;
 using Robust.Shared.Prototypes;
 

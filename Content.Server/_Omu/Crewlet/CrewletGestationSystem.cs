@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 
 using System.Numerics;
-using Content.Shared.FixedPoint;
+using Content.Goobstation.Maths.FixedPoint; // Ratbite
+// using Content.Shared.FixedPoint;            Ratbite - doesnt exist here
 using Content.Shared._Omu.EntityEffects.Effects;
 using Content.Server.Administration.Logs;
 using Content.Server.Chat.Managers;

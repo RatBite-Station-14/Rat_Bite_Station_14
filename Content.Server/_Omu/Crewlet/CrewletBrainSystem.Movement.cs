@@ -89,11 +89,9 @@ public sealed partial class CrewletBrainSystem
         return CrewletMove.Moving;
     }
 
-    private EntityCoordinates ToGridCoordinates(MapCoordinates spot)
+    private EntityCoordinates ToGridCoordinates(MapCoordinates spot, EntityUid ent) // Ratbite - added ent
     {
-        return _map.TryFindGridAt(spot, out var grid, out _)
-            ? _transform.ToCoordinates(grid, spot)
-            : _transform.ToCoordinates(spot);
+        return _map.MapToGrid(ent, spot); // Ratbite - i am C# mastermind (replaced function from TryFindGridAt since we dont have that)
     }
 
     private void StopMoving(EntityUid uid)

@@ -133,7 +133,7 @@ public sealed partial class CrewletBrainSystem
             Say(ent, Loc.GetString(brain.RecallLine, ("name", CrewletSystem.GetShortName(Name(owner)))));
             SpawnAtPosition(brain.PortalEffect, Transform(ent).Coordinates);
 
-            var landing = ToGridCoordinates(_transform.GetMapCoordinates(owner));
+            var landing = ToGridCoordinates(_transform.GetMapCoordinates(owner), ent); // Ratbite - see comment in ToGridCoordinates
             SpawnAtPosition(brain.PortalEffect, landing);
             _popup.PopupEntity(Loc.GetString(brain.DreadText), owner, owner, PopupType.MediumCaution);
 

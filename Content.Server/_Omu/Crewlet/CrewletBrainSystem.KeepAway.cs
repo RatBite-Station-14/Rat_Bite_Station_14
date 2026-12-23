@@ -113,7 +113,7 @@ public sealed partial class CrewletBrainSystem
         foreach (var angle in RefugeAngles)
         {
             var spot = danger + new Angle(angle).RotateVec(heading) * radius;
-            var coordinates = ToGridCoordinates(new MapCoordinates(spot, xform.MapID));
+            var coordinates = ToGridCoordinates(new MapCoordinates(spot, xform.MapID), xform.ParentUid); // Ratbite - see comment in ToGridCoordinates
             if (_turf.GetTileRef(coordinates) is not { } tile
                 || _turf.IsSpace(tile)
                 || _turf.IsTileBlocked(tile, CollisionGroup.MobMask)

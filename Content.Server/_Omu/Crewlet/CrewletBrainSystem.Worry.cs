@@ -1,8 +1,10 @@
 // SPDX-License-Identifier: MIT
 
 using System.Numerics;
-using Content.Shared.FixedPoint;
-using Content.Shared.Damage.Systems;
+using Content.Goobstation.Maths.FixedPoint;  // Ratbite
+using Content.Shared.Damage;                 // Ratbite
+// using Content.Shared.FixedPoint;             Ratbite - doesnt exist here
+// using Content.Shared.Damage.Systems;         Ratbite - ditto
 using Robust.Shared.Map;
 
 namespace Content.Server._Omu.Crewlet;

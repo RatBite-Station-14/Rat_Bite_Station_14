@@ -154,7 +154,7 @@ public sealed partial class CrewletBrainSystem
         for (var attempt = 0; attempt < WanderAttempts; attempt++)
         {
             var spot = origin.Offset(_random.NextVector2(radius));
-            var coordinates = ToGridCoordinates(spot);
+            var coordinates = ToGridCoordinates(spot, ent); // Ratbite - see comment in ToGridCoordinates
             if (_turf.GetTileRef(coordinates) is { } tile
                 && !_turf.IsSpace(tile)
                 && !_turf.IsTileBlocked(tile, CollisionGroup.MobMask)
