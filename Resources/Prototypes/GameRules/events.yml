@@ -34,6 +34,7 @@
     - id: FloorGoblinMidRound # Goobstation
     - id: ClownGoblinMigration # Goobstation - New Midrounds
     # - id: SantaClausSpawn # Goobstation, remove after new year
+    - id: CrewletOmen # Omu
 
 - type: entityTable
   id: BasicAntagEventsTable
