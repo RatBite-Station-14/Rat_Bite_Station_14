@@ -18,7 +18,7 @@
   - Male
   - Female
   # begin Goobstation: port EE height/width sliders
-  # resomi sprites look very wrong when too big or too wide #ratbite: increased max size slightly
+  # resomi sprites look very wrong when too big or too wide #ratbite: increased max size slightly a
   minHeight: 0.80
   defaultHeight: 0.90
   maxHeight: 1.15
