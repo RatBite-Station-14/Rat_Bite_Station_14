@@ -36,9 +36,6 @@
     # - id: SantaClausSpawn # Goobstation, remove after new year
     - id: CrewletOmen # Omu
 
-    - !type:NestedSelector # Goobstation
-      tableId: FestiveEventTable
-
 - type: entityTable
   id: BasicAntagEventsTable
   table: !type:AllSelector # we need to pass a list of rules, since rules have further restrictions to consider via StationEventComp
