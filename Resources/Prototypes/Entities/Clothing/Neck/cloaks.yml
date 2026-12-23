@@ -65,6 +65,7 @@
     sprite: _Goobstation/Clothing/Neck/Ensembles/ChiefEngineer/whitece.rsi # Goob Station - ensemble resprite
   - type: Clothing
     sprite: _Goobstation/Clothing/Neck/Ensembles/ChiefEngineer/whitece.rsi # Goob Station - ensemble resprite
+    equippedState: both-equipped-NECK # Ratbite: fixes this to work
   - type: StealTarget
     stealGroup: HeadCloak
 
