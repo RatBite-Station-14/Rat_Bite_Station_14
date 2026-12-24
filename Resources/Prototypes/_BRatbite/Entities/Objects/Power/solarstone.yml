@@ -1,0 +1,31 @@
+- type: entity
+  parent: BasePowerCell
+  id: PowerCellSolarstone
+  name: solarstone
+  description: An ancient stone that hums with power. Very slowly recharges by itself.
+  suffix: Full
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PowerCellVisualLayers.Base" ]
+      state: solarstone
+    - map: [ "enum.PowerCellVisualLayers.Unshaded" ]
+      state: o2
+      shader: unshaded
+  - type: Battery
+    maxCharge: 720
+    startingCharge: 720
+  - type: BatterySelfRecharger
+    autoRechargeRate: 24 # takes 2 minutes to charge itself back to full
+    canEmp: true
+  - type: BatteryAmmoProvider # goob edit - battery hitscan buff
+    proto: MediumRedLaser
+    fireCost: 180 # 4 shots
+  - type: PhysicalComposition #Goobstation - Recycle update
+    materialComposition:
+      Steel: 100
+      Glass: 75
+      Uranium: 25
+      Gold: 12
+    chemicalComposition:
+      Zinc: 20

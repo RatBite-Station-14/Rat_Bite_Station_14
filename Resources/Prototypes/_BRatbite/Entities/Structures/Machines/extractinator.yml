@@ -1,0 +1,45 @@
+- type: entity
+  parent: BaseMachinePowered
+  id: Extractinator
+  name: extractinator
+  description: A machine that carefully excavates objects buried years ago.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Structures/Machines/extractinator.rsi
+    layers:
+    - state: unpowered
+      map: ["enum.ItemConverterVisualLayers.Base"]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        enum.ItemConverterVisualLayers.Base:
+          True: { state: powered }
+          False: { state: unpowered }
+      enum.ItemConverterVisuals.Converting:
+        enum.ItemConverterVisualLayers.Base:
+          True: { state: converting }
+          False: { state: powered }
+  - type: Machine
+    board: ExtractinatorCircuitboard
+  - type: Construction
+    graph: Machine
+    node: machine
+    containers:
+    - machine_board
+    - machine_parts
+  - type: ApcPowerReceiver
+    powerLoad: 500
+  - type: AmbientSound
+    enabled: false
+    range: 5
+    volume: -5
+    sound:
+      path: /Audio/_BRatbite/extractinator/extract.ogg
+  - type: ItemConverter
+    inputPrototype: BuriedObject
+    outputPrototype: RandomExtractinatorSpawner
+    delay: 10
+    volume: -5
+    sound:
+      path: /Audio/_BRatbite/extractinator/extract.ogg

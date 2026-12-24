@@ -1,0 +1,44 @@
+- type: stack
+  id: AshwalkerSalve
+  name: ashwalker salve
+  icon: { sprite: _BRatBites/Objects/Specific/Medical/ashwalker_salve.rsi, state: icon }
+  spawn: AshwalkerSalve1
+  maxCount: 5
+
+- type: entity
+  parent: BaseHealingItem
+  id: AshwalkerSalve1
+  name: ashwalker salve
+  description: A preserved sample of mashed up goliath guts mixed with ancient volcanic ash that promotes blood coagulation. Highly effective and disgusting.
+  suffix: Single
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Specific/Medical/ashwalker_salve.rsi
+    state: icon
+  - type: Item
+    size: Normal
+  - type: Stack
+    stackType: AshwalkerSalve
+    count: 1
+  - type: Healing
+    delay: 5
+    damageContainers:
+    - Biological
+    damage:
+      groups:
+        Brute: -30
+        Burn: -30
+    bloodlossModifier: -10
+    modifyBloodLevel: -10
+    healingBeginSound:
+      path: /Audio/Items/Medical/ointment_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/ointment_end.ogg
+
+- type: entity
+  parent: AshwalkerSalve1
+  id: AshwalkerSalve5
+  suffix: Full
+  components:
+  - type: Stack
+    count: 5
