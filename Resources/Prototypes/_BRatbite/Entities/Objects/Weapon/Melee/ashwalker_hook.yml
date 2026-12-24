@@ -1,0 +1,58 @@
+- type: entity
+  name: ashwalker hook
+  parent: BaseBallBat
+  id: AshwalkerHook
+  description: An ancient hooking weapon made of dead wood and bone.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Weapon/Melee/ashwalker_hook.rsi
+    state: icon
+  - type: MeleeWeapon
+    animationRotation: -135 # WWDP
+    heavyStaminaCost: 15 # goob edit
+    wideAnimationRotation: -135
+    attackRate: 0.8
+    damage:
+      types:
+        Blunt: 6.5
+        Structural: 4
+        Piercing: 4
+    soundHit:
+      collection: MetalThud
+  - type: Wieldable
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Blunt: 3
+        Structural: 2
+        Piercing: 3
+ # - type: StaminaDamageOnHit # goob - bat makes you hurt and tired (but not as much as the real stun stick)
+ #   damage: 12 # ratbite removes stam dam from bat
+  - type: MeleeThrowOnHit # Goobstation
+    distance: -0.75
+    speed: 5
+  - type: Item
+    size: Large # Goob edit
+    storedRotation: 90 # Goob
+    shape:
+    - 0,0,0,3
+    storedSprite:
+      state: storage
+      sprite: _BRatBites/Objects/Weapon/Melee/ashwalker_hook.rsi
+  - type: Tool
+    qualities:
+    - Rolling
+    speedModifier: 0.75 # a bit unwieldly but does the job
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - back
+  - type: UseDelay
+    delay: 1
+  - type: PhysicalComposition
+    materialComposition:
+      Wood: 250
+  - type: Tag
+    tags:
+    - BaseballBat
+  - type: UndetectableContraband #Goobstation-Contraband detector

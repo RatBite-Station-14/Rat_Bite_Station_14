@@ -1,0 +1,19 @@
+- type: entity
+  parent: BaseItem
+  id: ScurretCharm
+  name: scurret charm
+  description: A crude stone shaped to resemble a friendly creature. Holding it makes you feel swifter. Wawa.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Misc/scurretcharm.rsi
+    state: icon
+  - type: Item
+    sprite: _BRatBites/Objects/Misc/scurretcharm.rsi
+    size: Small
+  - type: HeldSpeedModifier
+    walkModifier: 1.15
+    sprintModifier: 1.15
+  - type: EmitSoundOnUse
+    sound: /Audio/Animals/wawa_chillin.ogg
+  - type: UseDelay
+    delay: 3

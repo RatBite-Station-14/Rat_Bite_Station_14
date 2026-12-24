@@ -1,0 +1,47 @@
+- type: entity
+  parent: DrinkBase
+  id: DrinkGoblet
+  name: goblet
+  description: An ornate cup suitable for holding beverages.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Misc/goblet.rsi
+    state: icon
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+  - type: FitsInDispenser
+    solution: drink
+  - type: StaticPrice
+    price: 100
+
+- type: entity
+  parent: DrinkGoblet
+  id: DrinkGobletBlood
+  name: blood goblet
+  description: A cursed cup that keeps spilling with blood.
+  components:
+  - type: SolutionRegeneration
+    solution: drink
+    generated:
+      reagents:
+      - ReagentId: Blood
+        Quantity: 0.05
+  - type: StaticPrice
+    price: 500
+
+- type: entity
+  parent: DrinkGoblet
+  id: DrinkGobletWater
+  name: blessed goblet
+  description: A blessed cup that never runs out of water.
+  components:
+  - type: SolutionRegeneration
+    solution: drink
+    generated:
+      reagents:
+      - ReagentId: Water
+        Quantity: 0.05
+  - type: StaticPrice
+    price: 500
