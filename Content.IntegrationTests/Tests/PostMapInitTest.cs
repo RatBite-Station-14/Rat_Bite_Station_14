@@ -117,6 +117,7 @@ namespace Content.IntegrationTests.Tests
             "Atlas",
             "Bagel",
             "Barratry",
+            "Border",         // Ratbite Original Work
             // "Box",         // Ratbite: Nuked
             "CentComm",       // CentComm
             //"Chloris",      // Ratbite: Nuked
