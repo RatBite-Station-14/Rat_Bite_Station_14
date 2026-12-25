@@ -168,6 +168,7 @@ namespace Content.IntegrationTests.Tests
               "Atlas",
               "Bagel",
               "Barratry",
+              "Border",         // Ratbite Original Work
             //"Box",            // Not in pool
               "CentComm",      // CentComm
             //"Chloris",
