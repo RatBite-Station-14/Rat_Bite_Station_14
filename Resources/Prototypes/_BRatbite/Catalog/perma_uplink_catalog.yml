@@ -2,6 +2,8 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
+# Wearables
+
 - type: listing
   id: PermaUplinkCheapSunglasses
   productEntity: ClothingEyesGlassesCheapSunglasses
@@ -41,3 +43,47 @@
     PermaPoint: 1
   categories:
   - PermaWearables
+
+# Entertainment
+
+- type: listing
+  id: PermaUplinkChess
+  productEntity: ChessBoard
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaEntertainment
+
+- type: listing
+  id: PermaUplinkDice
+  productEntity: DiceBag
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaEntertainment
+
+- type: listing
+  id: PermaUplinkCards
+  productEntity: CardDeckBlack
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaEntertainment
+
+# Music
+
+- type: listing
+  id: PermaUplinkHeadphones
+  productEntity: ClothingMultipleHeadphones
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaMusic
+
+- type: listing
+  id: PermaUplinkHarmonica
+  productEntity: HarmonicaInstrument
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaMusic
