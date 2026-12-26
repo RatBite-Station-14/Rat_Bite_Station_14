@@ -52,6 +52,9 @@
       guides:
       - SingularityTeslaEngine
       - Power
+    - type: Tag
+      tags:
+        - ParticleAcceleratorProjectile
 
 - type: entity
   name: anti particles
