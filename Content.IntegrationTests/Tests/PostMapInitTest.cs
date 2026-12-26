@@ -117,6 +117,7 @@ namespace Content.IntegrationTests.Tests
             "Atlas",
             "Bagel",
             "Barratry",
+            "Border",         // Rabite Original Work
             // "Box",         // Ratbite: Nuked
             "CentComm",       // CentComm
             //"Chloris",      // Ratbite: Nuked
@@ -131,8 +132,8 @@ namespace Content.IntegrationTests.Tests
             "Exo",            // okay fine fuck it.
             //"Fland",        // Ratbite: Killed
             //"FlandHighPop", // Ratbite: Killed
-            "Indus",
-            "Kestrel",
+            "Indus",          // Ratbite Original Work
+            "Kestrel",        // Ratbite Original Work
             "Kettle",
             //"Lambda",       // Ratbite: Killed
             "Lavatest",       // Dev map
@@ -155,7 +156,7 @@ namespace Content.IntegrationTests.Tests
             "Snowball",
             "Tram2",
             "TestTeg",        // Dev map
-            "Terrapin",
+            "Terrapin",        // Ratbite Original Work
             "Train",           // Not in pool
             // Goob end
         };
@@ -206,7 +207,7 @@ namespace Content.IntegrationTests.Tests
               "Saltern",
             //"Serpentcrest",   // Ratbite: Killed
               "Snowball",
-              "Terrapin",
+              "Terrapin",        // Ratbite Original Work
               "Tram2",
               "Train",
         };
