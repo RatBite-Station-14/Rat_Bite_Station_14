@@ -44,7 +44,7 @@ public sealed partial class WeatherPrototype : IPrototype
     /// <summary>
     /// Ratbite: New gas mixture which replaces the default gas mixture of a planet with the MapAtmosphereComponent
     /// </summary>
-    [DataField]
+    [DataField("mixture")]
     public GasMixture? NewMixture;
 
     [ByRefEvent]
