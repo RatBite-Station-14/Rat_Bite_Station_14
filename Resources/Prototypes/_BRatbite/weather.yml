@@ -1,5 +1,5 @@
 - type: weather
-  id: InteractiveSnowfallLight
+  id: InteractiveSnowfallLightAtmospheric
   sprite:
     sprite: /Textures/Effects/weather.rsi
     state: snowfall_light
@@ -17,7 +17,7 @@
       - 82.10312
 
 - type: weather
-  id: InteractiveSnowfallMedium
+  id: InteractiveSnowfallMediumAtmospheric
   sprite:
     sprite: /Textures/Effects/weather.rsi
     state: snowfall_med
@@ -35,7 +35,7 @@
       - 82.10312
 
 - type: weather
-  id: InteractiveSnowfallHeavy
+  id: InteractiveSnowfallHeavyAtmospheric
   sprite:
     sprite: /Textures/Effects/weather.rsi
     state: snowfall_heavy
