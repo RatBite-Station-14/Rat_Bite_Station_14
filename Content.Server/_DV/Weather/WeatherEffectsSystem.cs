@@ -55,12 +55,12 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
 
                 UpdateDamage(map, id);
 
-                UpdateWeatherAtmosphere(map, weather, id);
+                UpdateWeatherAtmosphere(map, weather, id); // Ratbite
             }
 
             if (weather.Weather.Count == 0)
             {
-                ResetWeatherAtmosphere(map, weather);
+                ResetWeatherAtmosphere(map, weather); // Ratbite
             }
         }
     }
