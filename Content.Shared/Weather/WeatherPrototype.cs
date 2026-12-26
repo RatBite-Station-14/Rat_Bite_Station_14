@@ -1,5 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Shared.Atmos;
+using Content.Shared.Atmos.Components;
+using Content.Shared.ComponentTable;
 using Content.Shared.Damage;
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio;
@@ -37,4 +40,16 @@ public sealed partial class WeatherPrototype : IPrototype
     /// </summary>
     [DataField]
     public EntityWhitelist? DamageBlacklist;
+
+    /// <summary>
+    /// Ratbite: New gas mixture which replaces the default gas mixture of a planet with the MapAtmosphereComponent
+    /// </summary>
+    [DataField]
+    public GasMixture? NewMixture;
+
+    [ByRefEvent]
+    public readonly record struct GetOldGasMixture(EntityUid Uid, SharedMapAtmosphereComponent MapAtmosphereComponent, GasMixture? GasMixture = null);
+
+    [ByRefEvent]
+    public readonly record struct UpdateNewGasMixture(EntityUid Uid);
 }

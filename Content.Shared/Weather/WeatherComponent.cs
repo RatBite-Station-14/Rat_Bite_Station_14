@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Shared.Atmos;
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
@@ -30,6 +31,12 @@ public sealed partial class WeatherComponent : Component
 
     public static readonly TimeSpan StartupTime = TimeSpan.FromSeconds(15);
     public static readonly TimeSpan ShutdownTime = TimeSpan.FromSeconds(15);
+
+    /// <summary>
+    /// Ratbite: Old Gas Mixture of a map, if it was changed by weather.
+    /// </summary>
+    [DataField]
+    public GasMixture? OldMixture;
 }
 
 [DataDefinition, Serializable, NetSerializable]

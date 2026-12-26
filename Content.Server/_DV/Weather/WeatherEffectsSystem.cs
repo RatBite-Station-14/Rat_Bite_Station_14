@@ -1,3 +1,6 @@
+using Content.Server.Atmos.Components;
+using Content.Server.Atmos.EntitySystems;
+using Content.Shared.Atmos.EntitySystems;
 using Content.Shared.Damage;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
@@ -20,6 +23,7 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly SharedMapSystem _map = default!;
     [Dependency] private readonly SharedWeatherSystem _weather = default!;
+    [Dependency] private readonly AtmosphereSystem _atmos = default!;
 
     private EntityQuery<MapGridComponent> _gridQuery;
 
@@ -50,14 +54,20 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
                     continue;
 
                 UpdateDamage(map, id);
+
+                UpdateWeatherAtmosphere(map, weather, id);
+            }
+
+            if (weather.Weather.Count == 0)
+            {
+                ResetWeatherAtmosphere(map, weather);
             }
         }
     }
-
     private void UpdateDamage(EntityUid map, ProtoId<WeatherPrototype> id)
     {
         var weather = _proto.Index(id);
-        if (weather.Damage is not {} damage)
+        if (weather.Damage is not { } damage)
             return;
 
         var query = EntityQueryEnumerator<MobStateComponent, TransformComponent>();
@@ -68,7 +78,7 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
                 continue;
 
             // if not in space, check for being indoors
-            if (xform.GridUid is {} gridUid && _gridQuery.TryComp(gridUid, out var grid))
+            if (xform.GridUid is { } gridUid && _gridQuery.TryComp(gridUid, out var grid))
             {
                 var tile = _map.GetTileRef((gridUid, grid), xform.Coordinates);
                 if (!_weather.CanWeatherAffect(gridUid, grid, tile))
@@ -79,4 +89,38 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
                 _damageable.TryChangeDamage(uid, damage, interruptsDoAfters: false);
         }
     }
+
+    // Ratbite Begin: Add Atmosphere Weather Updating
+    private void UpdateWeatherAtmosphere(EntityUid uid, WeatherComponent weatherComp, ProtoId<WeatherPrototype> id)
+    {
+        if (!TryComp<MapAtmosphereComponent>(uid, out var map))
+            return;
+
+        var weather = _proto.Index(id);
+        if (weather.NewMixture is not { } newMixture)
+            return;
+
+        if (map.Mixture == newMixture)
+            return;
+
+        // Assumes this runs first, might not work
+        weatherComp.OldMixture ??= map.Mixture;
+
+        _atmos.SetMapGasMixture(uid, newMixture, map);
+    }
+
+    private void ResetWeatherAtmosphere(EntityUid uid, WeatherComponent weather)
+    {
+        if (!TryComp<MapAtmosphereComponent>(uid, out var map))
+            return;
+
+        if (weather.OldMixture is not { } oldMixture)
+            return;
+
+        if (map.Mixture == oldMixture)
+            return;
+
+        _atmos.SetMapGasMixture(uid, oldMixture, map);
+    }
+    // Ratbite End
 }
