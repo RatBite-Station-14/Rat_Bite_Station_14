@@ -44,12 +44,6 @@ public sealed partial class WeatherPrototype : IPrototype
     /// <summary>
     /// Ratbite: New gas mixture which replaces the default gas mixture of a planet with the MapAtmosphereComponent
     /// </summary>
-    [DataField("mixture")]
-    public GasMixture? NewMixture;
-
-    [ByRefEvent]
-    public readonly record struct GetOldGasMixture(EntityUid Uid, SharedMapAtmosphereComponent MapAtmosphereComponent, GasMixture? GasMixture = null);
-
-    [ByRefEvent]
-    public readonly record struct UpdateNewGasMixture(EntityUid Uid);
+    [DataField]
+    public GasMixture? Mixture;
 }

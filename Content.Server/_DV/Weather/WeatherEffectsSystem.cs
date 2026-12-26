@@ -23,7 +23,6 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly SharedMapSystem _map = default!;
     [Dependency] private readonly SharedWeatherSystem _weather = default!;
-    [Dependency] private readonly AtmosphereSystem _atmos = default!;
 
     private EntityQuery<MapGridComponent> _gridQuery;
 
@@ -55,12 +54,6 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
 
                 UpdateDamage(map, id);
 
-                UpdateWeatherAtmosphere(map, weather, id); // Ratbite
-            }
-
-            if (weather.Weather.Count == 0)
-            {
-                ResetWeatherAtmosphere(map, weather); // Ratbite
             }
         }
     }
@@ -89,38 +82,4 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
                 _damageable.TryChangeDamage(uid, damage, interruptsDoAfters: false);
         }
     }
-
-    // Ratbite Begin: Add Atmosphere Weather Updating
-    private void UpdateWeatherAtmosphere(EntityUid uid, WeatherComponent weatherComp, ProtoId<WeatherPrototype> id)
-    {
-        if (!TryComp<MapAtmosphereComponent>(uid, out var map))
-            return;
-
-        var weather = _proto.Index(id);
-        if (weather.NewMixture is not { } newMixture)
-            return;
-
-        if (map.Mixture == newMixture)
-            return;
-
-        // Assumes this runs first, might not work
-        weatherComp.OldMixture ??= map.Mixture;
-
-        _atmos.SetMapGasMixture(uid, newMixture, map);
-    }
-
-    private void ResetWeatherAtmosphere(EntityUid uid, WeatherComponent weather)
-    {
-        if (!TryComp<MapAtmosphereComponent>(uid, out var map))
-            return;
-
-        if (weather.OldMixture is not { } oldMixture)
-            return;
-
-        if (map.Mixture == oldMixture)
-            return;
-
-        _atmos.SetMapGasMixture(uid, oldMixture, map);
-    }
-    // Ratbite End
 }
