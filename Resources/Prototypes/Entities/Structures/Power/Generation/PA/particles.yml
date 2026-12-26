@@ -52,6 +52,9 @@
       guides:
       - SingularityTeslaEngine
       - Power
+    - type: Tag # Ratbite
+      tags:
+        - ParticleAcceleratorProjectile
 
 - type: entity
   name: anti particles
@@ -83,3 +86,5 @@
   - type: SinguloFood
     energy: -10
     energyFactor: 0.97
+  - type: Tag # Ratbite
+    tags: []
