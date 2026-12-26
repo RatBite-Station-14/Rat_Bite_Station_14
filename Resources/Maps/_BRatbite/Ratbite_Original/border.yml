@@ -4002,7 +4002,6 @@ entities:
       parent: 2
     - type: DeviceList
       devices:
-      - 9436
       - 3282
       - 3249
       - 3248
