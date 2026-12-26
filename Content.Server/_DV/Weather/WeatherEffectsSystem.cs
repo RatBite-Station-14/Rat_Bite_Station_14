@@ -50,14 +50,14 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
                     continue;
 
                 UpdateDamage(map, id);
-
             }
         }
     }
+
     private void UpdateDamage(EntityUid map, ProtoId<WeatherPrototype> id)
     {
         var weather = _proto.Index(id);
-        if (weather.Damage is not { } damage)
+        if (weather.Damage is not {} damage)
             return;
 
         var query = EntityQueryEnumerator<MobStateComponent, TransformComponent>();
@@ -68,7 +68,7 @@ public sealed partial class WeatherEffectsSystem : EntitySystem
                 continue;
 
             // if not in space, check for being indoors
-            if (xform.GridUid is { } gridUid && _gridQuery.TryComp(gridUid, out var grid))
+            if (xform.GridUid is {} gridUid && _gridQuery.TryComp(gridUid, out var grid))
             {
                 var tile = _map.GetTileRef((gridUid, grid), xform.Coordinates);
                 if (!_weather.CanWeatherAffect(gridUid, grid, tile))
