@@ -167,6 +167,7 @@ namespace Content.IntegrationTests.Tests
               "Atlas",
               "Bagel",
               "Barratry",
+              "Border",        // Ratbite Original Work
             //"Box",            // Not in pool
               "CentComm",      // CentComm
             //"Chloris",
@@ -181,8 +182,8 @@ namespace Content.IntegrationTests.Tests
               "Exo",
             //"Fland",        // Ratbite: Removed
             //"FlandHighPop",   // Ratbite: Removed
-              "Indus",
-              "Kestrel",
+              "Indus",          // Ratbite Origianl Work
+              "Kestrel",        // Ratbite Original Work
               "Kettle",
             //"Lambda",         // Not in pool
               "Lavatest",       // Dev map
