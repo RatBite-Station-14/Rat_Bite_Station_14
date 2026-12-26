@@ -1,16 +1,16 @@
 meta:
   format: 7
-  category: Map
+  category: Grid
   engineVersion: 270.1.0
   forkId: ""
   forkVersion: ""
-  time: 12/26/2026 22:48:12
-  entityCount: 313
-maps:
-- 16
+  time: 12/26/2026 22:58:28
+  entityCount: 312
+maps: []
 grids:
 - 1
-orphans: []
+orphans:
+- 1
 nullspace: []
 tilemap:
   2: Space
@@ -26,7 +26,7 @@ entities:
       name: NT-152 Drop-ship "Retort"
     - type: Transform
       pos: -0.060707748,-0.65287584
-      parent: 16
+      parent: invalid
     - type: MapGrid
       chunks:
         0,0:
@@ -219,16 +219,6 @@ entities:
     - type: ImplicitRoof
     - type: FTLDrive
     - type: ExplosionAirtightGrid
-  - uid: 16
-    components:
-    - type: MetaData
-      name: Map Entity
-    - type: Transform
-    - type: Map
-      mapPaused: True
-    - type: GridTree
-    - type: Broadphase
-    - type: OccluderTree
 - proto: AirAlarm
   entities:
   - uid: 28
