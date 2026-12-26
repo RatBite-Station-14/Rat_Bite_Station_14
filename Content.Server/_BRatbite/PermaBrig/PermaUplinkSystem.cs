@@ -21,6 +21,7 @@ public sealed class PermaUplinkSystem : EntitySystem
     [
         "PermaWearables",
         "PermaEntertainment",
+        "PermaMusic",
     ];
 
     [Dependency] private readonly SharedActionsSystem _actions = default!;

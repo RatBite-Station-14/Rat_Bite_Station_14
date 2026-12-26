@@ -8,3 +8,4 @@ store-currency-display-permapoint = Perma Points
 
 store-category-perma-wearables = Wearables
 store-category-perma-entertainment = Entertainment
+store-category-perma-music = Music

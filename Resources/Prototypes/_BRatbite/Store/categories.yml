@@ -11,3 +11,8 @@
   id: PermaEntertainment
   name: store-category-perma-entertainment
   priority: 1
+
+- type: storeCategory
+  id: PermaMusic
+  name: store-category-perma-music
+  priority: 1

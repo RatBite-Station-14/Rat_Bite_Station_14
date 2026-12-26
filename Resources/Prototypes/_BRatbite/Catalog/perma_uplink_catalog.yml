@@ -63,17 +63,27 @@
   - PermaEntertainment
 
 - type: listing
-  id: PermaUplinkHeadphones
-  productEntity: ClothingMultipleHeadphones
-  cost:
-    PermaPoint: 1
-  categories:
-  - PermaEntertainment
-
-- type: listing
   id: PermaUplinkCards
   productEntity: CardDeckBlack
   cost:
     PermaPoint: 1
   categories:
   - PermaEntertainment
+
+# Music
+
+- type: listing
+  id: PermaUplinkHeadphones
+  productEntity: ClothingMultipleHeadphones
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaMusic
+
+- type: listing
+  id: PermaUplinkHarmonica
+  productEntity: HarmonicaInstrument
+  cost:
+    PermaPoint: 1
+  categories:
+  - PermaMusic
