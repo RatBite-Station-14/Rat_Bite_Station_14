@@ -52,7 +52,7 @@
       guides:
       - SingularityTeslaEngine
       - Power
-    - type: Tag
+    - type: Tag # Ratbite
       tags:
         - ParticleAcceleratorProjectile
 
@@ -86,6 +86,5 @@
   - type: SinguloFood
     energy: -10
     energyFactor: 0.97
-  - type: Tag
-    tags:
-    - []
+  - type: Tag # Ratbite
+    tags: []
