@@ -13,3 +13,4 @@
 - type: entityTable
   id: DresserRedsightOverseerFilled
   table: !type:AllSelector
+    children: []
