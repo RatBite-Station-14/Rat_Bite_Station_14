@@ -23,7 +23,7 @@ public sealed partial class StatusEffectsSystem : EntitySystem
     private EntityQuery<StatusEffectContainerComponent> _containerQuery;
     private EntityQuery<StatusEffectComponent> _effectQuery;
 
-    public static HashSet<string> StatusEffectPrototypes = []; // Ratbite: Readonly instead of static to pass tests. Wizden did this too.
+    public static HashSet<string> StatusEffectPrototypes { get; private set; } = []; // Adds private setter
 
     public override void Initialize()
     {
@@ -83,7 +83,7 @@ public sealed partial class StatusEffectsSystem : EntitySystem
 
         foreach (var ent in _proto.EnumeratePrototypes<EntityPrototype>())
         {
-            if (ent.TryGetComponent<StatusEffectComponent>(out _, _factory))
+            if (ent.TryComp<StatusEffectComponent>(out _, _factory))
                 prototypes.Add(ent.ID);
         }
 
@@ -174,7 +174,7 @@ public sealed partial class StatusEffectsSystem : EntitySystem
         if (!_proto.Resolve(effectProto, out var effectProtoData))
             return false;
 
-        if (!effectProtoData.TryGetComponent<StatusEffectComponent>(out var effectProtoComp, Factory))
+        if (!effectProtoData.TryComp<StatusEffectComponent>(out var effectProtoComp, Factory))
             return false;
 
         if (!_whitelist.CheckBoth(uid, effectProtoComp.Blacklist, effectProtoComp.Whitelist))
