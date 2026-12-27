@@ -14,16 +14,16 @@
     attackRate: 0.8
     damage:
       types:
-        Blunt: 6.5
+        Blunt: 7
         Structural: 4
-        Piercing: 4
+        Piercing: 3
     soundHit:
       collection: MetalThud
   - type: Wieldable
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 3
+        Blunt: 4
         Structural: 2
         Piercing: 3
  # - type: StaminaDamageOnHit # goob - bat makes you hurt and tired (but not as much as the real stun stick)

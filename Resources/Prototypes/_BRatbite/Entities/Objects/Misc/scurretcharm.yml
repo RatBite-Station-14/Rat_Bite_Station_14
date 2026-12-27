@@ -11,8 +11,8 @@
     sprite: _BRatBites/Objects/Misc/scurretcharm.rsi
     size: Small
   - type: HeldSpeedModifier
-    walkModifier: 1.15
-    sprintModifier: 1.15
+    walkModifier: 1.1
+    sprintModifier: 1.1
   - type: EmitSoundOnUse
     sound: /Audio/Animals/wawa_chillin.ogg
   - type: UseDelay

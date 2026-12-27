@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  id: JawBoomerang
+  parent: BaseItem
+  name: jaw boomerang
+  description: Made from a jaw of a feroxi.
+  components:
+  - type: LandAtCursor
+  - type: Sprite
+    sprite: _BRatBites/Objects/Weapon/Throwable/jawboomerang.rsi
+    layers:
+    - state: icon
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Blunt: 4
+        Piercing: 1
+  - type: StaminaDamageOnCollide
+    damage: 10
+  - type: Item
+    size: Small
+  - type: Boomerang

@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Grid
-  engineVersion: 260.2.0
+  engineVersion: 270.1.0
   forkId: ""
   forkVersion: ""
-  time: 12/08/2025 22:06:36
-  entityCount: 185
+  time: 12/27/2026 03:50:37
+  entityCount: 186
 maps: []
 grids:
 - 181
@@ -284,63 +284,24 @@ entities:
         - volume: 2500
           temperature: 293.15
           moles:
-          - 21.824879
-          - 82.10312
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
+            Oxygen: 21.824879
+            Nitrogen: 82.10312
         - volume: 2500
           temperature: 293.14975
           moles:
-          - 20.078888
-          - 75.53487
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
+            Oxygen: 20.078888
+            Nitrogen: 75.53487
         - volume: 2500
           temperature: 293.15
-          moles:
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
-          - 0
+          moles: {}
         chunkSize: 4
     - type: OccluderTree
     - type: Shuttle
+      dampingModifiers:
+        Cruise: 0.0075
+        Dampen: 0.25
+        Anchor: 2
+        None: 0.25
       dampingModifier: 0.25
     - type: RadiationGridResistance
     - type: SpreaderGrid
@@ -349,6 +310,10 @@ entities:
     - type: GasTileOverlay
     - type: GridPathfinding
     - type: ImplicitRoof
+    - type: TileHistory
+      chunkHistory: {}
+    - type: FTLDrive
+    - type: ExplosionAirtightGrid
 - proto: AirCanister
   entities:
   - uid: 143
@@ -405,12 +370,16 @@ entities:
       rot: 3.141592653589793 rad
       pos: -0.5,-5.5
       parent: 181
+    - type: Fixtures
+      fixtures: {}
   - uid: 68
     components:
     - type: Transform
       rot: 1.5707963267948966 rad
       pos: -4.5,3.5
       parent: 181
+    - type: Fixtures
+      fixtures: {}
 - proto: AtmosDeviceFanDirectional
   entities:
   - uid: 128
@@ -811,22 +780,8 @@ entities:
         immutable: False
         temperature: 293.14673
         moles:
-        - 1.7459903
-        - 6.568249
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
+          Oxygen: 1.7459903
+          Nitrogen: 6.568249
     - type: ContainerContainer
       containers:
         entity_storage: !type:Container
@@ -837,6 +792,8 @@ entities:
           - 138
           - 154
           - 157
+    - type: Fixtures
+      fixtures: {}
 - proto: ClothingHeadHatSolidHeadband
   entities:
   - uid: 157
@@ -920,6 +877,19 @@ entities:
     - type: Transform
       pos: -2.7484176,6.3784943
       parent: 181
+- proto: Extractinator
+  entities:
+  - uid: 187
+    components:
+    - type: Transform
+      pos: -0.5,-1.5
+      parent: 181
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents: []
+        machine_parts: !type:Container
+          ents: []
 - proto: FoodFrozenSnowconeTrash
   entities:
   - uid: 174
@@ -1186,6 +1156,8 @@ entities:
         47:
         - - Pressed
           - Toggle
+    - type: Fixtures
+      fixtures: {}
 - proto: SMESBasic
   entities:
   - uid: 24
