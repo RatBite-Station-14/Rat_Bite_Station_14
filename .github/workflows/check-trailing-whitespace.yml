@@ -27,12 +27,12 @@ jobs:
           [ -f "$file" ] || continue
 
           if grep -qP '[ \t]+$' "$file"; then
-            echo "::error file=$file::Trailing whitespace found"
+            echo "::error file=$file::Trailing whitespace found in $file"
             has_issues=1
           fi
 
           if [ -s "$file" ] && [ -n "$(tail -c 1 "$file")" ]; then
-            echo "::error file=$file::Missing newline at end of file"
+            echo "::error file=$file::Missing newline at end of file: $file"
             has_issues=1
           fi
         done < "$file_list"
