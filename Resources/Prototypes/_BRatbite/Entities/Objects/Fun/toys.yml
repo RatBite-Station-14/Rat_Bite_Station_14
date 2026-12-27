@@ -582,7 +582,7 @@
 
 - type: entity
   parent: PlushieLizard
-  id: PlushieLizardJobMedOrderly
+  id: PlushieLizardJobMedicalOrderly
   name: med orderly lizard plushie
   description: An adorable stuffed toy that resembles a lizardperson as a Medical Orderly. It is stained with ketamine and blood.
   components:
@@ -592,7 +592,7 @@
 
 - type: entity
   parent: PlushieLizard
-  id: PlushieLizardJobSciCurity
+  id: PlushieLizardJobScicurityGuard
   name: sci-curity guard lizard plushie
   description: An adorable stuffed toy that resembles a lizardperson as a Sci-Curity Guard. It is covered in burn and slash marks.
   components:

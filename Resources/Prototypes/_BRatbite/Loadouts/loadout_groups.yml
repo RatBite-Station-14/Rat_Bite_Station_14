@@ -111,6 +111,12 @@
   - RSOMessenger
   - ClothingBagPet #Ratbite - for scurrets and other pets species
 
+- type: loadoutGroup
+  id: RedsightOverseerJobTrinkets
+  name: loadout-group-jobtrinkets
+  loadouts:
+  - LizardPlushieRedsightOverseer
+
 #endregion
 
 #region Captain
@@ -156,6 +162,13 @@
   minLimit: 1
   loadouts:
   - MedGuardInsideJumpsuit
+
+- type: loadoutGroup
+  id: MedicalOrderlyJobTrinkets
+  name: loadout-group-jobtrinkets
+  loadouts:
+  - LizardPlushieMedicalOrderly
+
 #endregion
 
 #region SciGuard
@@ -166,6 +179,13 @@
   minLimit: 1
   loadouts:
   - SciGuardInsideJumpsuit
+
+- type: loadoutGroup
+  id: ScicurityGuardJobTrinkets
+  name: loadout-group-jobtrinkets
+  loadouts:
+  - LizardPlushieScicurityGuard
+
 #endregion
 
 #region Cargo Insurance
@@ -176,6 +196,13 @@
   minLimit: 1
   loadouts:
   - CargoGuardInsideJumpsuit
+
+- type: loadoutGroup
+  id: CargoInsuranceJobTrinkets
+  name: loadout-group-jobtrinkets
+  loadouts:
+  - LizardPlushieCargoInsurance
+
 #endregion
 
 #region EngiGuard
@@ -186,6 +213,13 @@
   minLimit: 1
   loadouts:
   - EngiGuardInsideJumpsuit
+
+- type: loadoutGroup
+  id: EngiSentryJobTrinkets
+  name: loadout-group-jobtrinkets
+  loadouts:
+  - LizardPlushieEngiSentry
+
 #endregion
 
 #endregion
