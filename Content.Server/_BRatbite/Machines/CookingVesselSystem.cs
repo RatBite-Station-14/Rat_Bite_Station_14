@@ -11,6 +11,7 @@ using Content.Shared._BRatbite.Nutrition.Components;
 using Content.Shared.Chemistry.Components.SolutionManager;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Chemistry.Reaction;
+using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Damage;
 using Content.Shared.Kitchen;
 using Content.Shared.Mobs.Components;
@@ -353,6 +354,34 @@ public sealed class CookingVesselSystem : SharedCookingVesselSystem
         RaiseLocalEvent(entity, ref ev);
     }
 
+    private void InfuseResults(EntityUid vessel, FoodPreparationMethodPrototype method, List<Entity<CookedFoodComponent>> results)
+    {
+        if (method.InfusionEffect == null ||
+            !_sharedSolutionContainerSystem.TryGetDrainableSolution(vessel, out var solutionComp, out var solution))
+            return;
+
+        ReagentQuantity? strongest = null;
+        foreach (var reagent in solution.Contents)
+        {
+            if (method.InfusionIgnored.Contains(reagent.Reagent.Prototype) || reagent.Quantity <= (strongest?.Quantity ?? 0))
+                continue;
+            strongest = reagent;
+        }
+
+        if (strongest is not { } infusion)
+            return;
+
+        var amount = FixedPoint2.Min(infusion.Quantity / results.Count, method.MaxInfusion);
+        if (amount <= 0)
+            return;
+
+        _sharedSolutionContainerSystem.RemoveReagent(solutionComp.Value, infusion.Reagent, amount * results.Count);
+        foreach (var result in results)
+        {
+            _cookedFoodSystem.SetInfusion(result, method.ID, new ReagentQuantity(infusion.Reagent, amount));
+        }
+    }
+
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
@@ -369,6 +398,7 @@ public sealed class CookingVesselSystem : SharedCookingVesselSystem
                 continue;
             if (activeComp.Recipe.HasValue)
             {
+                var results = new List<Entity<CookedFoodComponent>>();
                 for (var i = 0; i < activeComp.Recipe.Value.portions; i++)
                 {
                     SubtractContents((uid, cookingVesselComp), activeComp.Recipe.Value.recipe);
@@ -378,7 +408,9 @@ public sealed class CookingVesselSystem : SharedCookingVesselSystem
                     _temperatureSystem.ForceChangeTemperature(result, prepMethod.ProductTemperature, tempComp);
                     var cookedFoodComponent = EnsureComp<CookedFoodComponent>(result);
                     prepMethod.StatusEffects.ForEach(effect => _cookedFoodSystem.AddStatusEffect((result, cookedFoodComponent), effect));
+                    results.Add((result, cookedFoodComponent));
                 }
+                InfuseResults(uid, _prototype.Index(cookingVesselComp.PreparationMethod), results);
             }
             StopCooking(uid);
             var mobs = cookingVesselComp.Storage.ContainedEntities.Where(HasComp<MobStateComponent>);
