@@ -544,3 +544,58 @@
     tags:
     - Payload
     - ClothMade
+
+#region joblizards
+- type: entity
+  parent: PlushieLizard
+  id: PlushieLizardJobRedsightOverseer
+  name: redsight overseer lizard plushie
+  description: An adorable stuffed toy that resembles a lizardperson as a Redsight Overseer. It is covered in coffee stains and tears.
+  components:
+  - type: sprite
+    sprite: _BRatBites/Objects/Fun/Plushies/joblizardplushies.rsi
+    state: rso
+  - type: MeleeWeapon
+    soundhit:
+      path: /Audio/_Goobstation/Hailer/dredd.ogg  # I. AM. THE. LAW.
+
+- type: entity
+  parent: PlushieLizard
+  id: PlushieLizardJobCargoInsurance
+  name: cargo insurance lizard plushie
+  description: An adorable stuffed toy that resembles a lizardperson as a Cargo Insurance Officer. There's a big stack of spesos hidden underneath its vest.
+  components:
+  - type: sprite
+    sprite: _BRatBites/Objects/Fun/Plushies/joblizardplushies.rsi
+    state: cargoinsurance
+
+- type: entity
+  parent: PlushieLizard
+  id: PlushieLizardJobEngiSentry
+  name: engi sentry lizard plushie
+  description: An adorable stuffed toy that resembles a lizardperson as an Engi Sentry. It smells faintly of wires and vent crud.
+  components:
+  - type: sprite
+    sprite: _BRatBites/Objects/Fun/Plushies/joblizardplushies.rsi
+    state: engisentry
+
+- type: entity
+  parent: PlushieLizard
+  id: PlushieLizardJobMedOrderly
+  name: med orderly lizard plushie
+  description: An adorable stuffed toy that resembles a lizardperson as a Medical Orderly. It is stained with ketamine and blood.
+  components:
+  - type: sprite
+    sprite: _BRatBites/Objects/Fun/Plushies/joblizardplushies.rsi
+    state: medorderly
+
+- type: entity
+  parent: PlushieLizard
+  id: PlushieLizardJobSciCurity
+  name: sci-curity guard lizard plushie
+  description: An adorable stuffed toy that resembles a lizardperson as a Sci-Curity Guard. It is covered in burn and slash marks.
+  components:
+  - type: sprite
+    sprite: _BRatBites/Objects/Fun/Plushies/joblizardplushies.rsi
+    state: scicurity
+#endregion
