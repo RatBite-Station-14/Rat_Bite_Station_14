@@ -9,6 +9,10 @@
   cookTimeMultiplier: 1.5
   productTemperature: 330
   statusEffects: [ FreshStatusEffect ]
+  infusedNamePrefix: food-preparation-infused
+  infusionEffect: InfusedFoodStatusEffect
+  maxInfusion: 15
+  infusionIgnored: [ Water ]
 
 - type: foodPreparationMethod
   id: Microwaving

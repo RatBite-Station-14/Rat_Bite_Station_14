@@ -1,7 +1,10 @@
+using Content.Shared._BRatbite.Kitchen;
 using Content.Shared._BRatbite.Nutrition.Components;
 using Content.Shared.Atmos;
+using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Examine;
 using Content.Shared.Kitchen;
+using Content.Shared.NameModifier.EntitySystems;
 using Content.Shared.Temperature;
 using Content.Shared.Temperature.Components;
 using Robust.Shared.Prototypes;
@@ -13,6 +16,7 @@ public sealed partial class SharedCookedFoodSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private readonly NameModifierSystem _nameModifier = default!;
     private readonly static ProtoId<FoodTemperaturePrototype> MicrowavedPrototype = "ReheatedTemperature";
     private int MaxFreshnessLevels;
 
@@ -24,6 +28,7 @@ public sealed partial class SharedCookedFoodSystem : EntitySystem
         SubscribeLocalEvent<CookedFoodComponent, ExaminedEvent>(OnExamined);
         SubscribeLocalEvent<CookedFoodComponent, BeingMicrowavedEvent>(OnMicrowaved);
         SubscribeLocalEvent<CookedFoodComponent, OnTemperatureChangeEvent>((ent, ref _) => GetFreshnessLevel(ent));
+        SubscribeLocalEvent<CookedFoodComponent, RefreshNameModifiersEvent>(OnRefreshName);
         SubscribeLocalEvent<PrototypesReloadedEventArgs>(OnPrototypeReload);
     }
 
@@ -34,6 +39,11 @@ public sealed partial class SharedCookedFoodSystem : EntitySystem
         Dirty(ent);
     }
 
+    private void OnRefreshName(Entity<CookedFoodComponent> ent, ref RefreshNameModifiersEvent args)
+    {
+        if (ent.Comp.Infusion is not { } infusion || _proto.Index(ent.Comp.PreparationMethod)?.InfusedNamePrefix is not { } prefix) return;
+        args.AddModifier(prefix, extraArgs: ("reagent", _proto.Index<ReagentPrototype>(infusion.Reagent.Prototype).LocalizedName));
+    }
 
     // https://www.desmos.com/calculator/30ruvlb4rl
     private float GetTemperatureScale(float? temperature)
@@ -108,6 +118,14 @@ public sealed partial class SharedCookedFoodSystem : EntitySystem
     {
         // TODO: is this the best way of doing this?? - verdant
         ent.Comp.StatusEffectProto.Add(statusEffect);
+    }
+
+    public void SetInfusion(Entity<CookedFoodComponent> ent, ProtoId<FoodPreparationMethodPrototype> method, ReagentQuantity infusion)
+    {
+        ent.Comp.PreparationMethod = method;
+        ent.Comp.Infusion = infusion;
+        Dirty(ent);
+        _nameModifier.RefreshNameModifiers(ent.Owner);
     }
 
     private void OnMicrowaved(Entity<CookedFoodComponent> ent, ref BeingMicrowavedEvent args)

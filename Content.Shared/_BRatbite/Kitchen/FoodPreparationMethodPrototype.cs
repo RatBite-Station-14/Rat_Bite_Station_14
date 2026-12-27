@@ -1,4 +1,6 @@
-﻿using Content.Shared._BRatbite.Nutrition;
+﻿using Content.Goobstation.Maths.FixedPoint;
+using Content.Shared._BRatbite.Nutrition;
+using Content.Shared.Chemistry.Reagent;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared._BRatbite.Kitchen;
@@ -21,4 +23,16 @@ public sealed partial class FoodPreparationMethodPrototype : IPrototype
 
     [DataField]
     public List<EntProtoId> StatusEffects = [];
+
+    [DataField]
+    public LocId? InfusedNamePrefix;
+
+    [DataField]
+    public EntProtoId? InfusionEffect;
+
+    [DataField]
+    public FixedPoint2 MaxInfusion = 15;
+
+    [DataField]
+    public HashSet<ProtoId<ReagentPrototype>> InfusionIgnored = [];
 }

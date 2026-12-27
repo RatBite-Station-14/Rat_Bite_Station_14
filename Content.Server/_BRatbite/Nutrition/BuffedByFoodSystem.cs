@@ -1,5 +1,8 @@
 using Content.Shared._BRatbite.Nutrition;
 using Content.Shared._BRatbite.Nutrition.Components;
+using Content.Shared._BRatbite.Nutrition.Foodifiers;
+using Content.Shared.Chemistry.Components;
+using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Nutrition;
 using Content.Shared.StatusEffectNew;
 using Robust.Shared.Prototypes;
@@ -48,6 +51,8 @@ public sealed partial class BuffedByFoodSystem : EntitySystem
         ApplyFoodEffects(ref buff, args.User, freshness.Effects);
         if (_proto.Index(_cookedFoodSystem.GetTemperatureStatus(ent)) is { } temp)
             ApplyFoodEffects(ref buff, args.User, temp.Effects);
+        if (_proto.Index(ent.Comp.PreparationMethod)?.InfusionEffect is { } infusionEffect && ent.Comp.Infusion is { } infusion)
+            ApplyInfusion(ref buff, args.User, infusionEffect, infusion);
 
         if (buffedByFood.ActivatedBuffs.Push(buff, out var old))
             CleanupStatusEffects(ref old);
@@ -62,6 +67,17 @@ public sealed partial class BuffedByFoodSystem : EntitySystem
             if (_statusEffectsSystem.TryAddStatusEffect(user, effect, out var effectUid))
                 buff.Ents.Add(effectUid.Value);
         }
+    }
+
+    private void ApplyInfusion(ref Buff buff, EntityUid user, EntProtoId effect, ReagentQuantity infusion)
+    {
+        if (!_proto.Index(effect).TryGetComponent<InjectOvertimeStatusEffectComponent>(out var inject, EntityManager.ComponentFactory)) return;
+        var duration = TimeSpan.FromSeconds(infusion.Quantity.Float() / inject.InjectAmountPerSecond);
+        if (!_statusEffectsSystem.TryAddStatusEffect(user, effect, out var effectUid, duration)) return;
+        var solution = Comp<SolutionComponent>(effectUid.Value);
+        solution.Solution.AddReagent(infusion);
+        Dirty(effectUid.Value, solution);
+        buff.Ents.Add(effectUid.Value);
     }
 
     private void ScaleBuffs(Entity<BuffedByFoodComponent> ent)

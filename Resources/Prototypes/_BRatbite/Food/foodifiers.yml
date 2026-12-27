@@ -20,6 +20,15 @@
 
 - type: entity
   parent: [MobStatusEffectScalable, MobStatusEffectDebuff]
+  id: InfusedFoodStatusEffect
+  name: infused
+  components:
+  - type: InjectOvertimeStatusEffect
+    injectAmountPerSecond: 0.01667
+  - type: Solution
+
+- type: entity
+  parent: [MobStatusEffectScalable, MobStatusEffectDebuff]
   id: MicrowavedFoodStatusEffect
   name: Microwaved
   components:

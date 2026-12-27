@@ -1,3 +1,5 @@
+using Content.Shared._BRatbite.Kitchen;
+using Content.Shared.Chemistry.Reagent;
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 
@@ -31,4 +33,10 @@ public sealed partial class CookedFoodComponent : Component
     // These are the status effects inherent to the food itself or the
     // way it was cooked.
     public List<EntProtoId> StatusEffectProto = new();
+
+    [DataField, AutoNetworkedField]
+    public ProtoId<FoodPreparationMethodPrototype>? PreparationMethod;
+
+    [ViewVariables, AutoNetworkedField]
+    public ReagentQuantity? Infusion;
 }

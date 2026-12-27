@@ -29,8 +29,10 @@ public sealed partial class InjectOvertimeStatusEffectSystem : OvertimeStatusEff
             if (statusEffect.AppliedTo is not { } appliedTo) continue;
             if (!_solutionContainers.TryGetInjectableSolution(appliedTo, out var targetSoln, out var targetSolution))
                 continue;
-            var transferAmount = FixedPoint2.Min(injectOvertimeComp.InjectAmountPerSecond * scale * elapsedTime.TotalSeconds, targetSolution.AvailableVolume);
+            injectOvertimeComp.PendingAmount += injectOvertimeComp.InjectAmountPerSecond * scale * (float) elapsedTime.TotalSeconds;
+            var transferAmount = FixedPoint2.Min(injectOvertimeComp.PendingAmount, targetSolution.AvailableVolume);
             if (transferAmount <= 0) continue;
+            injectOvertimeComp.PendingAmount -= transferAmount.Float();
             var solution = solutionComp.Solution; // No need to clone, we aren't removing it from anywhere
             solution.ScaleTo(transferAmount);
             if (!targetSolution.CanAddSolution(solution)) continue;
