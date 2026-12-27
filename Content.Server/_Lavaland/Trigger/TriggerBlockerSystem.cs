@@ -6,7 +6,7 @@ namespace Content.Server._Lavaland.Trigger;
 
 public sealed class TriggerBlockerSystem : EntitySystem
 {
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

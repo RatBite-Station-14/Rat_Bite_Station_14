@@ -13,9 +13,9 @@ namespace Content.Server._Shitmed.Body.Systems
 {
     public sealed class EyesSystem : EntitySystem
     {
-        [Dependency] private readonly IEntityManager _entityManager = default!;
-        [Dependency] private readonly BlindableSystem _blindableSystem = default!;
-        [Dependency] private readonly BodySystem _bodySystem = default!;
+        [Dependency] private IEntityManager _entityManager = default!;
+        [Dependency] private BlindableSystem _blindableSystem = default!;
+        [Dependency] private BodySystem _bodySystem = default!;
 
         public override void Initialize()
         {

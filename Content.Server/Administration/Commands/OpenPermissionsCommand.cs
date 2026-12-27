@@ -10,7 +10,7 @@ namespace Content.Server.Administration.Commands
     [AdminCommand(AdminFlags.Permissions)]
     public sealed class OpenPermissionsCommand : LocalizedEntityCommands
     {
-        [Dependency] private readonly EuiManager _euiManager = default!;
+        [Dependency] private EuiManager _euiManager = default!;
 
         public override string Command => "permissions";
 

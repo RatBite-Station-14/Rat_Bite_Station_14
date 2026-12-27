@@ -14,9 +14,9 @@ namespace Content.Server._BRatbite.SurveillanceCamera.Components;
 
 public sealed partial class ActivateBodyCamSystem : EntitySystem
 {
-    [Dependency] private readonly SharedChatSystem _chatSystem = default!;
-    [Dependency] private readonly SurveillanceCameraSystem _surveillanceCameraSystem = default!;
-    [Dependency] private readonly SharedStationAiSystem _stationAiSystem = default!;
+    [Dependency] private SharedChatSystem _chatSystem = default!;
+    [Dependency] private SurveillanceCameraSystem _surveillanceCameraSystem = default!;
+    [Dependency] private SharedStationAiSystem _stationAiSystem = default!;
 
     public override void Initialize()
     {

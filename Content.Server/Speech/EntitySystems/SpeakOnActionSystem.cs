@@ -21,8 +21,8 @@ namespace Content.Server.Speech.EntitySystems;
 /// </summary>
 public sealed class SpeakOnActionSystem : SharedSpeakOnActionSystem
 {
-    [Dependency] private readonly ChatSystem _chat = default!;
-    [Dependency] private readonly DamageableSystem _damageable = default!;
+    [Dependency] private ChatSystem _chat = default!;
+    [Dependency] private DamageableSystem _damageable = default!;
 
     public override void Initialize()
     {

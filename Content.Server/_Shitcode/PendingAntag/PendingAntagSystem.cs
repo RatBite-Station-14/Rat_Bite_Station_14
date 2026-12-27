@@ -11,8 +11,8 @@ namespace Content.Server._Goobstation.PendingAntag;
 
 public sealed class PendingAntagSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
-    [Dependency] private readonly AntagSelectionSystem _selection = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
+    [Dependency] private AntagSelectionSystem _selection = default!;
 
     public Dictionary<NetUserId, (AntagSelectionDefinition, Entity<AntagSelectionComponent>)> PendingAntags = new();
 

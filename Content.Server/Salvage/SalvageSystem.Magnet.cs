@@ -17,7 +17,7 @@ namespace Content.Server.Salvage;
 
 public sealed partial class SalvageSystem
 {
-    [Dependency] private readonly IRuntimeLog _runtimeLog = default!;
+    [Dependency] private IRuntimeLog _runtimeLog = default!;
 
     public static readonly ProtoId<RadioChannelPrototype> MagnetChannel = "Supply"; // Ratbite
 

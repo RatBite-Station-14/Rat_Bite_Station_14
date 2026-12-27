@@ -8,7 +8,7 @@ namespace Content.Server.Objectives.Systems;
 
 public sealed class NotCommandRequirementSystem : EntitySystem
 {
-    [Dependency] private readonly SharedJobSystem _job = default!;
+    [Dependency] private SharedJobSystem _job = default!;
 
     public override void Initialize()
     {

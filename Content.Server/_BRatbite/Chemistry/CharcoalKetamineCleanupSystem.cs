@@ -9,8 +9,8 @@ namespace Content.Server._BRatbite.Chemistry;
 
 public sealed class CharcoalKetamineCleanupSystem : EntitySystem
 {
-    [Dependency] private readonly SharedSolutionContainerSystem _solutions = default!;
-    [Dependency] private readonly SharedDrunkSystem _drunk = default!;
+    [Dependency] private SharedSolutionContainerSystem _solutions = default!;
+    [Dependency] private SharedDrunkSystem _drunk = default!;
 
     private const float CharcoalClearThreshold = 10f;
 

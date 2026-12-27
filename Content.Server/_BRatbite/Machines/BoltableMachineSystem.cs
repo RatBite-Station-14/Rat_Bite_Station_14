@@ -6,10 +6,10 @@ namespace Content.Server._BRatbite.Machines;
 
 public sealed class BoltableMachineSystem : SharedBoltableMachineSystem
 {
-    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
+    [Dependency] private SharedAppearanceSystem _appearance = default!;
 
 
-    [Dependency] private readonly PowerReceiverSystem _power = default!;
+    [Dependency] private PowerReceiverSystem _power = default!;
 
     public bool BoltWireCut(EntityUid user, Wire wire, BoltableMachineComponent comp)
     {

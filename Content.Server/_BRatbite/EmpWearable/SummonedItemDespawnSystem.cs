@@ -10,7 +10,7 @@ namespace Content.Server._BRatbite.EmpWearable;
 /// </summary>
 public sealed class SummonedItemDespawnSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
+    [Dependency] private SharedActionsSystem _actionsSystem = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

@@ -10,7 +10,7 @@ namespace Content.Server._White.Xenomorphs.Queen;
 
 public sealed class XenomorphQueenDeathSystem : EntitySystem
 {
-    [Dependency] private readonly ChatSystem _chat = default!;
+    [Dependency] private ChatSystem _chat = default!;
 
     public override void Initialize()
     {

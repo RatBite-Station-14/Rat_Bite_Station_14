@@ -16,13 +16,13 @@ namespace Content.Server.Light.EntitySystems
 {
     public sealed class MatchstickSystem : SharedMatchstickSystem // Shitmed Change
     {
-        [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
-        [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
-        [Dependency] private readonly SharedAudioSystem _audio = default!;
-        [Dependency] private readonly SharedItemSystem _item = default!;
-        [Dependency] private readonly SharedPointLightSystem _lights = default!;
-        [Dependency] private readonly TransformSystem _transformSystem = default!;
-        [Dependency] private readonly IGameTiming _timing = default!;
+        [Dependency] private AtmosphereSystem _atmosphereSystem = default!;
+        [Dependency] private SharedAppearanceSystem _appearance = default!;
+        [Dependency] private SharedAudioSystem _audio = default!;
+        [Dependency] private SharedItemSystem _item = default!;
+        [Dependency] private SharedPointLightSystem _lights = default!;
+        [Dependency] private TransformSystem _transformSystem = default!;
+        [Dependency] private IGameTiming _timing = default!;
 
         private readonly Dictionary<Entity<MatchstickComponent>, TimeSpan> _litMatches = new();
         private readonly List<Entity<MatchstickComponent>> _burntMatches = new();

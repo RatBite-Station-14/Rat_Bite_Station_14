@@ -14,9 +14,9 @@ namespace Content.Server._Mono.Traits.Physical;
 /// </summary>
 public sealed class PlateletFactoriesSystem : EntitySystem
 {
-    [Dependency] private readonly DamageableSystem _damageable = default!;
-    [Dependency] private readonly MobStateSystem _mobState = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private DamageableSystem _damageable = default!;
+    [Dependency] private MobStateSystem _mobState = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     public override void Initialize()
     {
@@ -60,5 +60,3 @@ public sealed class PlateletFactoriesSystem : EntitySystem
         _damageable.TryChangeDamage(uid, comp.DamagePerInterval*multiplier, true, false, damage);
     }
 }
-
-

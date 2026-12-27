@@ -15,10 +15,10 @@ namespace Content.Server._Lavaland.TileChaser;
 /// </summary>
 public sealed class TileChaserSystem : EntitySystem
 {
-    [Dependency] private readonly AngerSystem _anger = default!;
-    [Dependency] private readonly SharedMapSystem _map = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly SharedTransformSystem _xform = default!;
+    [Dependency] private AngerSystem _anger = default!;
+    [Dependency] private SharedMapSystem _map = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private SharedTransformSystem _xform = default!;
 
     private static readonly Vector2i[] Directions =
     {

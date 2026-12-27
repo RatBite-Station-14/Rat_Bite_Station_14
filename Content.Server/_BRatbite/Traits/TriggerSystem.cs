@@ -6,9 +6,9 @@ namespace Content.Server._BRatbite.Traits;
 
 public sealed partial class TriggerSystem : EntitySystem
 {
-    [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
-    [Dependency] private readonly ExplosionSystem _explosionSystem = default!;
-    [Dependency] private readonly SharedBodySystem _bodySystem = default!;
+    [Dependency] private SharedTransformSystem _transformSystem = default!;
+    [Dependency] private ExplosionSystem _explosionSystem = default!;
+    [Dependency] private SharedBodySystem _bodySystem = default!;
     private HashSet<EntityUid> queuedEntities = new();
 
     public override void Initialize()
@@ -45,4 +45,3 @@ public sealed partial class TriggerSystem : EntitySystem
         queuedEntities.Add(ent.Owner);
     }
 }
-

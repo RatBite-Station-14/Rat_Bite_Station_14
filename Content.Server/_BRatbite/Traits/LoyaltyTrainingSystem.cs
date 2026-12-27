@@ -10,7 +10,7 @@ namespace Content.Server._BRatbite.Traits;
 
 public sealed class LoyaltyTrainingSystem : EntitySystem
 {
-    [Dependency] private readonly SharedSubdermalImplantSystem _implants = default!;
+    [Dependency] private SharedSubdermalImplantSystem _implants = default!;
 
     public override void Initialize()
     {

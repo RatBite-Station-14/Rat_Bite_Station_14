@@ -17,9 +17,9 @@ public sealed class LordPerstronziosRageSystem : EntitySystem
 {
     private static readonly TimeSpan MaldGibDelay = TimeSpan.FromSeconds(2.5);
 
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
-    [Dependency] private readonly BodySystem _body = default!;
-    [Dependency] private readonly ChatSystem _chat = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private BodySystem _body = default!;
+    [Dependency] private ChatSystem _chat = default!;
 
     public override void Initialize()
     {

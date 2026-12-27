@@ -25,11 +25,11 @@ namespace Content.Server.Temperature.Systems;
 
 public sealed partial class TemperatureSystem : SharedTemperatureSystem
 {
-    [Dependency] private readonly AtmosphereSystem _atmosphere = default!;
+    [Dependency] private AtmosphereSystem _atmosphere = default!;
 
     private EntityQuery<TemperatureImmunityComponent> _immuneQuery; // DeltaV
 
-    [Dependency] private readonly SpellbladeSystem _spellblade = default!; // Goobstation
+    [Dependency] private SpellbladeSystem _spellblade = default!; // Goobstation
 
     public override void Initialize()
     {

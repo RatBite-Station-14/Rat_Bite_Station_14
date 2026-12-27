@@ -11,8 +11,8 @@ namespace Content.Server._EinsteinEngines.TelescopicBaton;
 // This is so heavily edited by Goobstation that I won't even bother commenting. It's not like we upstream from EE anyway.
 public sealed class TelescopicBatonSystem : EntitySystem
 {
-    [Dependency] private readonly ItemToggleSystem _toggle = default!;
-    [Dependency] private readonly UseDelaySystem _delay = default!;
+    [Dependency] private ItemToggleSystem _toggle = default!;
+    [Dependency] private UseDelaySystem _delay = default!;
 
     public override void Initialize()
     {

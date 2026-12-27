@@ -11,8 +11,8 @@ namespace Content.Server._BRatbite.Cuffs;
 
 public sealed class TemporaryCuffsSystem : EntitySystem
 {
-    [Dependency] private readonly CuffableSystem _cuffable = default!;
-    [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
+    [Dependency] private CuffableSystem _cuffable = default!;
+    [Dependency] private SharedDoAfterSystem _doAfter = default!;
 
     public override void Initialize()
     {

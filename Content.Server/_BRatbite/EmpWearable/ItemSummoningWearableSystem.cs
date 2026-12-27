@@ -13,9 +13,9 @@ namespace Content.Server._BRatbite.EmpWearable;
 /// </summary>
 public sealed class ItemSummoningWearableSystem : EntitySystem
 {
-    [Dependency] private readonly SharedHandsSystem _hands = default!;
-    [Dependency] private readonly ActionContainerSystem _actionContainer = default!;
-    [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
+    [Dependency] private ActionContainerSystem _actionContainer = default!;
+    [Dependency] private SharedActionsSystem _actionsSystem = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

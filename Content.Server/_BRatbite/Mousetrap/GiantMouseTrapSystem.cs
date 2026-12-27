@@ -14,8 +14,8 @@ namespace Content.Server._BRatbite.Mousetrap;
 
 public sealed partial class GiantMouseTrapSystem : SharedGiantMouseTrapSystem
 {
-    [Dependency] private readonly SharedSuicideSystem _suicideSystem = default!;
-    [Dependency] private readonly ItemToggleSystem _itemToggle = default!;
+    [Dependency] private SharedSuicideSystem _suicideSystem = default!;
+    [Dependency] private ItemToggleSystem _itemToggle = default!;
     public override void Initialize()
     {
         base.Initialize();

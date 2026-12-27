@@ -20,10 +20,10 @@ namespace Content.Server.Singularity.EntitySystems;
 /// </summary>
 public sealed class SingularitySystem : SharedSingularitySystem
 {
-#region Dependencies
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly PvsOverrideSystem _pvs = default!;
-#endregion Dependencies
+    #region Dependencies
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private PvsOverrideSystem _pvs = default!;
+    #endregion Dependencies
 
     /// <summary>
     /// The amount of energy singulos accumulate when they eat a tile.

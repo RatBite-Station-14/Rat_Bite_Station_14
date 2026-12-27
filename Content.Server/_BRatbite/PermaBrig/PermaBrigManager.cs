@@ -22,11 +22,11 @@ namespace Content.Server._BRatbite.PermaBrig
     /// </summary>
     public sealed class PermaBrigManager
     {
-        [Dependency] private readonly IServerDbManager _db = default!;
-        [Dependency] private readonly ITaskManager _task = default!;
-        [Dependency] private readonly IEntityManager _entManager = default!;
-        [Dependency] private readonly IAdminLogManager _adminLogger = default!;
-        [Dependency] private readonly ILogManager _logManager = default!;
+        [Dependency] private IServerDbManager _db = default!;
+        [Dependency] private ITaskManager _task = default!;
+        [Dependency] private IEntityManager _entManager = default!;
+        [Dependency] private IAdminLogManager _adminLogger = default!;
+        [Dependency] private ILogManager _logManager = default!;
 
         public sealed class PrisonerData
         {

@@ -12,8 +12,8 @@ namespace Content.Server._BRatbite.Antag;
 /// </summary>
 public sealed class BrainInChestSystem : EntitySystem
 {
-    [Dependency] private readonly SharedBodySystem _body = default!;
-    [Dependency] private readonly StandingStateSystem _standing = default!;
+    [Dependency] private SharedBodySystem _body = default!;
+    [Dependency] private StandingStateSystem _standing = default!;
 
     public override void Initialize()
     {

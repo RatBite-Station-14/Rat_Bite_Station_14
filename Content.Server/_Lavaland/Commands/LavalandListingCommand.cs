@@ -10,7 +10,7 @@ namespace Content.Server._Lavaland.Commands;
 [AdminCommand(AdminFlags.Admin)]
 public sealed class LavalandListingCommand : IConsoleCommand
 {
-    [Dependency] private readonly IEntityManager _entityManager = default!;
+    [Dependency] private IEntityManager _entityManager = default!;
 
     public string Command => "listlavaland";
 

@@ -9,7 +9,7 @@ namespace Content.Server._Goobstation.Heretic.Effects;
 
 public sealed partial class VoidCurseSystemEffect : EntityEffectSystem<HumanoidAppearanceComponent, VoidCurse> // HumanoidAppearanceComponent here is ass but i cba
 {
-    [Dependency] private readonly VoidCurseSystem _voidCurse = default!;
+    [Dependency] private VoidCurseSystem _voidCurse = default!;
 
     protected override void Effect(Entity<HumanoidAppearanceComponent> entity, ref EntityEffectEvent<VoidCurse> args)
     {

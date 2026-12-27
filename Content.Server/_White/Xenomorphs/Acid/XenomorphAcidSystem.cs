@@ -6,7 +6,7 @@ namespace Content.Server._White.Xenomorphs.Acid;
 
 public sealed class XenomorphAcidSystem : SharedXenomorphAcidSystem
 {
-    [Dependency] private readonly DamageableSystem _damageable = default!;
+    [Dependency] private DamageableSystem _damageable = default!;
 
     public override void Update(float frameTime)
     {

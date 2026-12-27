@@ -9,10 +9,10 @@ namespace Content.Server._BRatbite.Plushies;
 
 public sealed class BatchSmiteOnHitSystem : EntitySystem
 {
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly BodySystem _body = default!;
-    [Dependency] private readonly ExplosionSystem _explosions = default!;
-    [Dependency] private readonly TransformSystem _transform = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private BodySystem _body = default!;
+    [Dependency] private ExplosionSystem _explosions = default!;
+    [Dependency] private TransformSystem _transform = default!;
 
     public override void Initialize()
     {

@@ -12,9 +12,9 @@ namespace Content.Server._BRatbite.Traits;
 
 public sealed class PctTrainingSystem : EntitySystem
 {
-    [Dependency] private readonly IdentityChatSystem _identityChat = default!;
-    [Dependency] private readonly ChatSystem _chat = default!;
-    [Dependency] private readonly GrabThrownSystem _grabThrown = default!;
+    [Dependency] private IdentityChatSystem _identityChat = default!;
+    [Dependency] private ChatSystem _chat = default!;
+    [Dependency] private GrabThrownSystem _grabThrown = default!;
 
     public override void Initialize()
     {

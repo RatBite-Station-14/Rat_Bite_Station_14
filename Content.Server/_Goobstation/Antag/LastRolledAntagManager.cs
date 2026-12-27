@@ -12,9 +12,9 @@ namespace Content.Server._Goobstation.Antag
 {
     public sealed class LastRolledAntagManager
     {
-        [Dependency] private readonly IServerDbManager _db = default!;
-        [Dependency] private readonly ITaskManager _task = default!;
-        [Dependency] private readonly IPlayerManager _player = default!;
+        [Dependency] private IServerDbManager _db = default!;
+        [Dependency] private ITaskManager _task = default!;
+        [Dependency] private IPlayerManager _player = default!;
         private readonly List<Task> _pendingSaveTasks = new();
         private ISawmill _sawmill = default!;
 

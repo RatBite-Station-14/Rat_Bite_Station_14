@@ -30,9 +30,9 @@ public sealed class PrybarProstheticsSystem : EntitySystem
     private static readonly EntProtoId LeftHandCybernetic = "LeftHandCybernetic";
     private static readonly EntProtoId RightHandCybernetic = "RightHandCybernetic";
 
-    [Dependency] private readonly SharedBodySystem _bodySystem = default!;
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
-    [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
+    [Dependency] private SharedBodySystem _bodySystem = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
+    [Dependency] private SharedContainerSystem _containerSystem = default!;
 
     public override void Initialize()
     {

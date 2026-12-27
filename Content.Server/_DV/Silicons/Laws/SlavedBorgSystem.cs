@@ -14,7 +14,7 @@ namespace Content.Server._DV.Silicons.Laws;
 /// </summary>
 public sealed class SlavedBorgSystem : SharedSlavedBorgSystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public override void Initialize()
     {

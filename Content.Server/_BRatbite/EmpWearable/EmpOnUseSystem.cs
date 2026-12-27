@@ -12,9 +12,9 @@ namespace Content.Server._BRatbite.EmpWearable;
 /// </summary>
 public sealed class EmpOnUseSystem : EntitySystem
 {
-    [Dependency] private readonly EmpSystem _empSystem = default!;
-    [Dependency] private readonly ContainerSystem _container = default!;
-    [Dependency] private readonly SharedAudioSystem _audioSystem = default!;
+    [Dependency] private EmpSystem _empSystem = default!;
+    [Dependency] private ContainerSystem _container = default!;
+    [Dependency] private SharedAudioSystem _audioSystem = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

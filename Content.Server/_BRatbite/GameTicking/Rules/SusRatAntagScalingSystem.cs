@@ -12,9 +12,9 @@ namespace Content.Server._BRatbite.GameTicking.Rules;
 /// </summary>
 public sealed class SusRatAntagScalingSystem : EntitySystem
 {
-    [Dependency] private readonly AntagSelectionSystem _antag = default!;
-    [Dependency] private readonly IPlayerManager _player = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private AntagSelectionSystem _antag = default!;
+    [Dependency] private IPlayerManager _player = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
     private static readonly HashSet<string> SusRatRuleIds =
     [

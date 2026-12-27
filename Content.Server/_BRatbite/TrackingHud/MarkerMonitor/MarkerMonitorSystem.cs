@@ -7,7 +7,7 @@ namespace Content.Server._BRatbite.TrackingHud.MarkerMonitor;
 
 public sealed partial class MarkerMonitorSystem : SharedMarkerMonitorSystem
 {
-    [Dependency] private readonly UserInterfaceSystem _ui = default!;
+    [Dependency] private UserInterfaceSystem _ui = default!;
 
     public override void Initialize()
     {

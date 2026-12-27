@@ -8,9 +8,9 @@ namespace Content.Server._BRatbite.Chemistry;
 
 public sealed partial class ChemialSystem : EntitySystem
 {
-    [Dependency] private readonly PuddleSystem _puddleSystem = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly StackSystem _stackSystem = default!;
+    [Dependency] private PuddleSystem _puddleSystem = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private StackSystem _stackSystem = default!;
 
     public override void Initialize()
     {

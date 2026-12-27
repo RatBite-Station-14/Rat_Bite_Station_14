@@ -31,8 +31,8 @@ namespace Content.Server._Lavaland.Weapons;
 
 public sealed class WeaponAttachmentSystem : SharedWeaponAttachmentSystem
 {
-    [Dependency] private readonly SharedHandheldLightSystem _handheldLight = default!;
-    [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;
+    [Dependency] private SharedHandheldLightSystem _handheldLight = default!;
+    [Dependency] private ItemSlotsSystem _itemSlots = default!;
 
     public override void Initialize()
     {

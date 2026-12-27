@@ -10,7 +10,7 @@ namespace Content.Server.Salvage;
 [AdminCommand(AdminFlags.Admin)]
 sealed class SalvageRulerCommand : IConsoleCommand
 {
-    [Dependency] private readonly IEntityManager _entities = default!;
+    [Dependency] private IEntityManager _entities = default!;
     private SharedMapSystem _mapSystem => _entities.System<SharedMapSystem>();
 
     public string Command => "salvageruler";

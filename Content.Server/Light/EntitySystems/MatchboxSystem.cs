@@ -10,7 +10,7 @@ namespace Content.Server.Light.EntitySystems
 {
     public sealed class MatchboxSystem : EntitySystem
     {
-        [Dependency] private readonly MatchstickSystem _stickSystem = default!;
+        [Dependency] private MatchstickSystem _stickSystem = default!;
 
         public override void Initialize()
         {
