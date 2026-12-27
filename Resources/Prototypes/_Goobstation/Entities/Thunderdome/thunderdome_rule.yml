@@ -66,6 +66,8 @@
           description: thunderdome-desc-mosin
           category: thunderdome-category-snipers
           sprite: WeaponSniperMosin
+      speciesBlacklist: # Ratbite
+        - Plasmaman
     - type: LoadMapRule
       mapPath: /Maps/_Goobstation/Nonstations/dm01-entryway.yml
     - type: RuleGrids
