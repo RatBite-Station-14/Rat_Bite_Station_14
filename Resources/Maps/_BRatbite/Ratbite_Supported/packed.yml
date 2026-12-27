@@ -73092,7 +73092,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 10898
     components:
     - type: Transform
@@ -73385,7 +73384,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 10939
     components:
     - type: Transform
@@ -73394,7 +73392,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 10940
     components:
     - type: Transform
