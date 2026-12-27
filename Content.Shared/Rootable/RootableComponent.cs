@@ -68,7 +68,7 @@ public sealed partial class RootableComponent : Component
     /// The movement speed modifier for when rooting is active.
     /// </summary>
     [DataField]
-    public float SpeedModifier = 0.8f;
+    public float SpeedModifier = 0.75f; // Ratbite: 0.8->0.75
 
     /// <summary>
     /// Sound that plays when rooting is toggled.
