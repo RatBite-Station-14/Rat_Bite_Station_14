@@ -117,7 +117,7 @@
   minLimit: 1
   maxLimit: 1
   loadouts:
-  - ClothingHandsGlovesRSOShockEnvirogloves
+  - RSOEnvirogloves
 #endregion
 
 #region Captain
