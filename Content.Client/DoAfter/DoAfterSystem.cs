@@ -13,7 +13,7 @@ namespace Content.Client.DoAfter;
 /// Handles events that need to happen after a certain amount of time where the event could be cancelled by factors
 /// such as moving.
 /// </summary>
-public sealed class DoAfterSystem : SharedDoAfterSystem
+public sealed partial class DoAfterSystem : SharedDoAfterSystem
 {
     [Dependency] private readonly IOverlayManager _overlay = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Lavaland.EntityShapes;
 
-public sealed class EntityShapeSystem : EntitySystem
+public sealed partial class EntityShapeSystem : EntitySystem
 {
     [Dependency] private readonly AngerSystem _anger = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

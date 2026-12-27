@@ -8,7 +8,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Movement;
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed class LockEyesCommand : LocalizedEntityCommands
+public sealed partial class LockEyesCommand : LocalizedEntityCommands
 {
     [Dependency] private SharedMoverController _controller = default!;
 

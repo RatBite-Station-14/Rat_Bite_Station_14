@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Goobstation.Wizard.ArcaneBarrage;
 
-public sealed class ArcaneBarrageSystem : EntitySystem
+public sealed partial class ArcaneBarrageSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

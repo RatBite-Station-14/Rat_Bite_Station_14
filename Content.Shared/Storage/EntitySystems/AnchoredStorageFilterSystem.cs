@@ -10,7 +10,7 @@ namespace Content.Shared.Storage.EntitySystems;
 /// Ejects items that do not match a <see cref="EntityWhitelist"/> from a storage when it is anchored.
 /// <seealso cref="AnchoredStorageFilterComponent"/>
 /// </summary>
-public sealed class AnchoredStorageFilterSystem : EntitySystem
+public sealed partial class AnchoredStorageFilterSystem : EntitySystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;

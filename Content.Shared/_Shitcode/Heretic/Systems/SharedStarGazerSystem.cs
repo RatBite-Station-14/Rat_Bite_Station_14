@@ -18,7 +18,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public abstract class SharedStarGazerSystem : EntitySystem
+public abstract partial class SharedStarGazerSystem : EntitySystem
 {
     [Dependency] protected readonly IGameTiming Timing = default!;
     [Dependency] protected readonly SharedTransformSystem Xform = default!;

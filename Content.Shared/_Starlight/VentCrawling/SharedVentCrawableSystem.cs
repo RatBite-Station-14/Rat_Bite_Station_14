@@ -18,7 +18,7 @@ namespace Content.Shared._Starlight.VentCrawling;
 /// <summary>
 /// A system that handles the crawling behavior for vent creatures.
 /// </summary>
-public sealed class SharedVentCrawableSystem : EntitySystem
+public sealed partial class SharedVentCrawableSystem : EntitySystem
 {
     [Dependency] private readonly SharedVentTubeSystem _VentCrawlerTubeSystem = default!;
     [Dependency] private readonly SharedPhysicsSystem _physicsSystem = default!;

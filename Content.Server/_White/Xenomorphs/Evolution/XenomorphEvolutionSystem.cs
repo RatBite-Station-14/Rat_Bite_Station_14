@@ -20,7 +20,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._White.Xenomorphs.Evolution;
 
-public sealed class XenomorphEvolutionSystem : EntitySystem
+public sealed partial class XenomorphEvolutionSystem : EntitySystem
 {
     [Dependency] private IAdminLogManager _adminLog = default!;
     [Dependency] private IComponentFactory _componentFactory = default!;

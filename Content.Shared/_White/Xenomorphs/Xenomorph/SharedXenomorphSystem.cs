@@ -5,7 +5,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Shared._White.Xenomorphs.Xenomorph;
 
-public abstract class SharedXenomorphSystem : EntitySystem
+public abstract partial class SharedXenomorphSystem : EntitySystem
 {
     [Dependency] private readonly TagSystem _tag = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

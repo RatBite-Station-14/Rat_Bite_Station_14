@@ -6,7 +6,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.AlertLevel;
 
-public sealed class AlertLevelDisplaySystem : EntitySystem
+public sealed partial class AlertLevelDisplaySystem : EntitySystem
 {
     [Dependency] private readonly SpriteSystem _sprite = default!;
 

@@ -22,7 +22,7 @@ namespace Content.Shared._EstacaoPirata.Cards.Hand;
 /// This handles...
 /// </summary>
 
-public sealed class CardHandSystem : EntitySystem
+public sealed partial class CardHandSystem : EntitySystem
 {
     public readonly EntProtoId CardHandBaseName = "CardHandBase";
     public readonly EntProtoId CardDeckBaseName = "CardDeckBase";

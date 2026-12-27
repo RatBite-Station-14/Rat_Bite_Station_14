@@ -7,7 +7,7 @@ using Content.Shared.StatusEffect;
 
 namespace Content.Server._BRatbite.Chemistry;
 
-public sealed class CharcoalKetamineCleanupSystem : EntitySystem
+public sealed partial class CharcoalKetamineCleanupSystem : EntitySystem
 {
     [Dependency] private SharedSolutionContainerSystem _solutions = default!;
     [Dependency] private SharedDrunkSystem _drunk = default!;

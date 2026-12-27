@@ -11,7 +11,7 @@ namespace Content.Shared.CriminalRecords.Systems;
 /// <summary>
 /// Station records aren't predicted, just exists for access.
 /// </summary>
-public abstract class SharedCriminalRecordsConsoleSystem : EntitySystem
+public abstract partial class SharedCriminalRecordsConsoleSystem : EntitySystem
 {
     [Dependency] private readonly SharedCriminalRecordsSystem _criminalRecords = default!;
     [Dependency] private readonly SharedStationRecordsSystem _records = default!;

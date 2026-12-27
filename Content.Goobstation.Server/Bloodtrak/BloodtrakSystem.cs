@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.Bloodtrak;
 
-public sealed class BloodtrakSystem : SharedBloodtrakSystem
+public sealed partial class BloodtrakSystem : SharedBloodtrakSystem
 {
     [Dependency] private readonly TagSystem _tag = default!;
     [Dependency] private readonly ForensicsSystem _forensicsSystem = default!;

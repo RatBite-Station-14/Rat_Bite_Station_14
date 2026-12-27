@@ -22,7 +22,7 @@ using Robust.Server.Player;
 
 namespace Content.Server.Cloning
 {
-    public sealed class CloningConsoleSystem : EntitySystem
+    public sealed partial class CloningConsoleSystem : EntitySystem
     {
         [Dependency] private DeviceLinkSystem _signalSystem = default!;
         [Dependency] private IAdminLogManager _adminLogger = default!;

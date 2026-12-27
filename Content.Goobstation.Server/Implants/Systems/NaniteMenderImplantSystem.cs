@@ -9,7 +9,7 @@ using Content.Shared.Popups;
 
 namespace Content.Goobstation.Server.Implants.Systems;
 
-public sealed class NaniteMenderImplantSystem : EntitySystem
+public sealed partial class NaniteMenderImplantSystem : EntitySystem
 {
     [Dependency] private readonly RejuvenateSystem _rejuvenate = default!;
     [Dependency] private readonly JitteringSystem _jittering = default!;

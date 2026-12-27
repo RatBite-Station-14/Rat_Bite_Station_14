@@ -23,7 +23,7 @@ using Content.Goobstation.Shared.Chemistry;
 namespace Content.Server.Chemistry.EntitySystems
 {
     [UsedImplicitly]
-    public sealed class VaporSystem : EntitySystem // Goobstation: Made this public instead of internal. Cry about it.
+    public sealed partial class VaporSystem : EntitySystem // Goobstation: Made this public instead of internal. Cry about it.
     {
         [Dependency] private IPrototypeManager _protoManager = default!;
         [Dependency] private SharedMapSystem _map = default!;

@@ -26,7 +26,7 @@ using Content.Shared.Cargo.Components;
 
 namespace Content.Server._Lavaland.Shuttles.Systems;
 
-public sealed class DockingConsoleSystem : SharedDockingConsoleSystem
+public sealed partial class DockingConsoleSystem : SharedDockingConsoleSystem
 {
     [Dependency] private EntityWhitelistSystem _whitelist = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;

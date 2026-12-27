@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Shared.SlotMachine
 {
-    public sealed class SlotMachineSystem : EntitySystem
+    public sealed partial class SlotMachineSystem : EntitySystem
     {
         [Dependency] private readonly IRobustRandom _random = default!;
         [Dependency] private readonly SharedAudioSystem _audio = default!;

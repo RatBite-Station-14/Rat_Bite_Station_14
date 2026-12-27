@@ -13,7 +13,7 @@ namespace Content.Goobstation.Shared.Slasher.Systems;
 /// <summary>
 /// Check if the Slasher is being observed by players.
 /// </summary>
-public sealed class SlasherObserverCheckSystem : EntitySystem
+public sealed partial class SlasherObserverCheckSystem : EntitySystem
 {
     [Dependency] private readonly AlertsSystem _alerts = default!;
     [Dependency] private readonly INetManager _net = default!;

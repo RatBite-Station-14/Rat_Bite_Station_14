@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.ChangePrefixAfterDelay;
 
-public sealed class ChangePrefixAfterDelaySystem : EntitySystem
+public sealed partial class ChangePrefixAfterDelaySystem : EntitySystem
 {
     [Dependency] private readonly ClothingSystem _clothing = default!;
     [Dependency] private readonly SharedItemSystem _item = default!;

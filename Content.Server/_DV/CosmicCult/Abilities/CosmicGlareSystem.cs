@@ -20,7 +20,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicGlareSystem : EntitySystem
+public sealed partial class CosmicGlareSystem : EntitySystem
 {
     [Dependency] private CosmicCultSystem _cult = default!;
     [Dependency] private EntityLookupSystem _lookup = default!;

@@ -9,7 +9,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicIngressSystem : EntitySystem
+public sealed partial class CosmicIngressSystem : EntitySystem
 {
     [Dependency] private CosmicCultSystem _cult = default!;
     [Dependency] private DoorSystem _door = default!;

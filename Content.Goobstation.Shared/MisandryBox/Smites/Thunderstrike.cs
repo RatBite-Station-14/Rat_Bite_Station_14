@@ -13,7 +13,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Shared.MisandryBox.Smites;
 
-public sealed class ThunderstrikeSystem : EntitySystem
+public sealed partial class ThunderstrikeSystem : EntitySystem
 {
     [Dependency] private readonly IFullScreenImageJumpscare _jumpscare = default!;
     [Dependency] private readonly ISharedPlayerManager _player = default!;

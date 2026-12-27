@@ -7,7 +7,7 @@ namespace Content.Goobstation.Server.Light.EntitySystems;
 /// <summary>
 ///     Handles the logic between signals and toggling OccluderComponent, early upstream merge of #30743
 /// </summary>
-public sealed class ToggleableOccluderSystem : EntitySystem
+public sealed partial class ToggleableOccluderSystem : EntitySystem
 {
     [Dependency] private readonly DeviceLinkSystem _signalSystem = default!;
     [Dependency] private readonly OccluderSystem _occluder = default!;

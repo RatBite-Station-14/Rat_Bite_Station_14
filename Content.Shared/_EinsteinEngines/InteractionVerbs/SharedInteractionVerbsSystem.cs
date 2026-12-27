@@ -22,7 +22,7 @@ using static Content.Shared.InteractionVerbs.InteractionVerbPrototype.EffectTarg
 
 namespace Content.Shared.InteractionVerbs;
 
-public abstract class SharedInteractionVerbsSystem : EntitySystem
+public abstract partial class SharedInteractionVerbsSystem : EntitySystem
 {
     private readonly InteractionAction.VerbDependencies _verbDependencies = new();
     private List<InteractionVerbPrototype> _globalPrototypes = default!;

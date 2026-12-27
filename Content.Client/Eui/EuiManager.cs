@@ -6,7 +6,7 @@ using Robust.Shared.Reflection;
 
 namespace Content.Client.Eui
 {
-    public sealed class EuiManager
+    public sealed partial class EuiManager
     {
         [Dependency] private readonly IClientNetManager _net = default!;
         [Dependency] private readonly IReflectionManager _refl = default!;

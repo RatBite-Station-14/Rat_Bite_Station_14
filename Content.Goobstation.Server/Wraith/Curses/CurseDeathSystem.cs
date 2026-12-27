@@ -15,7 +15,7 @@ namespace Content.Goobstation.Server.Wraith.Curses;
 /// <summary>
 /// This handles the custom logic of Curse of Death
 /// </summary>
-public sealed class CurseDeathSystem : EntitySystem
+public sealed partial class CurseDeathSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;
     [Dependency] private readonly SmokeSystem _smokeSystem = default!;

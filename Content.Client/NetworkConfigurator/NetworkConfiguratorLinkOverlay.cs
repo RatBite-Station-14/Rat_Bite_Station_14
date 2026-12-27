@@ -9,7 +9,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.NetworkConfigurator;
 
-public sealed class NetworkConfiguratorLinkOverlay : Overlay
+public sealed partial class NetworkConfiguratorLinkOverlay : Overlay
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

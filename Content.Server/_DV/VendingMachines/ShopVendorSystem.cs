@@ -8,7 +8,7 @@ using Content.Shared.Advertise.Systems;
 
 namespace Content.Server._DV.VendingMachines;
 
-public sealed class ShopVendorSystem : SharedShopVendorSystem
+public sealed partial class ShopVendorSystem : SharedShopVendorSystem
 {
     [Dependency] private SharedSpeakOnUIClosedSystem _speakOnUIClosed = default!;
 

@@ -12,7 +12,7 @@ using System.Numerics; // Goobstation
 
 namespace Content.Server.GameTicking.Rules;
 
-public sealed class AntagLoadProfileRuleSystem : GameRuleSystem<AntagLoadProfileRuleComponent>
+public sealed partial class AntagLoadProfileRuleSystem : GameRuleSystem<AntagLoadProfileRuleComponent>
 {
     [Dependency] private HumanoidAppearanceSystem _humanoid = default!;
     [Dependency] private IPrototypeManager _proto = default!;

@@ -10,7 +10,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.Augments;
 
-public sealed class AugmentPowerCellSystem : SharedAugmentPowerCellSystem
+public sealed partial class AugmentPowerCellSystem : SharedAugmentPowerCellSystem
 {
     [Dependency] private readonly AlertsSystem _alerts = default!;
     [Dependency] private readonly BatterySystem _battery = default!;

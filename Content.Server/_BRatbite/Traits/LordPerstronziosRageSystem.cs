@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._BRatbite.Traits;
 
-public sealed class LordPerstronziosRageSystem : EntitySystem
+public sealed partial class LordPerstronziosRageSystem : EntitySystem
 {
     private static readonly TimeSpan MaldGibDelay = TimeSpan.FromSeconds(2.5);
 

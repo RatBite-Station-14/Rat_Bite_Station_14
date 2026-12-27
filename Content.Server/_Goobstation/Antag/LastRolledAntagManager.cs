@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 // has to be in Content.Server to exist
 namespace Content.Server._Goobstation.Antag
 {
-    public sealed class LastRolledAntagManager
+    public sealed partial class LastRolledAntagManager
     {
         [Dependency] private IServerDbManager _db = default!;
         [Dependency] private ITaskManager _task = default!;

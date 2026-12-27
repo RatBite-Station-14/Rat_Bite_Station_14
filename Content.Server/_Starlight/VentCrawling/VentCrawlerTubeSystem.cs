@@ -19,7 +19,7 @@ using Content.Server.Inventory;
 using Content.Shared.Hands.EntitySystems;
 
 namespace Content.Server._Starlight.VentCrawling;
-public sealed class VentCrawlerTubeSystem : EntitySystem
+public sealed partial class VentCrawlerTubeSystem : EntitySystem
 {
     [Dependency] private SharedMapSystem _mapSystem = default!;
     [Dependency] private SharedVentCrawableSystem _ventCrawableSystem = default!;

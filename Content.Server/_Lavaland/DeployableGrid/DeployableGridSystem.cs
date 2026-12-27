@@ -11,7 +11,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Lavaland.DeployableGrid;
 
-public sealed class DeployableGridSystem : SharedDeployableGridSystem
+public sealed partial class DeployableGridSystem : SharedDeployableGridSystem
 {
     [Dependency] private GridPreloaderSystem _preloader = default!;
     [Dependency] private MapLoaderSystem _mapLoader = default!;

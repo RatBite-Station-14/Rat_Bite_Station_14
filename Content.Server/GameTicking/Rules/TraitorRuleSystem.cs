@@ -35,7 +35,7 @@ namespace Content.Server.GameTicking.Rules;
 
 // goobstation - heavily edited.
 // do not touch unless you want to shoot yourself in the leg
-public sealed class TraitorRuleSystem : GameRuleSystem<TraitorRuleComponent>
+public sealed partial class TraitorRuleSystem : GameRuleSystem<TraitorRuleComponent>
 {
     private static readonly Color TraitorCodewordColor = Color.FromHex("#cc3b3b");
 

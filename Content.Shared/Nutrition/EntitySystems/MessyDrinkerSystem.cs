@@ -8,7 +8,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Nutrition.EntitySystems;
 
-public sealed class MessyDrinkerSystem : EntitySystem
+public sealed partial class MessyDrinkerSystem : EntitySystem
 {
     [Dependency] private readonly IngestionSystem _ingestion = default!;
     [Dependency] private readonly SharedPuddleSystem _puddle = default!;

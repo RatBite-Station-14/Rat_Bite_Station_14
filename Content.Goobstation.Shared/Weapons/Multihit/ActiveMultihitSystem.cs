@@ -9,7 +9,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Shared.Weapons.Multihit;
 
-public sealed class ActiveMultihitSystem : EntitySystem
+public sealed partial class ActiveMultihitSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
 

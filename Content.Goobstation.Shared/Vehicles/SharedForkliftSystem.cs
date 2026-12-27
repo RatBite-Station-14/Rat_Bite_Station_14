@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Vehicles;
 
-public sealed class ForkliftSystem : EntitySystem
+public sealed partial class ForkliftSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;

@@ -28,7 +28,7 @@ using Content.Shared.Station.Components;
 
 namespace Content.Server._White.GameTicking.Rules;
 
-public sealed class XenomorphsRuleSystem : GameRuleSystem<XenomorphsRuleComponent>
+public sealed partial class XenomorphsRuleSystem : GameRuleSystem<XenomorphsRuleComponent>
 {
     private static readonly EntProtoId XenomorphSpawnerProto = "SpawnPointGhostXenomorph";
 

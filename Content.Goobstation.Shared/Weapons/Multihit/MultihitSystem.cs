@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Weapons.Multihit;
 
-public sealed class MultihitSystem : EntitySystem
+public sealed partial class MultihitSystem : EntitySystem
 {
     [Dependency] private readonly SharedHandsSystem _hands = default!;
     [Dependency] private readonly SharedMeleeWeaponSystem _melee = default!;

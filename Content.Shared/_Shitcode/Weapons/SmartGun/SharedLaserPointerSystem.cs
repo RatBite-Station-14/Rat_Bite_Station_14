@@ -16,7 +16,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared._Goobstation.Weapons.SmartGun;
 
-public abstract class SharedLaserPointerSystem : EntitySystem
+public abstract partial class SharedLaserPointerSystem : EntitySystem
 {
     [Dependency] protected readonly IGameTiming Timing = default!;
     [Dependency] private readonly INetManager _net = default!;

@@ -19,7 +19,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public sealed class CosmicRunesSystem : EntitySystem
+public sealed partial class CosmicRunesSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

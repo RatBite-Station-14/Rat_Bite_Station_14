@@ -7,7 +7,7 @@ using Robust.Shared.Console;
 namespace Content.Goobstation.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class CopyOutfitCommand : LocalizedEntityCommands
+public sealed partial class CopyOutfitCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly CloningSystem _cloning = default!;
     [Dependency] private readonly InventorySystem _inventory = default!;

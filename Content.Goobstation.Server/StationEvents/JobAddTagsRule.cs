@@ -12,7 +12,7 @@ using Robust.Server.Player;
 
 namespace Content.Goobstation.Server.StationEvents;
 
-public sealed class JobAddTagsRule : StationEventSystem<JobAddTagsRuleComponent>
+public sealed partial class JobAddTagsRule : StationEventSystem<JobAddTagsRuleComponent>
 {
     [Dependency] private readonly IChatManager _chat = default!;
     [Dependency] private readonly MindSystem _mind = default!;

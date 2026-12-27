@@ -23,7 +23,7 @@ using Content.Shared.Chat;
 
 namespace Content.Goobstation.Shared.PhaseShift;
 
-public abstract class SharedPhaseShiftSystem : EntitySystem
+public abstract partial class SharedPhaseShiftSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly MovementSpeedModifierSystem _movement = default!;

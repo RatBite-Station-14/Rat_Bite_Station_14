@@ -6,7 +6,7 @@ using Content.Shared.Stealth.Components;
 using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Wraith.Systems.Mobs;
-public sealed class CloakSystem : EntitySystem
+public sealed partial class CloakSystem : EntitySystem
 {
     [Dependency] private readonly SharedStealthSystem _stealth = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

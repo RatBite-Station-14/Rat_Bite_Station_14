@@ -25,7 +25,7 @@ namespace Content.Goobstation.Shared.HoloCigar;
 /// <summary>
 /// This is the system for the Holo-Cigar. - pure unadulterated shitcode below beware
 /// </summary>
-public sealed class HoloCigarSystem : EntitySystem
+public sealed partial class HoloCigarSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly ClothingSystem _clothing = default!;

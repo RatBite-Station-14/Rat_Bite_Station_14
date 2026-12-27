@@ -11,7 +11,7 @@ using Robust.Shared.Console;
 namespace Content.Goobstation.Server.ServerCurrency.Commands
 {
     [AnyCommand]
-    public sealed class BalanceServerCurrencyCommand : IConsoleCommand
+    public sealed partial class BalanceServerCurrencyCommand : IConsoleCommand
     {
         [Dependency] private readonly ICommonCurrencyManager _currencyMan = default!;
         [Dependency] private readonly IChatManager _chatManager = default!;
@@ -41,7 +41,7 @@ namespace Content.Goobstation.Server.ServerCurrency.Commands
     }
 
     [AnyCommand]
-    public sealed class GiftServerCurrencyCommand : IConsoleCommand
+    public sealed partial class GiftServerCurrencyCommand : IConsoleCommand
     {
         [Dependency] private readonly ICommonCurrencyManager _currencyMan = default!;
         [Dependency] private readonly IChatManager _chatManager = default!;
@@ -114,7 +114,7 @@ namespace Content.Goobstation.Server.ServerCurrency.Commands
     }
 
     [AdminCommand(AdminFlags.Host)]
-    public sealed class AddServerCurrencyCommand : IConsoleCommand
+    public sealed partial class AddServerCurrencyCommand : IConsoleCommand
     {
         [Dependency] private readonly ICommonCurrencyManager _currencyMan = default!;
 
@@ -159,7 +159,7 @@ namespace Content.Goobstation.Server.ServerCurrency.Commands
     }
 
     [AdminCommand(AdminFlags.Host)]
-    public sealed class RemoveServerCurrencyCommand : IConsoleCommand
+    public sealed partial class RemoveServerCurrencyCommand : IConsoleCommand
     {
         [Dependency] private readonly ICommonCurrencyManager _currencyMan = default!;
 
@@ -204,7 +204,7 @@ namespace Content.Goobstation.Server.ServerCurrency.Commands
     }
 
     [AdminCommand(AdminFlags.Host)]
-    public sealed class SetServerCurrencyCommand : IConsoleCommand
+    public sealed partial class SetServerCurrencyCommand : IConsoleCommand
     {
         [Dependency] private readonly ICommonCurrencyManager _currencyMan = default!;
 
@@ -250,7 +250,7 @@ namespace Content.Goobstation.Server.ServerCurrency.Commands
     }
 
     [AdminCommand(AdminFlags.Host)]
-    public sealed class GetServerCurrencyCommand : IConsoleCommand
+    public sealed partial class GetServerCurrencyCommand : IConsoleCommand
     {
         [Dependency] private readonly ICommonCurrencyManager _currencyMan = default!;
 

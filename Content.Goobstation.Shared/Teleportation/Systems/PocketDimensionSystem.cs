@@ -15,7 +15,7 @@ namespace Content.Systems;
 /// <summary>
 /// This handles pocket dimensions and their portals.
 /// </summary>
-public sealed class PocketDimensionSystem : EntitySystem
+public sealed partial class PocketDimensionSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly LinkedEntitySystem _link = default!;

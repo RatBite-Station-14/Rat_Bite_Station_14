@@ -13,7 +13,7 @@ using Content.Server.Administration;
 namespace Content.Server._Shitmed.Medical.Trauma;
 
 [AdminCommand(AdminFlags.Debug)]
-public sealed class AddTraumaCommand : IConsoleCommand
+public sealed partial class AddTraumaCommand : IConsoleCommand
 {
     [Dependency] private IEntityManager _entManager = default!;
     [Dependency] private IPrototypeManager _proto = default!;

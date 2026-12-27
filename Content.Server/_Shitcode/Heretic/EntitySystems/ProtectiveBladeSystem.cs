@@ -38,7 +38,7 @@ public sealed class ProtectiveBladeUsedEvent : EntityEventArgs
     public Entity<ProtectiveBladeComponent>? Used;
 }
 
-public sealed class ProtectiveBladeSystem : EntitySystem
+public sealed partial class ProtectiveBladeSystem : EntitySystem
 {
     [Dependency] private FollowerSystem _follow = default!;
     [Dependency] private GunSystem _gun = default!;

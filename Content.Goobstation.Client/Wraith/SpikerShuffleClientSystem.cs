@@ -6,7 +6,7 @@ namespace Content.Goobstation.Client.Wraith;
 /// <summary>
 /// This handles appearance for shuffling
 /// </summary>
-public sealed class SpikerShuffleClientSystem : EntitySystem
+public sealed partial class SpikerShuffleClientSystem : EntitySystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
     [Dependency] private readonly SpriteSystem _spriteSystem = default!;

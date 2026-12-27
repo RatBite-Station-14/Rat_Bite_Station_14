@@ -21,7 +21,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared._Goobstation.Wizard.Traps;
 
-public abstract class SharedIceCubeSystem : EntitySystem
+public abstract partial class SharedIceCubeSystem : EntitySystem
 {
     [Dependency] protected readonly SharedPhysicsSystem Physics = default!;
     [Dependency] protected readonly SharedPopupSystem Popup = default!;

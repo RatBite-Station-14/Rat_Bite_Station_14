@@ -14,7 +14,7 @@ using Content.Shared.Radio.Components;
 using Content.Shared.Silicons.StationAi;
 using Content.Shared.Ghost;
 
-public sealed class StationAiEarlyLeaveSystem : SharedStationAiEarlyLeaveSystem
+public sealed partial class StationAiEarlyLeaveSystem : SharedStationAiEarlyLeaveSystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly ISharedPlayerManager _player = default!;

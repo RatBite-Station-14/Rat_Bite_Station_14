@@ -8,7 +8,7 @@ using Content.Shared.Mindshield.Components;
 
 namespace Content.Server._BRatbite.Traits;
 
-public sealed class LoyaltyTrainingSystem : EntitySystem
+public sealed partial class LoyaltyTrainingSystem : EntitySystem
 {
     [Dependency] private SharedSubdermalImplantSystem _implants = default!;
 

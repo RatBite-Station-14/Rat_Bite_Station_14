@@ -4,7 +4,7 @@ using Content.Shared.Popups;
 
 namespace Content.Goobstation.Shared.Devour.Systems;
 
-public sealed class PreventSelfRevivalSystem : EntitySystem
+public sealed partial class PreventSelfRevivalSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
 

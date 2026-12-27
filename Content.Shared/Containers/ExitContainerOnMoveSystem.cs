@@ -6,7 +6,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Shared.Containers;
 
-public sealed class ExitContainerOnMoveSystem : EntitySystem
+public sealed partial class ExitContainerOnMoveSystem : EntitySystem
 {
     [Dependency] private readonly ClimbSystem _climb = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;

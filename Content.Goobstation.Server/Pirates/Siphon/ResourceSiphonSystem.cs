@@ -23,7 +23,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Goobstation.Server.Pirates.Siphon;
 
-public sealed class ResourceSiphonSystem : EntitySystem
+public sealed partial class ResourceSiphonSystem : EntitySystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly StationSystem _station = default!;

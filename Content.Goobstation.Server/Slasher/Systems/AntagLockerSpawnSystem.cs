@@ -18,7 +18,7 @@ namespace Content.Goobstation.Server.Slasher.Systems;
 /// Handles placing the antag ghost-role spawner inside a random station locker.
 /// Works with AntagSelection.
 /// </summary>
-public sealed class AntagLockerSpawnSystem : GameRuleSystem<AntagLockerSpawnComponent>
+public sealed partial class AntagLockerSpawnSystem : GameRuleSystem<AntagLockerSpawnComponent>
 {
     private static readonly ProtoId<TagPrototype> MaintenanceClosetTag = "MaintenanceCloset";
 

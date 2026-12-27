@@ -8,7 +8,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client._Shitcode.Heretic.UI;
 
-public sealed class VoidConduitOverlay : Overlay
+public sealed partial class VoidConduitOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.WorldSpaceEntities;
 

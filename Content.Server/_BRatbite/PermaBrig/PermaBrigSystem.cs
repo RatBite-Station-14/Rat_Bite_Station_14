@@ -48,7 +48,7 @@ namespace Content.Server._BRatbite.PermaBrig;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed class PermaBrigSystem : GameRuleSystem<PermaBrigComponent>
+public sealed partial class PermaBrigSystem : GameRuleSystem<PermaBrigComponent>
 {
     private static readonly TimeSpan PrisonerQueueTickInterval = TimeSpan.FromSeconds(10);
 

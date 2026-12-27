@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Changeling.Systems;
 
-public abstract class SharedDarknessAdaptionSystem : EntitySystem
+public abstract partial class SharedDarknessAdaptionSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly AlertsSystem _alerts = default!;

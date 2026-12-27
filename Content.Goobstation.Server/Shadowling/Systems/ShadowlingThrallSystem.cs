@@ -16,7 +16,7 @@ namespace Content.Goobstation.Server.Shadowling.Systems;
 /// <summary>
 /// This handles Thralls antag briefing and abilities
 /// </summary>
-public sealed class ShadowlingThrallSystem : EntitySystem
+public sealed partial class ShadowlingThrallSystem : EntitySystem
 {
     [Dependency] private readonly AntagSelectionSystem _antag = default!;
     [Dependency] private readonly MindSystem _mind = default!;

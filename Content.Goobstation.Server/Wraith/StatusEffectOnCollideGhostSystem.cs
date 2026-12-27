@@ -7,7 +7,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Goobstation.Server.Wraith;
 
-public sealed class StatusEffectOnCollideGhostSystem : SharedStatusEffectOnCollideGhostSystem
+public sealed partial class StatusEffectOnCollideGhostSystem : SharedStatusEffectOnCollideGhostSystem
 {
     [Dependency] private readonly FixtureSystem _fixtures = default!;
     [Dependency] private readonly CollisionWakeSystem _collisionWake = default!;

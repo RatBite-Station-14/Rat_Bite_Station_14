@@ -15,7 +15,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.Blob;
 
-public sealed class BlobbernautSystem : SharedBlobbernautSystem
+public sealed partial class BlobbernautSystem : SharedBlobbernautSystem
 {
     [Dependency] private readonly EntityLookupSystem _entityLookupSystem = default!;
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;

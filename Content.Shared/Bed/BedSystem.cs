@@ -15,7 +15,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Bed;
 
-public sealed class BedSystem : EntitySystem
+public sealed partial class BedSystem : EntitySystem
 {
     [Dependency] private readonly ActionContainerSystem _actConts = default!;
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;

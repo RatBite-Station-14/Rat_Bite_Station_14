@@ -28,7 +28,7 @@ public sealed partial class EnsnareableDoAfterEvent : SimpleDoAfterEvent
 {
 }
 
-public abstract class SharedEnsnareableSystem : EntitySystem
+public abstract partial class SharedEnsnareableSystem : EntitySystem
 {
     [Dependency] private   readonly INetManager _net = default!; // Goobstation
     [Dependency] private   readonly SharedHulkSystem _hulk = default!; // Goobstation

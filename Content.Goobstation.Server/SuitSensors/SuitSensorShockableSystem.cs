@@ -8,7 +8,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.SuitSensors;
 
-public sealed class SuitSensorShockableSystem : EntitySystem
+public sealed partial class SuitSensorShockableSystem : EntitySystem
 {
     [Dependency] private readonly InventorySystem _inventory = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

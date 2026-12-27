@@ -86,7 +86,7 @@ using Content.Shared.Power.Components;
 
 namespace Content.Server._Goobstation.Wizard.Systems; //todo refactor wiz
 
-public sealed class SpellsSystem : SharedSpellsSystem
+public sealed partial class SpellsSystem : SharedSpellsSystem
 {
     [Dependency] private IChatManager _chatManager = default!;
     [Dependency] private EmpSystem _emp = default!;

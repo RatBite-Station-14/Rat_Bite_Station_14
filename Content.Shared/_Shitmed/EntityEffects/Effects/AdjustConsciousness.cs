@@ -31,7 +31,7 @@ public sealed partial class AdjustConsciousness : EntityEffectBase<AdjustConscio
         => Loc.GetString("reagent-effect-guidebook-adjust-consciousness");
 }
 
-public sealed class AdjustConsciousnessEffectSystem : EntityEffectSystem<BodyComponent, AdjustConsciousness>
+public sealed partial class AdjustConsciousnessEffectSystem : EntityEffectSystem<BodyComponent, AdjustConsciousness>
 {
     [Dependency] private readonly ConsciousnessSystem _consciousness = default!;
 

@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Goobstation.Wizard.LesserSummonGuns;
 
-public sealed class EnchantedBoltActionRifleSystem : EntitySystem
+public sealed partial class EnchantedBoltActionRifleSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

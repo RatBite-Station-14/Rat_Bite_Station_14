@@ -44,7 +44,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._BRatbite.Clown;
 
-public sealed class ClownSystem : EntitySystem
+public sealed partial class ClownSystem : EntitySystem
 {
     private static readonly ProtoId<NpcFactionPrototype> HonkFaction = "Honk";
     private static readonly ProtoId<CurrencyPrototype> HonkCredit = "HonkCredit";

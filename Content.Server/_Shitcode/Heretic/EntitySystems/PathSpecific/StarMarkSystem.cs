@@ -5,7 +5,7 @@ using Content.Shared._Shitcode.Heretic.Systems;
 
 namespace Content.Server._Shitcode.Heretic.EntitySystems.PathSpecific;
 
-public sealed class StarMarkSystem : SharedStarMarkSystem
+public sealed partial class StarMarkSystem : SharedStarMarkSystem
 {
     [Dependency] private AirtightSystem _airtight = default!;
 

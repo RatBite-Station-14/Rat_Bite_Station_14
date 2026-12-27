@@ -28,7 +28,7 @@ namespace Content.Goobstation.Server.Shadowling.Systems.Abilities.CollectiveMind
 /// Black Rec. either turns back a dead Thrall to life, OR turns a living Thrall into a Lesser Shadowling by empowering them
 /// Reduces your light resistance forever. Less for thralls, more for lesser shadowlings.
 /// </summary>
-public sealed class ShadowlingBlackRecuperationSystem : EntitySystem
+public sealed partial class ShadowlingBlackRecuperationSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

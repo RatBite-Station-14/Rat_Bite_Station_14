@@ -4,7 +4,7 @@ using Content.Shared.Actions.Components;
 
 namespace Content.Shared._White.Actions;
 
-public sealed class ActionRelaySystem : EntitySystem
+public sealed partial class ActionRelaySystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
 

@@ -18,7 +18,7 @@ using Robust.Shared.Player;
 using Robust.Shared.Timing;
 namespace Content.Shared._Shitmed.OnHit;
 
-public abstract class SharedOnHitSystem : EntitySystem
+public abstract partial class SharedOnHitSystem : EntitySystem
 {
     [Dependency] protected readonly INetManager _net = default!;
     [Dependency] protected readonly SharedDoAfterSystem _doAfter = default!;

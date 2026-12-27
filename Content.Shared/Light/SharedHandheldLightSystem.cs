@@ -13,7 +13,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Light;
 
-public abstract class SharedHandheldLightSystem : EntitySystem
+public abstract partial class SharedHandheldLightSystem : EntitySystem
 {
     [Dependency] private readonly SharedItemSystem _itemSys = default!;
     [Dependency] private readonly ClothingSystem _clothingSys = default!;

@@ -5,7 +5,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Shuttles.Commands;
 
-public sealed class ShowEmergencyShuttleCommand : LocalizedEntityCommands
+public sealed partial class ShowEmergencyShuttleCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly ShuttleSystem _shuttle = default!;
 

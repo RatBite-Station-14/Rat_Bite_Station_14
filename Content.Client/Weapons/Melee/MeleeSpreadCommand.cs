@@ -8,7 +8,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Weapons.Melee;
 
-public sealed class MeleeSpreadCommand : LocalizedEntityCommands
+public sealed partial class MeleeSpreadCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEyeManager _eyeManager = default!;
     [Dependency] private readonly IInputManager _inputManager = default!;

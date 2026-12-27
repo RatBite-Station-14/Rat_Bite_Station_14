@@ -8,7 +8,7 @@ using Content.Shared.Weapons.Melee.Events;
 
 namespace Content.Goobstation.Server.Explosion.EntitySystems;
 
-public sealed class ExplodeOnMeleeHitSystem : EntitySystem
+public sealed partial class ExplodeOnMeleeHitSystem : EntitySystem
 {
     [Dependency] private readonly ExplosionSystem _explosions = default!;
 

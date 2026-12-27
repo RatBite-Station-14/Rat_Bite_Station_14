@@ -19,7 +19,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.Changeling.GameTicking.Rules;
 
-public sealed class ChangelingRuleSystem : GameRuleSystem<ChangelingRuleComponent>
+public sealed partial class ChangelingRuleSystem : GameRuleSystem<ChangelingRuleComponent>
 {
     [Dependency] private readonly MindSystem _mind = default!;
     [Dependency] private readonly AntagSelectionSystem _antag = default!;

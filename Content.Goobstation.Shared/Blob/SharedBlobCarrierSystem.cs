@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Blob;
 
-public abstract class SharedBlobCarrierSystem : EntitySystem
+public abstract partial class SharedBlobCarrierSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

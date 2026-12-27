@@ -47,7 +47,7 @@ using Content.Shared.StepTrigger.Systems;
 
 namespace Content.Goobstation.Shared.Slasher.Systems;
 
-public sealed class SlasherIncorporealSystem : EntitySystem
+public sealed partial class SlasherIncorporealSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

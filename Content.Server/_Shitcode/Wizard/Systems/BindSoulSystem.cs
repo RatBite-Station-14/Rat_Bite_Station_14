@@ -18,7 +18,7 @@ using Robust.Shared.GameObjects.Components.Localization;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class BindSoulSystem : SharedBindSoulSystem
+public sealed partial class BindSoulSystem : SharedBindSoulSystem
 {
     [Dependency] private SpecialRespawnSystem _respawn = default!;
     [Dependency] private WizardRuleSystem _wizard = default!;

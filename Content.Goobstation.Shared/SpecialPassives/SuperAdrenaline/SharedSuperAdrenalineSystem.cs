@@ -20,7 +20,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.SpecialPassives.SuperAdrenaline;
 
-public sealed class SharedSuperAdrenalineSystem : EntitySystem
+public sealed partial class SharedSuperAdrenalineSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly AlertsSystem _alerts = default!;

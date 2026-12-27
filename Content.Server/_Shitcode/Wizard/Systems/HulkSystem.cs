@@ -21,7 +21,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class HulkSystem : SharedHulkSystem
+public sealed partial class HulkSystem : SharedHulkSystem
 {
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IRobustRandom _random = default!;

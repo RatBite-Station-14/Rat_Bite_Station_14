@@ -8,7 +8,7 @@ using Content.Shared.Movement.Systems;
 
 namespace Content.Server.Movement.Systems;
 
-public sealed class JumpAbilityEmoteSystem : EntitySystem
+public sealed partial class JumpAbilityEmoteSystem : EntitySystem
 {
     [Dependency] private ChatSystem _chat = default!;
 

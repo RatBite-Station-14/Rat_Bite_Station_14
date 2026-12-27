@@ -15,7 +15,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.PreAscension;
 /// <summary>
 /// This handles the Glare ability
 /// </summary>
-public sealed class ShadowlingGlareSystem : EntitySystem
+public sealed partial class ShadowlingGlareSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedStunSystem _stun = default!;

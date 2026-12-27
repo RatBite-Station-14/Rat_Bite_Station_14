@@ -19,7 +19,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Audio.Headphones;
 
-public sealed class HeadphoneMusicSystem : EntitySystem
+public sealed partial class HeadphoneMusicSystem : EntitySystem
 {
     [Dependency] private IPrototypeManager _prototype = default!;
     [Dependency] private InventorySystem _inventory = default!;

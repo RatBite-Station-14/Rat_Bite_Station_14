@@ -6,7 +6,7 @@ using Robust.Shared.Configuration;
 using Robust.Shared.Player;
 namespace Content.Client._Goobstation.Wizard.Systems;
 
-public sealed class CurseOfByondSystem : EntitySystem
+public sealed partial class CurseOfByondSystem : EntitySystem
 {
     [Dependency] private readonly ISharedPlayerManager _player = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;

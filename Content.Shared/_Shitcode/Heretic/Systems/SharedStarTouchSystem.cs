@@ -18,7 +18,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public sealed class SharedStarTouchSystem : EntitySystem
+public sealed partial class SharedStarTouchSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

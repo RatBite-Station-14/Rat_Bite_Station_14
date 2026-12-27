@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.UserInterface.Systems.Viewport;
 
-public sealed class ViewportUIController : UIController
+public sealed partial class ViewportUIController : UIController
 {
     [Dependency] private readonly IEyeManager _eyeManager = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;

@@ -9,7 +9,7 @@ using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 
 namespace Content.Goobstation.Shared.InternalResources.EntitySystems;
-public abstract class SharedInternalResourcesSystem : EntitySystem
+public abstract partial class SharedInternalResourcesSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
     [Dependency] private readonly IPrototypeManager _protoMan = default!;

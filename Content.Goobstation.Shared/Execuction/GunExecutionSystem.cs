@@ -36,7 +36,7 @@ namespace Content.Goobstation.Shared.Execution;
 /// <summary>
 ///     verb for executing with guns
 /// </summary>
-public sealed class SharedGunExecutionSystem : EntitySystem
+public sealed partial class SharedGunExecutionSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;

@@ -11,7 +11,7 @@ using Robust.Shared.Player;
 
 namespace Content.Shared._Impstation.CombatModeSprint;
 
-public abstract class SharedCombatModeSprintSystem : EntitySystem
+public abstract partial class SharedCombatModeSprintSystem : EntitySystem
 {
     [Dependency] private readonly MovementSpeedModifierSystem _movementSpeed = default!;
     [Dependency] private readonly SharedCombatModeSystem _combatMode = default!;
@@ -51,4 +51,3 @@ public abstract class SharedCombatModeSprintSystem : EntitySystem
         }
     }
 }
-

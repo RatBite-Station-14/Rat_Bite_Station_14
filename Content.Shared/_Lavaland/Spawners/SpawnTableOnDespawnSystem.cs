@@ -3,7 +3,7 @@ using Robust.Shared.Spawners;
 
 namespace Content.Shared._Lavaland.Spawners;
 
-public sealed class SpawnTableOnDespawnSystem : EntitySystem
+public sealed partial class SpawnTableOnDespawnSystem : EntitySystem
 {
     [Dependency] private readonly EntityTableSystem _table = default!;
 

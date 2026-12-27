@@ -2,7 +2,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Disease.Chemistry
 {
-    public sealed class MetabolismImmunityModifierSystem : EntitySystem
+    public sealed partial class MetabolismImmunityModifierSystem : EntitySystem
     {
         [Dependency] private readonly IGameTiming _gameTiming = default!;
 

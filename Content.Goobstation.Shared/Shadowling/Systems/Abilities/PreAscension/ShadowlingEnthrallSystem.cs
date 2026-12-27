@@ -12,7 +12,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.PreAscension;
 /// <summary>
 /// This handles the Enthrall Abilities
 /// </summary>
-public sealed class ShadowlingEnthrallSystem : EntitySystem
+public sealed partial class ShadowlingEnthrallSystem : EntitySystem
 {
     [Dependency] private readonly SharedShadowlingSystem _shadowling = default!;
     [Dependency] private readonly SharedActionsSystem _actions = default!;

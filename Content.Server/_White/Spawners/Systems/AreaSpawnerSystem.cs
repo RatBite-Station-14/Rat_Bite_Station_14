@@ -10,7 +10,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._White.Spawners.Systems;
 
-public sealed class AreaSpawnerSystem : EntitySystem
+public sealed partial class AreaSpawnerSystem : EntitySystem
 {
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IRobustRandom _random = default!;

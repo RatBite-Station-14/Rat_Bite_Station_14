@@ -14,7 +14,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.Fax;
 
-public sealed class FaxSlipSystem : EntitySystem
+public sealed partial class FaxSlipSystem : EntitySystem
 {
     [Dependency] private readonly DeviceNetworkSystem _deviceNetwork = default!;
     [Dependency] private readonly IRobustRandom _gambling = default!;

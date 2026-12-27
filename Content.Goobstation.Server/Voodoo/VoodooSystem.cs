@@ -13,7 +13,7 @@ namespace Content.Goobstation.Server.Voodoo
     /// <summary>
     /// System used for the voodoo component for making someone take damage, and throw them when their counterpart "voodoo doll" takes damage.
     /// </summary>
-    public sealed class VengeanceSystem : EntitySystem
+    public sealed partial class VengeanceSystem : EntitySystem
     {
         [Dependency] private readonly IPlayerManager _playerManager = default!;
         [Dependency] private readonly DamageableSystem _damageable = default!;

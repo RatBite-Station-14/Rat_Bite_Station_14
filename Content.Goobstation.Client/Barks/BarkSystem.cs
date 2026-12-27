@@ -10,7 +10,7 @@ using Content.Goobstation.Common.CCVar;
 
 namespace Content.Goobstation.Client.Barks;
 
-public sealed class BarkSystem : EntitySystem
+public sealed partial class BarkSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

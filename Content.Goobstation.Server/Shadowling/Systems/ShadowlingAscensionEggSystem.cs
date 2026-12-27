@@ -30,7 +30,7 @@ namespace Content.Goobstation.Server.Shadowling.Systems;
 /// <summary>
 /// This handles the Ascension Egg system.
 /// </summary>
-public sealed class ShadowlingAscensionEggSystem : EntitySystem
+public sealed partial class ShadowlingAscensionEggSystem : EntitySystem
 {
     [Dependency] private readonly EntityStorageSystem _entityStorage = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

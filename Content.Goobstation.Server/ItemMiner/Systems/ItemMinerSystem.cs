@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.ItemMiner;
 
-public sealed class ItemMinerSystem : EntitySystem
+public sealed partial class ItemMinerSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

@@ -30,7 +30,7 @@ using Content.Shared.Storage.Components;
 
 namespace Content.Goobstation.Server.Wraith;
 
-public sealed class SpookActionSystem : EntitySystem
+public sealed partial class SpookActionSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

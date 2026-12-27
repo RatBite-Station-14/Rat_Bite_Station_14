@@ -16,7 +16,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client._Shitcode.Wizard.Trail;
 
-public sealed class TrailSystem : EntitySystem
+public sealed partial class TrailSystem : EntitySystem
 {
     [Dependency] private readonly IOverlayManager _overlay = default!;
     [Dependency] private readonly IEyeManager _eye = default!;

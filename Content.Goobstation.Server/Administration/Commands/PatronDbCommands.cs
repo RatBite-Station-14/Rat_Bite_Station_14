@@ -11,7 +11,7 @@ using Robust.Shared.Network;
 
 namespace Content.Goobstation.Server.Administration.Commands;
 
-internal abstract class BasePatronDbCommand : LocalizedCommands
+internal abstract partial class BasePatronDbCommand : LocalizedCommands
 {
     protected static readonly string[] BoolOptions = ["true", "false"];
 

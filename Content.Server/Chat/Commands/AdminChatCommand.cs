@@ -8,7 +8,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Chat.Commands
 {
     [AdminCommand(AdminFlags.Adminchat)]
-    internal sealed class AdminChatCommand : LocalizedCommands
+    internal sealed partial class AdminChatCommand : LocalizedCommands
     {
         [Dependency] private IChatManager _chatManager = default!;
 

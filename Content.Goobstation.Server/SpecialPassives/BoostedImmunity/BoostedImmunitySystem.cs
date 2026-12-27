@@ -10,7 +10,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Shared.SpecialPassives.BoostedImmunity;
 
-public sealed class BoostedImmunitySystem : SharedBoostedImmunitySystem
+public sealed partial class BoostedImmunitySystem : SharedBoostedImmunitySystem
 {
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
     [Dependency] private readonly BodySystem _body = default!;

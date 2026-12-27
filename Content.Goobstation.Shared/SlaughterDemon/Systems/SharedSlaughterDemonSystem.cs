@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.SlaughterDemon.Systems;
 
-public abstract class SharedSlaughterDemonSystem : EntitySystem
+public abstract partial class SharedSlaughterDemonSystem : EntitySystem
 {
     [Dependency] private readonly MovementSpeedModifierSystem _movementSpeedModifier = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

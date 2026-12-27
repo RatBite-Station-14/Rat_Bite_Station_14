@@ -21,7 +21,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._BRatbite.Cybercredits;
 
-public sealed class CybercreditSystem : EntitySystem
+public sealed partial class CybercreditSystem : EntitySystem
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private IConfigurationManager _cfg = default!;

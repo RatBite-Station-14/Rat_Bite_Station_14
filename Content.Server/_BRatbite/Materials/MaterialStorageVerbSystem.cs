@@ -7,7 +7,7 @@ namespace Content.Server._BRatbite.Materials;
 /// <summary>
 /// Add eject verb to material systems
 /// </summary>
-public sealed class MaterialStorageVerbSystem : EntitySystem
+public sealed partial class MaterialStorageVerbSystem : EntitySystem
 {
     [Dependency] private MaterialStorageSystem _storageSystem = default!;
 

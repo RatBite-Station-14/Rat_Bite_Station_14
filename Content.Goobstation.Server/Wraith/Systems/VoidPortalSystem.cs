@@ -12,7 +12,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Goobstation.Server.Wraith.Systems;
 
-public sealed class VoidPortalSystem : EntitySystem
+public sealed partial class VoidPortalSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

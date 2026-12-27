@@ -9,7 +9,7 @@ using Content.Shared._Shitmed.Targeting.Events;
 using Content.Shared.Mobs;
 
 namespace Content.Server._Shitmed.Targeting;
-public sealed class TargetingSystem : SharedTargetingSystem
+public sealed partial class TargetingSystem : SharedTargetingSystem
 {
     [Dependency] private WoundSystem _woundSystem = default!;
 

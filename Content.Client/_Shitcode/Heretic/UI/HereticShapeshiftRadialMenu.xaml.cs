@@ -14,7 +14,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client._Shitcode.Heretic.UI;
 
-public sealed class HereticShapeshiftRadialMenu : RadialMenu
+public sealed partial class HereticShapeshiftRadialMenu : RadialMenu
 {
     [Dependency] private readonly EntityManager _entityManager = default!;
     [Dependency] private readonly IEntitySystemManager _entitySystem = default!;

@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._White.Xenomorphs.Acid;
 
-public abstract class SharedXenomorphAcidSystem : EntitySystem
+public abstract partial class SharedXenomorphAcidSystem : EntitySystem
 {
     [Dependency] protected readonly IGameTiming Timing = default!;
     [Dependency] private readonly INetManager _net = default!;

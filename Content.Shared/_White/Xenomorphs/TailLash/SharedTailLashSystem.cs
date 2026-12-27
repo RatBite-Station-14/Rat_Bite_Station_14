@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._White.Xenomorphs.TailLash;
 
-public sealed class SharedTailLashSystem : EntitySystem
+public sealed partial class SharedTailLashSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

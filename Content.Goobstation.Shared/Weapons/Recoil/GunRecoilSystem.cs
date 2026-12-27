@@ -7,7 +7,7 @@ using Robust.Shared.Physics.Components;
 
 namespace Content.Goobstation.Shared.Weapons.Recoil;
 
-public sealed class GunRecoilSystem : EntitySystem
+public sealed partial class GunRecoilSystem : EntitySystem
 {
     [Dependency] private readonly ThrowingSystem _throwing = default!;
     [Dependency] private readonly SharedStunSystem _stun = default!;

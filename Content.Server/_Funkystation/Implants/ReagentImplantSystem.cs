@@ -12,7 +12,7 @@ using Robust.Shared.Audio;
 
 namespace Content.Server._Funkystation.Implants
 {
-    public sealed class ReagentImplantSystem : SharedReagentImplantSystem
+    public sealed partial class ReagentImplantSystem : SharedReagentImplantSystem
     {
         [Dependency] private SharedSolutionContainerSystem _solution = default!;
         [Dependency] private PopupSystem _popup = default!;

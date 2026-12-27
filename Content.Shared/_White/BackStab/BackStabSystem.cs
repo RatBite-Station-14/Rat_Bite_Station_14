@@ -15,7 +15,7 @@ using GoobVector = Content.Goobstation.Maths.Vectors;
 
 namespace Content.Shared._White.BackStab;
 
-public sealed class BackStabSystem : EntitySystem
+public sealed partial class BackStabSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly INetManager _net = default!;

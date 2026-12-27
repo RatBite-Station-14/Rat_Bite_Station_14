@@ -11,7 +11,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public abstract class SharedFireBlastSystem : EntitySystem
+public abstract partial class SharedFireBlastSystem : EntitySystem
 {
     [Dependency] protected readonly SharedTransformSystem Xform = default!;
     [Dependency] protected readonly StatusEffectsSystem Status = default!;

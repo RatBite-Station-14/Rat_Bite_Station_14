@@ -42,7 +42,7 @@ namespace Content.Goobstation.Server.Slasher.Systems;
 /// <summary>
 /// Soul steal system for the slasher. Gives bonuses for stealing souls from incapacitated or dead targets.
 /// </summary>
-public sealed class SlasherSoulStealSystem : EntitySystem
+public sealed partial class SlasherSoulStealSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;

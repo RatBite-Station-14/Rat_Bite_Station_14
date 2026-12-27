@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Crayon;
 
-public sealed class CrayonSystem : SharedCrayonSystem
+public sealed partial class CrayonSystem : SharedCrayonSystem
 {
     [Dependency] private readonly SharedChargesSystem _charges = default!;
     [Dependency] private readonly EntityManager _entityManager = default!;

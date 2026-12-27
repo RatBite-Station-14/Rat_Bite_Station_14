@@ -11,7 +11,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Shared.Containers.OnCollide;
 
-public sealed class RemoveFromContainerOnCollideSystem : EntitySystem
+public sealed partial class RemoveFromContainerOnCollideSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;

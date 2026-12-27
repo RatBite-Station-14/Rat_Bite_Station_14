@@ -16,7 +16,7 @@ namespace Content.Goobstation.Server.SpaceWhale.StationProximity;
 
 // used by space whales so think twice beofre using it for yourself somewhere else
 // also half of this was taken from wizden #30436 and redone for whale purposes
-public sealed class StationProximitySystem : EntitySystem
+public sealed partial class StationProximitySystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly PopupSystem _popup = default!;

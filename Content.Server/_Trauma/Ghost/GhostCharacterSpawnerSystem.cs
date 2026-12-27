@@ -16,7 +16,7 @@ namespace Content.Trauma.Server.Ghost;
 /// <summary>
 /// Handles ghost character dedicated spawners (reinforcements) and antag rules (e.g. ninja)
 /// </summary>
-public sealed class GhostCharacterSpawnerSystem : EntitySystem
+public sealed partial class GhostCharacterSpawnerSystem : EntitySystem
 {
     [Dependency] private GhostCharacterSystem _character = default!;
     [Dependency] private GhostRoleSystem _ghostRole = default!;

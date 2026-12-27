@@ -10,7 +10,7 @@ namespace Content.Server._BRatbite.Antag;
 /// Moves the brain from the head into the chest
 /// Taken from Content.Goobstation.Server/Slasher/Systems/SlasherSystem.cs
 /// </summary>
-public sealed class BrainInChestSystem : EntitySystem
+public sealed partial class BrainInChestSystem : EntitySystem
 {
     [Dependency] private SharedBodySystem _body = default!;
     [Dependency] private StandingStateSystem _standing = default!;

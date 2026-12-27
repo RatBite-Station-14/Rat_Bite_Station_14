@@ -6,7 +6,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Client.Augments;
 
-public sealed class AugmentToolPanelMenuBoundUserInterface : BoundUserInterface
+public sealed partial class AugmentToolPanelMenuBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IClyde _clyde = default!;
     [Dependency] private readonly IInputManager _input = default!;

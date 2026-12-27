@@ -18,7 +18,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class SanguineStrikeSystem : SharedSanguineStrikeSystem
+public sealed partial class SanguineStrikeSystem : SharedSanguineStrikeSystem
 {
     [Dependency] private PopupSystem _popup = default!;
     [Dependency] private PointLightSystem _light = default!;

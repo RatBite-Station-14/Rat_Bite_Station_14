@@ -25,7 +25,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Server.Blob.NPC.BlobPod;
 
-public sealed class BlobPodSystem : SharedBlobPodSystem
+public sealed partial class BlobPodSystem : SharedBlobPodSystem
 {
     [Dependency] private readonly DoAfterSystem _doAfter = default!;
     [Dependency] private readonly MobStateSystem _mobs = default!;

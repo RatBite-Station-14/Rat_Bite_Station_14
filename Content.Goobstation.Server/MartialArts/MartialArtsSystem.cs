@@ -14,7 +14,7 @@ namespace Content.Goobstation.Server.MartialArts;
 /// <summary>
 /// Just handles carp sayings for now.
 /// </summary>
-public sealed class MartialArtsSystem : SharedMartialArtsSystem
+public sealed partial class MartialArtsSystem : SharedMartialArtsSystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly PolymorphSystem _polymorph = default!;

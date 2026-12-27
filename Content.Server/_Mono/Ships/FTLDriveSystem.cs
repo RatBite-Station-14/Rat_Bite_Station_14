@@ -5,7 +5,7 @@ using Content.Shared.Power;
 
 namespace Content.Server._Mono.Ships;
 
-public sealed class FTLDriveSystem : EntitySystem
+public sealed partial class FTLDriveSystem : EntitySystem
 {
     [Dependency] private EntityLookupSystem _lookup = default!;
 

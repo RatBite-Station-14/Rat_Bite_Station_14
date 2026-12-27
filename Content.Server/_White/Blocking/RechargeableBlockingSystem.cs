@@ -14,7 +14,7 @@ using Content.Shared.PowerCell.Components;
 
 namespace Content.Server._White.Blocking;
 
-public sealed class RechargeableBlockingSystem : EntitySystem
+public sealed partial class RechargeableBlockingSystem : EntitySystem
 {
     [Dependency] private BatterySystem _battery = default!;
     [Dependency] private ItemToggleSystem _itemToggle = default!;

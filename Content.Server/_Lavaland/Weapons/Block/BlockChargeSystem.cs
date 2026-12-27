@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Lavaland.Weapons.Block;
 
-public sealed class BlockChargeSystem : SharedBlockChargeSystem
+public sealed partial class BlockChargeSystem : SharedBlockChargeSystem
 {
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SharedPopupSystem _popup = default!;

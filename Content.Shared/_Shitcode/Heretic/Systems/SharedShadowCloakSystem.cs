@@ -21,7 +21,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public abstract class SharedShadowCloakSystem : EntitySystem
+public abstract partial class SharedShadowCloakSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

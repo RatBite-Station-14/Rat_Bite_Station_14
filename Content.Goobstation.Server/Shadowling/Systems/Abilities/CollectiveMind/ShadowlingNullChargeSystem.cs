@@ -13,7 +13,7 @@ namespace Content.Goobstation.Server.Shadowling.Systems.Abilities.CollectiveMind
 /// This handles the Null Charge ability.
 /// Null Charge is an ability that disables an APC until it gets fixed.
 /// </summary>
-public sealed class ShadowlingNullChargeSystem : EntitySystem
+public sealed partial class ShadowlingNullChargeSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

@@ -8,7 +8,7 @@ using Content.Shared.Item;
 
 namespace Content.Shared.Clothing.EntitySystems;
 
-public sealed class FoldableClothingSystem : EntitySystem
+public sealed partial class FoldableClothingSystem : EntitySystem
 {
     [Dependency] private readonly ClothingSystem _clothingSystem = default!;
     [Dependency] private readonly InventorySystem _inventorySystem = default!;

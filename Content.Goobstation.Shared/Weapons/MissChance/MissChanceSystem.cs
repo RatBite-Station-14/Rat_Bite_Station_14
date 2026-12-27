@@ -8,7 +8,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Weapons.MissChance;
 
-public sealed class MissChanceSystem : EntitySystem
+public sealed partial class MissChanceSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _netManager = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

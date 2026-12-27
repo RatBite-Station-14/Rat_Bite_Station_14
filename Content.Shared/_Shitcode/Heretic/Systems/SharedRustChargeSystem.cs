@@ -15,7 +15,7 @@ using Robust.Shared.Physics.Events;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public abstract class SharedRustChargeSystem : EntitySystem
+public abstract partial class SharedRustChargeSystem : EntitySystem
 {
     [Dependency] private readonly TagSystem _tag = default!;
     [Dependency] private readonly SharedStunSystem _stun = default!;

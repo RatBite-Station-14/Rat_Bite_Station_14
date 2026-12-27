@@ -16,7 +16,7 @@ namespace Content.Goobstation.Server.Shadowling.Systems.Abilities.PreAscension;
 /// <summary>
 /// This handles Rapid Re-Hatch logic. An ability that heals all wounds and status effects.
 /// </summary>
-public sealed class ShadowlingRapidRehatchSystem : EntitySystem
+public sealed partial class ShadowlingRapidRehatchSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;

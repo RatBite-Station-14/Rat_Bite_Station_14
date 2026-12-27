@@ -18,7 +18,7 @@ using Content.Shared.Administration.Systems;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicConversionSystem : EntitySystem
+public sealed partial class CosmicConversionSystem : EntitySystem
 {
     [Dependency] private CosmicCultRuleSystem _cultRule = default!;
     [Dependency] private CosmicGlyphSystem _cosmicGlyph = default!;

@@ -14,7 +14,7 @@ using System.Numerics;
 
 namespace Content.Goobstation.Shared.Wraith.Revenant;
 
-public sealed class RevenantShockwaveSystem : EntitySystem
+public sealed partial class RevenantShockwaveSystem : EntitySystem
 {
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;

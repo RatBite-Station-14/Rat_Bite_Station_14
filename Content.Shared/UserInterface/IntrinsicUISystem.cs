@@ -4,7 +4,7 @@ using Content.Shared.Actions;
 
 namespace Content.Shared.UserInterface;
 
-public sealed class IntrinsicUISystem : EntitySystem
+public sealed partial class IntrinsicUISystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
     [Dependency] private readonly SharedUserInterfaceSystem _uiSystem = default!;

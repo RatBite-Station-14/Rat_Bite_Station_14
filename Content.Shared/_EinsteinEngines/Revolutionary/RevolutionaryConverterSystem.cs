@@ -17,7 +17,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared._EinsteinEngines.Revolutionary;
 
-public sealed class RevolutionaryConverterSystem : EntitySystem
+public sealed partial class RevolutionaryConverterSystem : EntitySystem
 {
     private static readonly ProtoId<LocalizedDatasetPrototype> RevConvertSpeechProto = "RevolutionaryConverterSpeech";
 

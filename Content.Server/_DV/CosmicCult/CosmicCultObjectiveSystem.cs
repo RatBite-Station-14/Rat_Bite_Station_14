@@ -10,7 +10,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._DV.Objectives.Systems;
 
-public sealed class CosmicCultObjectiveSystem : EntitySystem
+public sealed partial class CosmicCultObjectiveSystem : EntitySystem
 {
     [Dependency] private MetaDataSystem _metaData = default!;
     [Dependency] private NumberObjectiveSystem _number = default!;

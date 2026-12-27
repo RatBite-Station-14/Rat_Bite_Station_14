@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Shared.Changeling.Systems;
 
-public abstract class SharedChangelingBiomassSystem : EntitySystem
+public abstract partial class SharedChangelingBiomassSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly DamageableSystem _dmg = default!;

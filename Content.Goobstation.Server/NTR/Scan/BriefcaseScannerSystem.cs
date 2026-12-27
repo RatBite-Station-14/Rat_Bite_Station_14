@@ -14,7 +14,7 @@ using Content.Shared.Store.Components;
 
 namespace Content.Goobstation.Server.NTR.Scan
 {
-    public sealed class BriefcaseScannerSystem : EntitySystem
+    public sealed partial class BriefcaseScannerSystem : EntitySystem
     {
         [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
         [Dependency] private readonly StoreSystem _storeSystem = default!;

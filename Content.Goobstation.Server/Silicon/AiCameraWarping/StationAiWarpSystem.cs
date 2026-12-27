@@ -11,7 +11,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Server.Silicon.AiCameraWarping;
 
-public sealed class StationAiWarpSystem : SharedStationAiWarpSystem
+public sealed partial class StationAiWarpSystem : SharedStationAiWarpSystem
 {
     [Dependency] private readonly SharedStationAiSystem _stationAiSystem = default!;
     [Dependency] private readonly SharedTransformSystem _xformSystem = default!;

@@ -14,7 +14,7 @@ namespace Content.Goobstation.Shared.Slasher.Systems;
 /// <summary>
 /// Handles the Slasher blood trail toggle action and periodically spills blood while active.
 /// </summary>
-public sealed class SlasherBloodTrailSystem : EntitySystem
+public sealed partial class SlasherBloodTrailSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly SharedPuddleSystem _puddles = default!;

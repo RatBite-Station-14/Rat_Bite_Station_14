@@ -21,7 +21,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._Goobstation.Heretic.Systems;
 
-public sealed class RiposteeSystem : EntitySystem
+public sealed partial class RiposteeSystem : EntitySystem
 {
     [Dependency] private readonly SharedMeleeWeaponSystem _melee = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;

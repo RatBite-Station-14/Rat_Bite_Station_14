@@ -13,7 +13,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicEffigySystem : EntitySystem
+public sealed partial class CosmicEffigySystem : EntitySystem
 {
     [Dependency] private ActionsSystem _actions = default!;
     [Dependency] private CodeConditionSystem _codeCondition = default!;

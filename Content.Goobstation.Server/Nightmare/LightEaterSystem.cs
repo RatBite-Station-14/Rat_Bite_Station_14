@@ -18,7 +18,7 @@ namespace Content.Goobstation.Server.Nightmare;
 /// This handles the Light Eater system.
 /// Light Eater is an armblade that ashes any light that it attacks.
 /// </summary>
-public sealed class LightEaterSystem : EntitySystem
+public sealed partial class LightEaterSystem : EntitySystem
 {
     [Dependency] private readonly PowerCellSystem _powerCellSystem = default!;
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;

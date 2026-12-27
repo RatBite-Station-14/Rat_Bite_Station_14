@@ -23,7 +23,7 @@ using Robust.Shared.Input.Binding; // Omu
 using Content.Shared.Input; // Omu
 namespace Content.Goobstation.Shared.Weapons.MeleeDash;
 
-public sealed class MeleeDashSystem : EntitySystem
+public sealed partial class MeleeDashSystem : EntitySystem
 {
     [Dependency] private readonly UseDelaySystem _useDelay = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;

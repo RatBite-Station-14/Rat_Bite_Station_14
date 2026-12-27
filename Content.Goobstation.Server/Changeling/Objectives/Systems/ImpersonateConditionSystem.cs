@@ -12,7 +12,7 @@ namespace Content.Goobstation.Server.Changeling.Objectives.Systems;
 /// <summary>
 ///     Handles escaping on the shuttle while being another person detection.
 /// </summary>
-public sealed class ImpersonateConditionSystem : EntitySystem
+public sealed partial class ImpersonateConditionSystem : EntitySystem
 {
     [Dependency] private readonly TargetObjectiveSystem _target = default!;
     [Dependency] private readonly EmergencyShuttleSystem _emergencyShuttle = default!;

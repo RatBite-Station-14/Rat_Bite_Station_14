@@ -12,7 +12,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared.Storage.EntitySystems;
 
-public sealed class PickRandomSystem : EntitySystem
+public sealed partial class PickRandomSystem : EntitySystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
     [Dependency] private readonly INetManager _net = default!;

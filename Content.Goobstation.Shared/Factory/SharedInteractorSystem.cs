@@ -16,7 +16,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Goobstation.Shared.Factory;
 
-public abstract class SharedInteractorSystem : EntitySystem
+public abstract partial class SharedInteractorSystem : EntitySystem
 {
     [Dependency] private readonly AutomationSystem _automation = default!;
     [Dependency] private readonly AutomationFilterSystem _filter = default!;

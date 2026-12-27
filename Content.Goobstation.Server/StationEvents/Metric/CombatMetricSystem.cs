@@ -32,7 +32,7 @@ namespace Content.Goobstation.Server.StationEvents.Metric;
 ///   Death: 20 per dead body,
 ///   Medical: 10 for crit + 0.05 * damage (so 5 for 100 damage),
 /// </summary>
-public sealed class CombatMetricSystem : ChaosMetricSystem<CombatMetricComponent>
+public sealed partial class CombatMetricSystem : ChaosMetricSystem<CombatMetricComponent>
 {
     [Dependency] private readonly SharedRoleSystem _roles = default!;
     [Dependency] private readonly StationSystem _stationSystem = default!;

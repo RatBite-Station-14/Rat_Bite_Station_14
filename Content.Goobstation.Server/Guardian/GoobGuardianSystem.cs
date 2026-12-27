@@ -7,7 +7,7 @@ using Content.Shared.Guardian;
 
 namespace Content.Goobstation.Server.Guardian
 {
-    public sealed class GoobGuardianSystem : EntitySystem
+    public sealed partial class GoobGuardianSystem : EntitySystem
     {
         [Dependency] private readonly GuardianSystem _guardian = default!;
 

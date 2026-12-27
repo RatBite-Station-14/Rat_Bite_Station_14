@@ -16,7 +16,7 @@ namespace Content.Server._BRatbite.Nuke;
 /// Handles <see cref="NukeAnnihilationComponent"/>, an expanding bubble spawned when a nuke detonates that
 /// instantly deletes everything caught inside its (growing) radius, ahead of the normal explosion.
 /// </summary>
-public sealed class NukeAnnihilationSystem : EntitySystem
+public sealed partial class NukeAnnihilationSystem : EntitySystem
 {
     [Dependency] private IAdminLogManager _adminLogger = default!;
     [Dependency] private IGameTiming _timing = default!;

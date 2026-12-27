@@ -6,7 +6,7 @@ using Content.Shared.PowerCell.Components;
 
 namespace Content.Goobstation.Shared.Augments;
 
-public abstract class SharedAugmentPowerCellSystem : CommonAugmentPowerCellSystem
+public abstract partial class SharedAugmentPowerCellSystem : CommonAugmentPowerCellSystem
 {
     [Dependency] protected readonly AugmentSystem Augment = default!;
     [Dependency] private readonly SharedBodySystem _body = default!;

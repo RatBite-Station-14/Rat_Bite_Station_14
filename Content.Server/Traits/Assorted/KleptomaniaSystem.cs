@@ -17,7 +17,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Traits.Assorted;
 
-public sealed class KleptomaniaSystem : EntitySystem
+public sealed partial class KleptomaniaSystem : EntitySystem
 {
     [Dependency] private ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private SharedHandsSystem _hands = default!;

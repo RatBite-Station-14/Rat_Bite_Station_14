@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.MagicMirror;
 
-public abstract class SharedMagicMirrorSystem : EntitySystem
+public abstract partial class SharedMagicMirrorSystem : EntitySystem
 {
     [Dependency] private readonly SharedInteractionSystem _interaction = default!;
     [Dependency] protected readonly SharedUserInterfaceSystem UISystem = default!;

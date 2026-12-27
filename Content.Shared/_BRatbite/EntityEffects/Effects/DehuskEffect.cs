@@ -8,7 +8,7 @@ namespace Content.Shared._BRatbite.EntityEffects.Effects;
 
 public sealed partial class DehuskEffect : EntityEffectBase<DehuskEffect>
 {
-    public sealed class DehuskEffectSystem : EntityEffectSystem<AbsorbedComponent, DehuskEffect>
+    public sealed partial class DehuskEffectSystem : EntityEffectSystem<AbsorbedComponent, DehuskEffect>
     {
         [Dependency] private readonly SharedPopupSystem _popup = default!;
 

@@ -9,7 +9,7 @@ using Content.Shared.Body.Part;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Weapons.Melee;
 
-public sealed class PaciFistSystem : EntitySystem
+public sealed partial class PaciFistSystem : EntitySystem
 {
     [Dependency] private readonly InventorySystem _inventory = default!;
     [Dependency] private readonly UnarmedCombatSkillSystem _unarmedCombat = default!;

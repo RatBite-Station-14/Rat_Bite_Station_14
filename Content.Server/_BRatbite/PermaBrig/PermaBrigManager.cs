@@ -20,7 +20,7 @@ namespace Content.Server._BRatbite.PermaBrig
     /// Handles getting and setting values in database for perma sentences
     /// Modified version of GoobStations ServerCurrencyManager
     /// </summary>
-    public sealed class PermaBrigManager
+    public sealed partial class PermaBrigManager
     {
         [Dependency] private IServerDbManager _db = default!;
         [Dependency] private ITaskManager _task = default!;

@@ -17,7 +17,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.Blob.StationEvents;
 
-public sealed class BlobSpawnRule : StationEventSystem<BlobSpawnRuleComponent>
+public sealed partial class BlobSpawnRule : StationEventSystem<BlobSpawnRuleComponent>
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly IPlayerManager _playerSystem = default!;

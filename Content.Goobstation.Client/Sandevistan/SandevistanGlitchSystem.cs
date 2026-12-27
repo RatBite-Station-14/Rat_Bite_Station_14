@@ -5,7 +5,7 @@ using Robust.Shared.Player;
 
 namespace Content.Trauma.Client.Sandevistan;
 
-public sealed class SandevistanGlitchSystem : EntitySystem
+public sealed partial class SandevistanGlitchSystem : EntitySystem
 {
     private SandevistanGlitchOverlay _proto = default!;
 

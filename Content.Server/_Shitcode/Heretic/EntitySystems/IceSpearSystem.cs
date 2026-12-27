@@ -15,7 +15,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server._Shitcode.Heretic.EntitySystems;
 
-public sealed class IceSpearSystem : EntitySystem
+public sealed partial class IceSpearSystem : EntitySystem
 {
     [Dependency] private SharedActionsSystem _action = default!;
     [Dependency] private SharedAudioSystem _audio = default!;

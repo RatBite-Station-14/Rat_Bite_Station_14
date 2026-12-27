@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._White.RadialSelector;
 
-public abstract class BasedRadialSelectorMenuBUI : BoundUserInterface
+public abstract partial class BasedRadialSelectorMenuBUI : BoundUserInterface
 {
     [Dependency] protected readonly IPrototypeManager ProtoManager = default!;
     [Dependency] protected readonly IResourceCache Resources = default!;

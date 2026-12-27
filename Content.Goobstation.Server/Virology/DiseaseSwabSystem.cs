@@ -8,7 +8,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.Virology;
 
-public sealed class DiseaseSwabSystem : EntitySystem
+public sealed partial class DiseaseSwabSystem : EntitySystem
 {
     [Dependency] private readonly SharedDiseaseSystem _disease = default!;
     [Dependency] private readonly PopupSystem _popup = default!;

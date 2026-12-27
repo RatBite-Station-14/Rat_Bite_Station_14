@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.BerserkerImplant;
 
-public abstract class SharedBerserkerImplantSystem : EntitySystem
+public abstract partial class SharedBerserkerImplantSystem : EntitySystem
 {
     [Dependency] protected readonly IGameTiming Timing = default!;
     [Dependency] protected readonly SharedPopupSystem Popup = default!;

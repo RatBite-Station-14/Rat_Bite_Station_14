@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 using Content.Shared._Shitmed.Targeting; // Shitmed Change
 namespace Content.Shared.Damage;
 
-public sealed class PassiveDamageSystem : EntitySystem
+public sealed partial class PassiveDamageSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageable = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

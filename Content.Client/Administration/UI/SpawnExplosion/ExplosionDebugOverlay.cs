@@ -13,7 +13,7 @@ using Robust.Shared.Map.Components;
 namespace Content.Client.Administration.UI.SpawnExplosion;
 
 [UsedImplicitly]
-public sealed class ExplosionDebugOverlay : Overlay
+public sealed partial class ExplosionDebugOverlay : Overlay
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly IEyeManager _eyeManager = default!;

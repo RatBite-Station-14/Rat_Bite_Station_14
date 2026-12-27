@@ -5,7 +5,7 @@ using Robust.Client.Player;
 
 namespace Content.Goobstation.Client.Sandevistan;
 
-public sealed class SandevistanAlertSystem : EntitySystem
+public sealed partial class SandevistanAlertSystem : EntitySystem
 {
     [Dependency] private readonly ILocalizationManager _loc = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

@@ -9,7 +9,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Client.Storage.Systems;
 
-public sealed class ItemCounterSystem : SharedItemCounterSystem
+public sealed partial class ItemCounterSystem : SharedItemCounterSystem
 {
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
     [Dependency] private readonly SpriteSystem _sprite = default!;

@@ -11,7 +11,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Server._EinsteinEngines.HeightAdjust;
 
-public sealed class BloodstreamAdjustSystem : EntitySystem
+public sealed partial class BloodstreamAdjustSystem : EntitySystem
 {
     [Dependency] private BloodstreamSystem _bloodstream = default!;
     [Dependency] private IConfigurationManager _config = default!;

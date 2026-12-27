@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicMonumentSystem : EntitySystem
+public sealed partial class CosmicMonumentSystem : EntitySystem
 {
     [Dependency] private ActionsSystem _actions = default!;
     [Dependency] private CosmicCultRuleSystem _cultRule = default!;

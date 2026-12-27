@@ -3,7 +3,7 @@ using Content.Goobstation.Shared.Wraith.Components;
 
 namespace Content.Goobstation.Client.Wraith;
 
-public sealed class FadingInSystem : EntitySystem
+public sealed partial class FadingInSystem : EntitySystem
 {
     [Dependency] private readonly SpriteSystem _sprites = default!;
 
@@ -42,4 +42,3 @@ public sealed class FadingInSystem : EntitySystem
         }
     }
 }
-

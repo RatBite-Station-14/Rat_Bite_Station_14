@@ -8,7 +8,7 @@ namespace Content.Goobstation.Shared.Enchanting.Systems;
 /// <summary>
 /// Handles damage modifier events for <see cref="DamageModifyEnchantComponent"/>.
 /// </summary>
-public sealed class DamageModifyEnchantSystem : EntitySystem
+public sealed partial class DamageModifyEnchantSystem : EntitySystem
 {
     [Dependency] private readonly EnchantingSystem _enchanting = default!;
 

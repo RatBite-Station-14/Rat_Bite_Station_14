@@ -35,7 +35,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.HisGrace;
 
-public sealed class HisGraceSystem : SharedHisGraceSystem
+public sealed partial class HisGraceSystem : SharedHisGraceSystem
 {
     [Dependency] private readonly DamageableSystem _damageable = null!;
     [Dependency] private readonly PopupSystem _popup = null!;

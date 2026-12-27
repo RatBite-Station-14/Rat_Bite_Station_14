@@ -9,7 +9,7 @@ using Content.Shared.Storage;
 
 namespace Content.Server._DV.Storage.EntitySystems;
 
-public sealed class MouthStorageSystem : SharedMouthStorageSystem
+public sealed partial class MouthStorageSystem : SharedMouthStorageSystem
 {
     [Dependency] private ReplacementAccentSystem _replacement = default!;
     public override void Initialize()

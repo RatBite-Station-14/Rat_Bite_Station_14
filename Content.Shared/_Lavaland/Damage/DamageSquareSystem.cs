@@ -14,7 +14,7 @@ namespace Content.Shared._Lavaland.Damage;
 /// <summary>
 ///     We have to use our own system even for the damage field because WIZDEN SYSTEMS FUCKING SUUUUUUUUUUUCKKKKKKKKKKKKKKK
 /// </summary>
-public sealed class DamageSquareSystem : EntitySystem
+public sealed partial class DamageSquareSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damage = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

@@ -26,7 +26,7 @@ using Robust.Shared.Physics.Components;
 
 namespace Content.Server.Weapons.Melee;
 
-public sealed class MeleeWeaponSystem : SharedMeleeWeaponSystem
+public sealed partial class MeleeWeaponSystem : SharedMeleeWeaponSystem
 {
     [Dependency] private ChatSystem _chat = default!;
     [Dependency] private LagCompensationSystem _lag = default!;

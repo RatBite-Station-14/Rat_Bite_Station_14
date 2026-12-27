@@ -8,7 +8,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Client.Shadowling;
 
-public sealed class EnthrallSystem : SharedEnthrallSystem
+public sealed partial class EnthrallSystem : SharedEnthrallSystem
 {
     private EnthrallOverlay _overlay = default!;
 

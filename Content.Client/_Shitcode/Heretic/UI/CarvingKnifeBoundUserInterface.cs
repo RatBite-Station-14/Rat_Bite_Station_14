@@ -11,7 +11,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client._Shitcode.Heretic.UI;
 
 [UsedImplicitly]
-public sealed class CarvingKnifeBoundUserInterface : BoundUserInterface
+public sealed partial class CarvingKnifeBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IClyde _displayManager = default!;
     [Dependency] private readonly IInputManager _inputManager = default!;

@@ -8,7 +8,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Goobstation.Shared.Hastur.Systems;
 
-public sealed class HasturLashSystem : EntitySystem
+public sealed partial class HasturLashSystem : EntitySystem
 {
     [Dependency] private readonly SharedStunSystem _stunSystem = default!;
     [Dependency] private readonly SharedBloodstreamSystem _bloodstream = default!;

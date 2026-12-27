@@ -14,7 +14,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.Kitchen.EntitySystems;
 
-internal sealed class HandheldGrinderSystem : EntitySystem
+internal sealed partial class HandheldGrinderSystem : EntitySystem
 {
     [Dependency] private readonly SharedReagentGrinderSystem _reagentGrinder = default!;
     [Dependency] private readonly SharedSolutionContainerSystem _solution = default!;

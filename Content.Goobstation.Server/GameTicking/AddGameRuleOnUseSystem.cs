@@ -10,7 +10,7 @@ namespace Content.Goobstation.Server.GameTicking;
 /// <summary>
 /// This system adds a gamerule once an entity uses an item.
 /// </summary>
-public sealed class AddGameRuleOnUseSystem : EntitySystem
+public sealed partial class AddGameRuleOnUseSystem : EntitySystem
 {
     [Dependency] private readonly GameTicker _gameTicker = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;

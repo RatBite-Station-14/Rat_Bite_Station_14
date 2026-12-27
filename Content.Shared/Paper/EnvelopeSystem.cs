@@ -8,7 +8,7 @@ using Content.Shared.Examine;
 
 namespace Content.Shared.Paper;
 
-public sealed class EnvelopeSystem : EntitySystem
+public sealed partial class EnvelopeSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
     [Dependency] private readonly SharedAudioSystem _audioSystem = default!;

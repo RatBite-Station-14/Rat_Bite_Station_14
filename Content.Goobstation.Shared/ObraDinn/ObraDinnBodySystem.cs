@@ -10,7 +10,7 @@ namespace Content.Goobstation.Shared.ObraDinn;
 /// <summary>
 /// This handles storing the entitys near a player specie  on death
 /// </summary>
-public sealed class ObraDinnBodySystem : EntitySystem
+public sealed partial class ObraDinnBodySystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
 

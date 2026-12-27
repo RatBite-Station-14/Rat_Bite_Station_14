@@ -25,7 +25,7 @@ namespace Content.Shared.Storage.EntitySystems;
 /// <summary>
 ///     Secret Stash allows an item to be hidden within.
 /// </summary>
-public sealed class SecretStashSystem : EntitySystem
+public sealed partial class SecretStashSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;

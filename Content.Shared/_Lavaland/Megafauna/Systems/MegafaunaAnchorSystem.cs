@@ -3,7 +3,7 @@ using Content.Shared._Lavaland.Megafauna.Events;
 
 namespace Content.Shared._Lavaland.Megafauna.Systems;
 
-public sealed class MegafaunaAnchorSystem : EntitySystem
+public sealed partial class MegafaunaAnchorSystem : EntitySystem
 {
     [Dependency] private readonly SharedTransformSystem _xform = default!;
 

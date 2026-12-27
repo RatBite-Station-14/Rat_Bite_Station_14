@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._White.Xenomorphs.Egg;
 
-public sealed class XenomorphEggSystem : EntitySystem
+public sealed partial class XenomorphEggSystem : EntitySystem
 {
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IRobustRandom _random = default!;

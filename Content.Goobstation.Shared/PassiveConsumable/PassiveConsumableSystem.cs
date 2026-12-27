@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.PassiveConsumable;
 
-public sealed class PassiveConsumableSystem : EntitySystem
+public sealed partial class PassiveConsumableSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly IngestionSystem _ingestion = default!;

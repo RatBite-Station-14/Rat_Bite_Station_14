@@ -8,7 +8,7 @@ using Content.Shared.Physics;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class TeslaBlastSystem : SharedTeslaBlastSystem
+public sealed partial class TeslaBlastSystem : SharedTeslaBlastSystem
 {
     [Dependency] private LightningSystem _lightning = default!;
 

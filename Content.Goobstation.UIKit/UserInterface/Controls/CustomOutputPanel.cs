@@ -9,7 +9,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.UIKit.UserInterface.Controls;
 
-public sealed class CustomOutputPanel : Control
+public sealed partial class CustomOutputPanel : Control
 {
     [Dependency] private readonly MarkupTagManager _tagManager = default!;
     [Dependency] private readonly IEntityManager _entManager = default!;

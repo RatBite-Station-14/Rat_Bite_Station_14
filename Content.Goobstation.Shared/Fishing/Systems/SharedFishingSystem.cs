@@ -18,7 +18,7 @@ namespace Content.Goobstation.Shared.Fishing.Systems;
 /// <summary>
 /// This handles... da fish
 /// </summary>
-public abstract class SharedFishingSystem : EntitySystem
+public abstract partial class SharedFishingSystem : EntitySystem
 {
     [Dependency] protected readonly IGameTiming Timing = default!;
     [Dependency] protected readonly INetManager Net = default!;

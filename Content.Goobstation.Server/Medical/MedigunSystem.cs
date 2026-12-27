@@ -30,7 +30,7 @@ using Robust.Shared.Utility;
 namespace Content.Goobstation.Server.Medical;
 
 // TODO: Move this to Shared when battery systems will be predicted
-public sealed class MedigunSystem : SharedMedigunSystem
+public sealed partial class MedigunSystem : SharedMedigunSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedTransformSystem _xform = default!;

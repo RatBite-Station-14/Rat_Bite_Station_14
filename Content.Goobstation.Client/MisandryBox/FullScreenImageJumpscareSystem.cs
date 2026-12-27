@@ -20,7 +20,7 @@ using SixLabors.ImageSharp.PixelFormats;
 
 namespace Content.Goobstation.Client.MisandryBox;
 
-public sealed class ClientFullScreenImageJumpscare : IFullScreenImageJumpscare, IPostInjectInit
+public sealed partial class ClientFullScreenImageJumpscare : IFullScreenImageJumpscare, IPostInjectInit
 {
     [Dependency] private readonly IUserInterfaceManager _ui = default!;
     [Dependency] private readonly IResourceManager _resource = default!;

@@ -17,7 +17,7 @@ namespace Content.Goobstation.Shared.SlotMachine.ClawGame;
 /// <summary>
 /// This handles the coinflipper machine logic
 /// </summary>
-public sealed class ClawMachineSystem : EntitySystem
+public sealed partial class ClawMachineSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

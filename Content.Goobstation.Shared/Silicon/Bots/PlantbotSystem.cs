@@ -8,7 +8,7 @@ namespace Content.Goobstation.Shared.Silicon.Bots;
 /// <summary>
 /// Handles emagging Plantbots
 /// </summary>
-public sealed class PlantbotSystem : EntitySystem
+public sealed partial class PlantbotSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
 

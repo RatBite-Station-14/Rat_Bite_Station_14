@@ -15,7 +15,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems;
 /// Its the same as enthralling, but takes some seconds more.
 /// Has charges, and is limited through crafting it
 /// </summary>
-public sealed class AntiMindControlItemSystem : EntitySystem
+public sealed partial class AntiMindControlItemSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

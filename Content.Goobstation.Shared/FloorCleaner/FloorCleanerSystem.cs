@@ -13,7 +13,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Goobstation.Shared.FloorCleaner;
 
-public sealed class FloorCleanerSystem : EntitySystem
+public sealed partial class FloorCleanerSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;
@@ -138,6 +138,6 @@ public sealed class FloorCleanerSystem : EntitySystem
         _absorbent.Mop((uid,absorb), uid, target );
         _useDelay.CancelDelay((uid, useDelay)); // prevents cleaning loop from being aborted
 
-        return true; 
+        return true;
     }
 }

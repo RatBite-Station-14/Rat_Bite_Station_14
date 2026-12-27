@@ -17,7 +17,7 @@ using Content.Shared.Database;
 namespace Content.Server.StationEvents.Events;
 
 [UsedImplicitly]
-public sealed class BureaucraticErrorRule : StationEventSystem<BureaucraticErrorRuleComponent>
+public sealed partial class BureaucraticErrorRule : StationEventSystem<BureaucraticErrorRuleComponent>
 {
     [Dependency] private StationJobsSystem _stationJobs = default!;
     [Dependency] private IAdminLogManager _adminLog = default!; // Goob

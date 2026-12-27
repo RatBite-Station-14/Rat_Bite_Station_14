@@ -7,7 +7,7 @@ namespace Content.Goobstation.Server.Slasher.Objectives;
 /// <summary>
 /// Handles Slasher-specific objectives.
 /// </summary>
-public sealed class SlasherObjectiveSystem : EntitySystem
+public sealed partial class SlasherObjectiveSystem : EntitySystem
 {
     [Dependency] private readonly NumberObjectiveSystem _number = default!;
 

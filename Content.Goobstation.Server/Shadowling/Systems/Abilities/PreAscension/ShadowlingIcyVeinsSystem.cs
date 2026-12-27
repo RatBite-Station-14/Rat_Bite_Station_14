@@ -20,7 +20,7 @@ namespace Content.Goobstation.Server.Shadowling.Systems.Abilities.PreAscension;
 /// This handles Icy Veins logic. An AOE ability that lowers the temperature
 /// of targets nearby and paralyzes them for a very short amount.
 /// </summary>
-public sealed class ShadowlingIcyVeinsSystem : EntitySystem
+public sealed partial class ShadowlingIcyVeinsSystem : EntitySystem
 {
     [Dependency] private readonly SharedStunSystem _stun = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

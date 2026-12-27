@@ -11,7 +11,7 @@ using Robust.Shared.IoC;
 
 namespace Content.Goobstation.Server.StationReportDiscordIntergrationSystem;
 
-public sealed class StationReportDiscordIntergration : EntitySystem
+public sealed partial class StationReportDiscordIntergration : EntitySystem
 {
     //thank you Timfa for writing this code
     private static readonly HttpClient client = new();

@@ -12,7 +12,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Shared._Goobstation.Wizard.SpellCards;
 
-public sealed class SpellCardSystem : EntitySystem
+public sealed partial class SpellCardSystem : EntitySystem
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

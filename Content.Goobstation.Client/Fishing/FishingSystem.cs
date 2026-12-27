@@ -10,7 +10,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Client.Fishing;
 
-public sealed class FishingSystem : SharedFishingSystem
+public sealed partial class FishingSystem : SharedFishingSystem
 {
     [Dependency] private readonly IOverlayManager _overlay = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

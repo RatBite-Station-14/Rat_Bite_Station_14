@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Chemistry.InjectOnMobState;
 
-public sealed class InjectOnMobStateSystem : EntitySystem
+public sealed partial class InjectOnMobStateSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solutionContainers = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

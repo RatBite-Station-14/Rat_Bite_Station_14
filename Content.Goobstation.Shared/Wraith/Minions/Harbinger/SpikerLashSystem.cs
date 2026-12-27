@@ -7,7 +7,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Goobstation.Shared.Wraith.Minions.Harbinger;
 
-public sealed class SpikerLashSystem : EntitySystem
+public sealed partial class SpikerLashSystem : EntitySystem
 {
     [Dependency] private readonly SharedStunSystem _stunSystem = default!;
     [Dependency] private readonly SharedBloodstreamSystem _bloodstream = default!;

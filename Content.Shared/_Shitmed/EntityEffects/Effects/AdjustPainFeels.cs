@@ -22,7 +22,7 @@ public sealed partial class AdjustPainFeels : EntityEffectBase<AdjustPainFeels>
         => Loc.GetString("reagent-effect-guidebook-suppress-pain", ("chance", Probability));
 }
 
-public sealed class AdjustPainFeelsEffectSystem : EntityEffectSystem<BodyComponent, AdjustPainFeels>
+public sealed partial class AdjustPainFeelsEffectSystem : EntityEffectSystem<BodyComponent, AdjustPainFeels>
 {
     [Dependency] private readonly ConsciousnessSystem _consciousness = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

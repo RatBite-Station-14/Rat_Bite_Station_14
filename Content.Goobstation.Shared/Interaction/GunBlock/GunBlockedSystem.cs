@@ -8,7 +8,7 @@ namespace Content.Goobstation.Shared.Interaction.GunBlock;
 /// <summary>
 /// Cancels gun firing attempts
 /// </summary>
-public sealed class SlasherGunBlockedSystem : EntitySystem
+public sealed partial class SlasherGunBlockedSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly INetManager _net = default!;

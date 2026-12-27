@@ -6,7 +6,7 @@ using Content.Shared.Temperature;
 
 namespace Content.Shared.Atmos.EntitySystems;
 
-public abstract class SharedGasMinerSystem : EntitySystem
+public abstract partial class SharedGasMinerSystem : EntitySystem
 {
     [Dependency] private readonly SharedAtmosphereSystem _sharedAtmosphereSystem = default!;
 

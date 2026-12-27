@@ -16,7 +16,7 @@ using System.Linq;
 
 namespace Content.Shared._DV.Holosign;
 
-public sealed class ChargeHolosignSystem : EntitySystem
+public sealed partial class ChargeHolosignSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

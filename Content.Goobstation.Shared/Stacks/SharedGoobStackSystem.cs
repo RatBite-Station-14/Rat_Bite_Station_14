@@ -8,7 +8,7 @@ namespace Content.Goobstation.Shared.Stacks;
 /// <summary>
 /// Gives every <see cref="StackComponent"/> a split dialog UI.
 /// </summary>
-public abstract class GoobSharedStackSystem : EntitySystem
+public abstract partial class GoobSharedStackSystem : EntitySystem
 {
     [Dependency] private readonly SharedUserInterfaceSystem _ui = default!;
 

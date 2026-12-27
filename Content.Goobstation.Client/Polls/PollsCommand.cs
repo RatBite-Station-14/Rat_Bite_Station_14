@@ -5,7 +5,7 @@ using Content.Shared.Administration;
 namespace Content.Goobstation.Client.Polls;
 
 [AnyCommand]
-public sealed class PollsCommand : LocalizedCommands
+public sealed partial class PollsCommand : LocalizedCommands
 {
     [Dependency] private readonly IUserInterfaceManager _uiManager = default!;
 

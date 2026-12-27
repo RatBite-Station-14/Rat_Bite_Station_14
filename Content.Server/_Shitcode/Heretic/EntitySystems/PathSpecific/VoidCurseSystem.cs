@@ -11,7 +11,7 @@ using Content.Shared.Temperature.Components;
 
 namespace Content.Server._Goobstation.Heretic.EntitySystems.PathSpecific;
 
-public sealed class VoidCurseSystem : SharedVoidCurseSystem
+public sealed partial class VoidCurseSystem : SharedVoidCurseSystem
 {
     [Dependency] private TemperatureSystem _temp = default!;
     [Dependency] private StatusEffectsSystem _statusEffect = default!;

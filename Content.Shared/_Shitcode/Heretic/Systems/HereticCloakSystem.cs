@@ -8,7 +8,7 @@ using Robust.Shared.Network;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public sealed class HereticCloakSystem : EntitySystem
+public sealed partial class HereticCloakSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

@@ -7,7 +7,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Audio.Headphones;
 
-public sealed class HeadphoneMusicSystem : EntitySystem
+public sealed partial class HeadphoneMusicSystem : EntitySystem
 {
     [Dependency] private readonly UserInterfaceSystem _ui = default!;
 

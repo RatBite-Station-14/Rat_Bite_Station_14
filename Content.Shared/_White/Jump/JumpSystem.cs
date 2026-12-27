@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._White.Jump;
 
-public sealed class JumpSystem : EntitySystem
+public sealed partial class JumpSystem : EntitySystem
 {
     [Dependency] private readonly ThrownItemSystem _throwingItem = default!;
     [Dependency] private readonly ThrowingSystem _throwing = default!;

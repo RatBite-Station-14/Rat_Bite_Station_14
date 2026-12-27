@@ -7,7 +7,7 @@ using Robust.Shared.Network;
 
 namespace Content.Goobstation.Shared.Body;
 
-public sealed class OrganActionsSystem : EntitySystem
+public sealed partial class OrganActionsSystem : EntitySystem
 {
     [Dependency] private readonly ActionContainerSystem _actionContainer = default!;
     [Dependency] private readonly INetManager _net = default!;

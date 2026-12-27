@@ -58,7 +58,7 @@ using Content.Shared.Temperature.Components;
 
 namespace Content.Server.Heretic.EntitySystems;
 
-public sealed class GhoulSystem : EntitySystem
+public sealed partial class GhoulSystem : EntitySystem
 {
     private static readonly ProtoId<HTNCompoundPrototype> Compound = "HereticSummonCompound";
     private static readonly EntProtoId<MindRoleComponent> GhoulRole = "MindRoleGhoul";

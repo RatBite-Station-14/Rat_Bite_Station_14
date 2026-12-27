@@ -6,7 +6,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Client.SpecialPassives.Fleshmend;
 
-public sealed class FleshmendEffectSystem : EntitySystem
+public sealed partial class FleshmendEffectSystem : EntitySystem
 {
     [Dependency] private readonly SpriteSystem _sprite = default!;
 

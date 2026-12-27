@@ -14,7 +14,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicLapseSystem : EntitySystem
+public sealed partial class CosmicLapseSystem : EntitySystem
 {
     [Dependency] private CosmicCultSystem _cult = default!;
     [Dependency] private IPrototypeManager _prototype = default!;

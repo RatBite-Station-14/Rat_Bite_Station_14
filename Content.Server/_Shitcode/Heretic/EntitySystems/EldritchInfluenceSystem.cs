@@ -22,7 +22,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Heretic.EntitySystems;
 
-public sealed class EldritchInfluenceSystem : EntitySystem
+public sealed partial class EldritchInfluenceSystem : EntitySystem
 {
     [Dependency] private SharedDoAfterSystem _doafter = default!;
     [Dependency] private PopupSystem _popup = default!;

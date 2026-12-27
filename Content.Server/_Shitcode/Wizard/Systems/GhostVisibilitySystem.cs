@@ -17,7 +17,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class GhostVisibilitySystem : SharedGhostVisibilitySystem
+public sealed partial class GhostVisibilitySystem : SharedGhostVisibilitySystem
 {
     [Dependency] private VisibilitySystem _visibilitySystem = default!;
     [Dependency] private AudioSystem _audio = default!;

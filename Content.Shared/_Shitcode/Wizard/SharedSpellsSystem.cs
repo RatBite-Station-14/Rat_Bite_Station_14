@@ -90,7 +90,7 @@ using Content.Shared.Charges.Systems;
 
 namespace Content.Shared._Goobstation.Wizard;
 
-public abstract class SharedSpellsSystem : EntitySystem
+public abstract partial class SharedSpellsSystem : EntitySystem
 {
     #region Dependencies
 

@@ -10,7 +10,7 @@ using System.Diagnostics.CodeAnalysis;
 
 namespace Content.Goobstation.Shared.Radio;
 
-public sealed class RadioJobIconSystem : EntitySystem
+public sealed partial class RadioJobIconSystem : EntitySystem
 {
     [Dependency] private readonly AccessReaderSystem _accessReader = default!;
     [Dependency] private readonly SharedIdCardSystem _idCardSystem = default!;

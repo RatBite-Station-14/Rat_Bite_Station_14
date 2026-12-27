@@ -8,7 +8,7 @@ using Robust.Client.Graphics;
 
 namespace Content.Goobstation.Client.Overlays;
 
-public sealed class ThermalVisionSystem : EquipmentHudSystem<ThermalVisionComponent>
+public sealed partial class ThermalVisionSystem : EquipmentHudSystem<ThermalVisionComponent>
 {
     [Dependency] private readonly IOverlayManager _overlayMan = default!;
 

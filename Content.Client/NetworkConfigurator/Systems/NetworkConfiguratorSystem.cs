@@ -18,7 +18,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.NetworkConfigurator.Systems;
 
-public sealed class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
+public sealed partial class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly IOverlayManager _overlay = default!;
@@ -142,7 +142,7 @@ public sealed class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
     }
 }
 
-public sealed class ClearAllNetworkLinkOverlays : LocalizedEntityCommands
+public sealed partial class ClearAllNetworkLinkOverlays : LocalizedEntityCommands
 {
     [Dependency] private readonly NetworkConfiguratorSystem _network = default!;
 

@@ -21,7 +21,7 @@ namespace Content.Goobstation.Server.Voice;
 /// Server-side manager for voice chat functionality.
 /// Handles Lidgren UDP connections and decodes Opus audio.
 /// </summary>
-public sealed class VoiceChatServerManager : IVoiceChatServerManager, IPostInjectInit
+public sealed partial class VoiceChatServerManager : IVoiceChatServerManager, IPostInjectInit
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

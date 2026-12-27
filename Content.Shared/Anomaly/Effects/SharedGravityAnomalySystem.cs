@@ -11,7 +11,7 @@ using Robust.Shared.Physics.Components;
 
 namespace Content.Shared.Anomaly.Effects;
 
-public abstract class SharedGravityAnomalySystem : EntitySystem
+public abstract partial class SharedGravityAnomalySystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly ThrowingSystem _throwing = default!;

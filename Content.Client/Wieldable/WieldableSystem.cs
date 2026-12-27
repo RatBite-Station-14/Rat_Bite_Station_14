@@ -12,7 +12,7 @@ using Robust.Client.Timing;
 
 namespace Content.Client.Wieldable;
 
-public sealed class WieldableSystem : SharedWieldableSystem
+public sealed partial class WieldableSystem : SharedWieldableSystem
 {
     [Dependency] private readonly EyeCursorOffsetSystem _eyeOffset = default!;
     [Dependency] private readonly IClientGameTiming _gameTiming = default!;

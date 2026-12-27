@@ -10,7 +10,7 @@ using Content.Shared.Storage.Components;
 
 namespace Content.Goobstation.Server.Wraith.Systems;
 
-public sealed class RaiseSkeletonSystem : EntitySystem
+public sealed partial class RaiseSkeletonSystem : EntitySystem
 {
     [Dependency] private readonly PopupSystem _popup = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;

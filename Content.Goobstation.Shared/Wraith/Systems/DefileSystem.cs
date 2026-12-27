@@ -6,7 +6,7 @@ using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Popups;
 
 namespace Content.Goobstation.Shared.Wraith.Systems;
-public sealed class DefileSystem : EntitySystem
+public sealed partial class DefileSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedSolutionContainerSystem _solution = default!;

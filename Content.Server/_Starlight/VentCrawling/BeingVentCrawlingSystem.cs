@@ -15,7 +15,7 @@ using Content.Shared.Throwing;
 
 namespace Content.Server._Starlight.VentCrawling;
 
-public sealed class BeingVentCrawSystem : EntitySystem
+public sealed partial class BeingVentCrawSystem : EntitySystem
 {
     [Dependency] private NodeContainerSystem _nodeContainer = default!;
 

@@ -8,7 +8,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.UIKit.UserInterface.RichText;
 
-public sealed class ButtonTag : IMarkupTagHandler
+public sealed partial class ButtonTag : IMarkupTagHandler
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
 

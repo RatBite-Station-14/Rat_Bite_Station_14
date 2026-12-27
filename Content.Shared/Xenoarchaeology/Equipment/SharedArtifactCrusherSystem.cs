@@ -19,7 +19,7 @@ namespace Content.Shared.Xenoarchaeology.Equipment;
 /// <summary>
 /// This handles logic relating to <see cref="ArtifactCrusherComponent"/>
 /// </summary>
-public abstract class SharedArtifactCrusherSystem : EntitySystem
+public abstract partial class SharedArtifactCrusherSystem : EntitySystem
 {
     [Dependency] protected readonly SharedAudioSystem AudioSystem = default!;
     [Dependency] protected readonly SharedContainerSystem ContainerSystem = default!;

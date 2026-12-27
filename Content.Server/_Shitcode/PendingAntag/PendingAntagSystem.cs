@@ -9,7 +9,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.PendingAntag;
 
-public sealed class PendingAntagSystem : EntitySystem
+public sealed partial class PendingAntagSystem : EntitySystem
 {
     [Dependency] private IPrototypeManager _prototypeManager = default!;
     [Dependency] private AntagSelectionSystem _selection = default!;

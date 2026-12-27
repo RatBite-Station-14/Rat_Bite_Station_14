@@ -7,7 +7,7 @@ using Content.Shared.Atmos.Components;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class WizardTrapsSystem : SharedWizardTrapsSystem
+public sealed partial class WizardTrapsSystem : SharedWizardTrapsSystem
 {
     [Dependency] private FlammableSystem _flammable = default!;
 

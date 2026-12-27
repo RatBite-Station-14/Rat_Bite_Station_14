@@ -11,7 +11,7 @@ using Content.Shared.Throwing;
 
 namespace Content.Goobstation.Shared.Dash;
 
-public sealed class DashActionSystem : EntitySystem
+public sealed partial class DashActionSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly SharedGravitySystem _gravity = default!;

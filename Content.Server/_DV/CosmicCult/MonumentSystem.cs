@@ -31,7 +31,7 @@ using Content.Shared._Shitmed.Targeting; // Shitmed Change
 
 namespace Content.Server._DV.CosmicCult;
 
-public sealed class MonumentSystem : SharedMonumentSystem
+public sealed partial class MonumentSystem : SharedMonumentSystem
 {
     [Dependency] private ActionsSystem _actions = default!;
     [Dependency] private AppearanceSystem _appearance = default!;

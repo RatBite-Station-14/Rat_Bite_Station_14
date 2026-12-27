@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Wraith.Systems;
 
-public sealed class WraithSystem : EntitySystem
+public sealed partial class WraithSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto  = default!;
     [Dependency] private readonly WraithPointsSystem _wraithPoints = default!;

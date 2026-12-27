@@ -17,7 +17,7 @@ namespace Content.Goobstation.Shared.Enchanting.Systems;
 /// <summary>
 /// Handles using enchanters on altars to enchant items.
 /// </summary>
-public sealed class EnchanterSystem : EntitySystem
+public sealed partial class EnchanterSystem : EntitySystem
 {
     [Dependency] private readonly EnchantingSystem _enchanting = default!;
     [Dependency] private readonly INetManager _net = default!;

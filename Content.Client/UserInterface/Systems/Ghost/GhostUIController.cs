@@ -15,7 +15,7 @@ using Robust.Shared.Network;
 namespace Content.Client.UserInterface.Systems.Ghost;
 
 // TODO hud refactor BEFORE MERGE fix ghost gui being too far up
-public sealed class GhostUIController : UIController, IOnSystemChanged<GhostSystem>
+public sealed partial class GhostUIController : UIController, IOnSystemChanged<GhostSystem>
 {
     public static event Action<GhostGui>? OnGuiLoaded;
     [Dependency] private readonly IEntityManager _entManager = default!;

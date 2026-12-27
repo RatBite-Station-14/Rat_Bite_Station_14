@@ -6,7 +6,7 @@ using System.Numerics;
 
 namespace Content.Goobstation.Client.Wraith.Insanity;
 
-public sealed class InsanityOverlay : Overlay
+public sealed partial class InsanityOverlay : Overlay
 {
     private static readonly ProtoId<ShaderPrototype> Shader = "Insanity";
 

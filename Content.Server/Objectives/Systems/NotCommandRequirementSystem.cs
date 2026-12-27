@@ -6,7 +6,7 @@ using Content.Shared.Roles.Jobs;
 
 namespace Content.Server.Objectives.Systems;
 
-public sealed class NotCommandRequirementSystem : EntitySystem
+public sealed partial class NotCommandRequirementSystem : EntitySystem
 {
     [Dependency] private SharedJobSystem _job = default!;
 

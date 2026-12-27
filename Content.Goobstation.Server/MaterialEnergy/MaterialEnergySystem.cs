@@ -8,7 +8,7 @@ using Content.Shared.Stacks;
 
 namespace Content.Goobstation.Server.MaterialEnergy
 {
-    public sealed class MaterialEnergySystem : EntitySystem
+    public sealed partial class MaterialEnergySystem : EntitySystem
     {
         [Dependency] private readonly IEntityManager _entityManager = default!;
         [Dependency] private readonly BatterySystem _batterySystem = default!;

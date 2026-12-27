@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._BRatbite.Machines;
 
-public abstract class SharedBoltableMachineSystem : EntitySystem
+public abstract partial class SharedBoltableMachineSystem : EntitySystem
 {
     [Dependency] protected readonly SharedTransformSystem _transform = default!;
     [Dependency] protected readonly SharedPopupSystem _popup = default!;
@@ -101,4 +101,3 @@ public enum BoltableMachineWireStatus
 {
     BoltIndicator,
 }
-

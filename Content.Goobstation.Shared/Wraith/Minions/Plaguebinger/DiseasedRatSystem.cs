@@ -7,7 +7,7 @@ namespace Content.Goobstation.Shared.Wraith.Minions.Plaguebringer;
 /// <summary>
 /// This handles the system for the diseased rat evolving into its bigger stages.
 /// </summary>
-public abstract class SharedDiseasedRatSystem : EntitySystem
+public abstract partial class SharedDiseasedRatSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
 

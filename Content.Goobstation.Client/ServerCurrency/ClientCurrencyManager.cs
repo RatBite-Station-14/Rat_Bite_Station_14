@@ -8,7 +8,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Client.ServerCurrency;
 
-public sealed class ClientCurrencyManager : ICommonCurrencyManager, IEntityEventSubscriber, IPostInjectInit
+public sealed partial class ClientCurrencyManager : ICommonCurrencyManager, IEntityEventSubscriber, IPostInjectInit
 {
     [Dependency] private readonly IEntityManager _ent = default!;
     [Dependency] private readonly IPlayerManager _playMan = default!;

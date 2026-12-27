@@ -7,7 +7,7 @@ using Robust.Shared.Player;
 
 namespace Content.Shared.Mind;
 
-public sealed class MindExamineSystem : EntitySystem
+public sealed partial class MindExamineSystem : EntitySystem
 {
     [Dependency] private readonly MobStateSystem _mobState = default!;
     [Dependency] private readonly SharedMindSystem _mind = default!;

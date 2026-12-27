@@ -4,7 +4,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Client.Projectiles;
 
-public sealed class DodgeEffectVisualsSystem : EntitySystem
+public sealed partial class DodgeEffectVisualsSystem : EntitySystem
 {
     [Dependency] private readonly IOverlayManager _overlayMan = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

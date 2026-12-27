@@ -14,7 +14,7 @@ using Robust.Shared.Map;
 
 namespace Content.Shared._DV.Storage.EntitySystems;
 
-public abstract class SharedMouthStorageSystem : EntitySystem
+public abstract partial class SharedMouthStorageSystem : EntitySystem
 {
     [Dependency] private readonly DumpableSystem _dumpableSystem = default!;
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;

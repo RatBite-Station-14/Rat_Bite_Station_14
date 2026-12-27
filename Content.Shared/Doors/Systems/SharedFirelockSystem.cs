@@ -10,7 +10,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Doors.Systems;
 
-public abstract class SharedFirelockSystem : EntitySystem
+public abstract partial class SharedFirelockSystem : EntitySystem
 {
     [Dependency] private readonly AccessReaderSystem _accessReaderSystem = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

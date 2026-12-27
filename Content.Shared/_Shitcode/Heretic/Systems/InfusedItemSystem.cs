@@ -16,7 +16,7 @@ using Robust.Shared.Network;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public sealed class InfusedItemSystem : EntitySystem
+public sealed partial class InfusedItemSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
 

@@ -9,7 +9,7 @@ using Content.Shared.Weapons.Melee.Events;
 namespace Content.Server._EinsteinEngines.TelescopicBaton;
 
 // This is so heavily edited by Goobstation that I won't even bother commenting. It's not like we upstream from EE anyway.
-public sealed class TelescopicBatonSystem : EntitySystem
+public sealed partial class TelescopicBatonSystem : EntitySystem
 {
     [Dependency] private ItemToggleSystem _toggle = default!;
     [Dependency] private UseDelaySystem _delay = default!;

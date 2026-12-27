@@ -34,7 +34,7 @@ namespace Content.Goobstation.Shared.Slasher.Systems;
 /// <summary>
 /// System for the massacre action. Can be re-used for other similar weapons(Like the gang weapon if that ever gets made).
 /// </summary>
-public sealed class SlasherMassacreSystem : EntitySystem
+public sealed partial class SlasherMassacreSystem : EntitySystem
 {
     public static EntProtoId SlasherEffect = "SlasherStatusEffectKillSpeed";
 

@@ -4,7 +4,7 @@ using Content.Shared.Damage;
 
 namespace Content.Goobstation.Server.BerserkerImplant;
 
-public sealed class BerserkerImplantSystem : SharedBerserkerImplantSystem
+public sealed partial class BerserkerImplantSystem : SharedBerserkerImplantSystem
 {
     [Dependency] private readonly DamageableSystem _damageable = default!;
 

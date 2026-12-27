@@ -5,7 +5,7 @@ using Content.Server.Singularity.EntitySystems;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class GravPulseOnMapInitSystem : EntitySystem
+public sealed partial class GravPulseOnMapInitSystem : EntitySystem
 {
     [Dependency] private GravityWellSystem _gravityWell = default!;
 

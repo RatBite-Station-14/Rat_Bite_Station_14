@@ -7,7 +7,7 @@ using Content.Shared.Weapons.Melee;
 using Content.Shared.Whitelist;
 
 namespace Content.Goobstation.Shared.Wraith.Systems.Mobs;
-public sealed class RallySystem : EntitySystem
+public sealed partial class RallySystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

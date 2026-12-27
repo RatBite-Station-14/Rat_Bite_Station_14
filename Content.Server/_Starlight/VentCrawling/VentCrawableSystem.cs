@@ -10,7 +10,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Server._Starlight.VentCrawling;
 
-public sealed class VentCrawableSystem : EntitySystem
+public sealed partial class VentCrawableSystem : EntitySystem
 {
     [Dependency] private SharedPhysicsSystem _physicsSystem = default!;
     [Dependency] private SharedContainerSystem _containerSystem = default!;

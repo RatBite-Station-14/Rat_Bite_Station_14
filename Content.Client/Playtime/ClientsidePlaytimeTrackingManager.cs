@@ -15,7 +15,7 @@ namespace Content.Client.Playtime;
 ///     This notably excludes scenarios like the lobby.
 /// </para>
 /// </remarks>
-public sealed class ClientsidePlaytimeTrackingManager
+public sealed partial class ClientsidePlaytimeTrackingManager
 {
     [Dependency] private readonly IClientNetManager _clientNetManager = default!;
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;

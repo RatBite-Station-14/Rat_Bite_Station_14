@@ -7,7 +7,7 @@ using Robust.Shared.Animations;
 
 namespace Content.Client.Rotation;
 
-public sealed class RotationVisualizerSystem : SharedRotationVisualsSystem
+public sealed partial class RotationVisualizerSystem : SharedRotationVisualsSystem
 {
 
     [Dependency] private readonly AppearanceSystem _appearance = default!;

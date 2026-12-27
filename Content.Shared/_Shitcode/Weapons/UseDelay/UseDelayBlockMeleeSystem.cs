@@ -6,7 +6,7 @@ using Content.Shared.Weapons.Melee.Events;
 
 namespace Content.Shared._Goobstation.Weapons.UseDelay;
 
-public sealed class UseDelayBlockMeleeSystem : EntitySystem
+public sealed partial class UseDelayBlockMeleeSystem : EntitySystem
 {
     [Dependency] private readonly UseDelaySystem _useDelay = default!;
 

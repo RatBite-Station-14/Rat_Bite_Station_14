@@ -5,7 +5,7 @@ using Robust.Shared.Serialization.Manager;
 
 namespace Content.Goobstation.Shared.Held;
 
-public sealed class HeldGrantComponentSystem : EntitySystem
+public sealed partial class HeldGrantComponentSystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _componentFactory = default!;
     [Dependency] private readonly ISerializationManager _serializationManager = default!;

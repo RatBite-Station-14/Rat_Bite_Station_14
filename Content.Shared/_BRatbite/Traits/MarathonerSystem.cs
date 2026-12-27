@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._BRatbite.Traits;
 
-public sealed class MarathonerSystem : EntitySystem
+public sealed partial class MarathonerSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly MovementSpeedModifierSystem _movement = default!;

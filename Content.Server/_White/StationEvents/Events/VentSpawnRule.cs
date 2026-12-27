@@ -8,7 +8,7 @@ using Robust.Shared.Map;
 
 namespace Content.Server._White.StationEvents.Events;
 
-public sealed class VentSpawnRule : StationEventSystem<VentSpawnRuleComponent>
+public sealed partial class VentSpawnRule : StationEventSystem<VentSpawnRuleComponent>
 {
     [Dependency] private SharedTransformSystem _transform = default!;
 

@@ -31,7 +31,7 @@ using System.Numerics;
 using Content.Shared.Movement.Events;
 
 namespace Content.Goobstation.Shared.Sprinting;
-public abstract class SharedSprintingSystem : EntitySystem
+public abstract partial class SharedSprintingSystem : EntitySystem
 {
     [Dependency] private readonly SharedStaminaSystem _staminaSystem = default!;
     [Dependency] private readonly MovementSpeedModifierSystem _movementSpeed = default!;

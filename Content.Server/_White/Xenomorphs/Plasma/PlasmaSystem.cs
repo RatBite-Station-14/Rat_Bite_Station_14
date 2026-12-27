@@ -8,7 +8,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._White.Xenomorphs.Plasma;
 
-public sealed class PlasmaSystem : SharedPlasmaSystem
+public sealed partial class PlasmaSystem : SharedPlasmaSystem
 {
     [Dependency] private IGameTiming _timing = default!;
 

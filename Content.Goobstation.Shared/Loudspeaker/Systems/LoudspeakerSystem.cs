@@ -11,7 +11,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Shared.Loudspeaker.Systems;
 
-public sealed class LoudSpeakerSystem : EntitySystem
+public sealed partial class LoudSpeakerSystem : EntitySystem
 {
 
     [Dependency] private readonly SharedAudioSystem _audio = default!;

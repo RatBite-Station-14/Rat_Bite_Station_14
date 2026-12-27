@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.Explosion.EntitySystems
 {
-    public sealed class VoiceTriggerSystem : EntitySystem
+    public sealed partial class VoiceTriggerSystem : EntitySystem
     {
         [Dependency] private readonly AccessReaderSystem _accessReader = default!;
         [Dependency] private readonly IAdminLogManager _adminLogger = default!;

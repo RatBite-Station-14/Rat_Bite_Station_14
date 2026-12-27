@@ -46,7 +46,7 @@ using Content.Server.Atmos.Components;
 namespace Content.Server.Heretic.EntitySystems.PathSpecific;
 
 // void path heretic exclusive
-public sealed class AristocratSystem : EntitySystem
+public sealed partial class AristocratSystem : EntitySystem
 {
     [Dependency] private TileSystem _tile = default!;
     [Dependency] private IRobustRandom _rand = default!;

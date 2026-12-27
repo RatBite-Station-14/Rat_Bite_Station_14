@@ -13,7 +13,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared._Goobstation.Wizard.Chuuni;
 
-public sealed class ChuuniEyepatchSystem : EntitySystem
+public sealed partial class ChuuniEyepatchSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

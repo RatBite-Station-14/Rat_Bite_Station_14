@@ -8,7 +8,7 @@ using Robust.Shared.Network; //Goobstation
 
 namespace Content.Shared.Chemistry.EntitySystems.Hypospray;
 
-public sealed class SolutionCartridgeSystem : EntitySystem
+public sealed partial class SolutionCartridgeSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solution = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;

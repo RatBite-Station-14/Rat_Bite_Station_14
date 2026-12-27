@@ -6,7 +6,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Shared.Chemistry.EntitySystems;
 
-public sealed class ReactiveContainerSystem : EntitySystem
+public sealed partial class ReactiveContainerSystem : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
     [Dependency] private readonly ReactiveSystem _reactiveSystem = default!;

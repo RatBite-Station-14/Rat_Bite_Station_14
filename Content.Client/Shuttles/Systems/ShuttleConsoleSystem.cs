@@ -9,7 +9,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Shuttles.Systems
 {
-    public sealed class ShuttleConsoleSystem : SharedShuttleConsoleSystem
+    public sealed partial class ShuttleConsoleSystem : SharedShuttleConsoleSystem
     {
         [Dependency] private readonly IInputManager _input = default!;
         [Dependency] private readonly IPlayerManager _playerManager = default!;

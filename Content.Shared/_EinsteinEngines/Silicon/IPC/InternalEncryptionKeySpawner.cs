@@ -7,7 +7,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Shared._EinsteinEngines.Silicon.IPC;
 
-public sealed class InternalEncryptionKeySpawner : EntitySystem
+public sealed partial class InternalEncryptionKeySpawner : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _container = default!;
 

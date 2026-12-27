@@ -23,7 +23,7 @@ namespace Content.Client._DV.CosmicCult.Visuals;
 /// <summary>
 /// This handles rendering a preview of where the monument will be placed
 /// </summary>
-public sealed class MonumentPlacementPreviewSystem : EntitySystem
+public sealed partial class MonumentPlacementPreviewSystem : EntitySystem
 {
     //most of these aren't used by this system, see MonumentPlacementPreviewOverlay for a note on why they're here
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

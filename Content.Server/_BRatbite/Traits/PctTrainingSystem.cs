@@ -10,7 +10,7 @@ using Content.Shared.Chat;
 
 namespace Content.Server._BRatbite.Traits;
 
-public sealed class PctTrainingSystem : EntitySystem
+public sealed partial class PctTrainingSystem : EntitySystem
 {
     [Dependency] private IdentityChatSystem _identityChat = default!;
     [Dependency] private ChatSystem _chat = default!;

@@ -35,7 +35,7 @@ using Content.Goobstation.Shared.Xenomorph; // Omu
 
 namespace Content.Server._White.Xenomorphs.FaceHugger;
 
-public sealed class FaceHuggerSystem : EntitySystem
+public sealed partial class FaceHuggerSystem : EntitySystem
 {
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IRobustRandom _random = default!;

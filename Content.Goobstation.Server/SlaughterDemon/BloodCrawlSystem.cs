@@ -10,7 +10,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.SlaughterDemon;
 
-public sealed class BloodCrawlSystem : SharedBloodCrawlSystem
+public sealed partial class BloodCrawlSystem : SharedBloodCrawlSystem
 {
     [Dependency] private readonly PolymorphSystem _polymorph = default!;
     [Dependency] private readonly AudioSystem _audio = default!;
@@ -52,5 +52,3 @@ public sealed class BloodCrawlSystem : SharedBloodCrawlSystem
         _polymorph.PolymorphEntity(user, polymorph);
     }
 }
-
-

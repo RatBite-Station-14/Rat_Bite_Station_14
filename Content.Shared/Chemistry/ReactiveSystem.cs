@@ -12,7 +12,7 @@ using Content.Goobstation.Maths.FixedPoint;
 namespace Content.Shared.Chemistry;
 
 [UsedImplicitly]
-public sealed class ReactiveSystem : EntitySystem
+public sealed partial class ReactiveSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
 

@@ -9,7 +9,7 @@ using Content.Shared.Wieldable.Components;
 
 namespace Content.Shared._Goobstation.Weapons.FoldingWeapon;
 
-public sealed class FoldingWeaponSystem : EntitySystem
+public sealed partial class FoldingWeaponSystem : EntitySystem
 {
     [Dependency] private readonly SharedWieldableSystem _wieldable = default!;
     [Dependency] private readonly ClothingSystem _clothing = default!;

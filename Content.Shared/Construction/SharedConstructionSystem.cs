@@ -8,7 +8,7 @@ using static Content.Shared.Interaction.SharedInteractionSystem;
 
 namespace Content.Shared.Construction
 {
-    public abstract class SharedConstructionSystem : EntitySystem
+    public abstract partial class SharedConstructionSystem : EntitySystem
     {
         [Dependency] private readonly SharedMapSystem _mapSystem = default!;
         [Dependency] protected readonly IPrototypeManager PrototypeManager = default!;

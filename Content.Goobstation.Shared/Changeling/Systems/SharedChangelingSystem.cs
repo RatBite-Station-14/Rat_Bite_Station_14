@@ -25,7 +25,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Changeling.Systems;
 
-public abstract class SharedChangelingSystem : EntitySystem
+public abstract partial class SharedChangelingSystem : EntitySystem
 {
     [Dependency] protected readonly SharedBodySystem Body = default!;
 

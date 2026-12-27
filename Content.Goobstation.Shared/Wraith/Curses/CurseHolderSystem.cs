@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Wraith.Curses;
 
-public abstract class SharedCurseHolderSystem : EntitySystem
+public abstract partial class SharedCurseHolderSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _netManager = default!;

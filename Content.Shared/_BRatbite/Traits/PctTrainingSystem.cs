@@ -17,7 +17,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._BRatbite.Traits;
 
-public sealed class PctTrainingSystem : EntitySystem
+public sealed partial class PctTrainingSystem : EntitySystem
 {
     [Dependency] private readonly AlertsSystem _alerts = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

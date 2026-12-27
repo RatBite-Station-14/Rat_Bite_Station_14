@@ -10,7 +10,7 @@ namespace Content.Server._BRatbite.EmpWearable;
 /// <summary>
 /// This handles items that apply an EMP effect when used on a target.
 /// </summary>
-public sealed class EmpOnUseSystem : EntitySystem
+public sealed partial class EmpOnUseSystem : EntitySystem
 {
     [Dependency] private EmpSystem _empSystem = default!;
     [Dependency] private ContainerSystem _container = default!;

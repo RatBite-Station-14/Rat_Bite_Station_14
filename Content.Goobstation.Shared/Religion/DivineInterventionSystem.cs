@@ -13,7 +13,7 @@ namespace Content.Goobstation.Shared.Religion;
 /// Handles "Spell Denial", these methods are largely targeted towards TargetActionEvents, however,
 /// may also have other edge-cases.
 /// </summary>
-public sealed class DivineInterventionSystem : EntitySystem
+public sealed partial class DivineInterventionSystem : EntitySystem
 {
     [Dependency] private readonly InventorySystem _inventory = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

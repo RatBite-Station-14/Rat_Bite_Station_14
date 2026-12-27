@@ -4,7 +4,7 @@ using Robust.Shared.Network;
 
 namespace Content.Shared._Goobstation.Wizard.ForceWall;
 
-public sealed class SpawnAnimationSystem : EntitySystem
+public sealed partial class SpawnAnimationSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly INetManager _net = default!;

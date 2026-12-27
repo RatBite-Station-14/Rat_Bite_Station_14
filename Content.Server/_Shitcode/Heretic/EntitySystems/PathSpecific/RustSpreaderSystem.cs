@@ -10,7 +10,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server._Shitcode.Heretic.EntitySystems.PathSpecific;
 
-public sealed class RustSpreaderSystem : EntitySystem
+public sealed partial class RustSpreaderSystem : EntitySystem
 {
     [Dependency] private ITileDefinitionManager _tileDefinitionManager = default!;
 

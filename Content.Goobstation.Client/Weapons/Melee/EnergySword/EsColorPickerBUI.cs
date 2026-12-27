@@ -8,7 +8,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Goobstation.Client.Weapons.Melee.EnergySword
 {
     [UsedImplicitly]
-    public sealed class EsColorPickerBUI(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+    public sealed partial class EsColorPickerBUI(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
     {
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
         [Dependency] private readonly IEntitySystemManager _entitySystem = default!;

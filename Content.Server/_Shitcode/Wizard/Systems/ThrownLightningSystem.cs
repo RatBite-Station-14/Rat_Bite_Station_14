@@ -11,7 +11,7 @@ using Content.Shared.Throwing;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class ThrownLightningSystem : EntitySystem
+public sealed partial class ThrownLightningSystem : EntitySystem
 {
     [Dependency] private ElectrocutionSystem _electrocution = default!;
     [Dependency] private SharedStaminaSystem _stamina = default!;

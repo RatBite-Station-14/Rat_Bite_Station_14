@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class JobWhitelistAddCommand : LocalizedCommands
+public sealed partial class JobWhitelistAddCommand : LocalizedCommands
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private JobWhitelistManager _jobWhitelist = default!;
@@ -88,7 +88,7 @@ public sealed class JobWhitelistAddCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class GetJobWhitelistCommand : LocalizedCommands
+public sealed partial class GetJobWhitelistCommand : LocalizedCommands
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private IPlayerLocator _playerLocator = default!;
@@ -140,7 +140,7 @@ public sealed class GetJobWhitelistCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class RemoveJobWhitelistCommand : LocalizedCommands
+public sealed partial class RemoveJobWhitelistCommand : LocalizedCommands
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private JobWhitelistManager _jobWhitelist = default!;

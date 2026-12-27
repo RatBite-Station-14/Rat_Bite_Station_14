@@ -14,7 +14,7 @@ using System.Linq;
 
 namespace Content.Goobstation.Shared.Changeling.Systems;
 
-public abstract class SharedVoidAdaptionSystem : EntitySystem
+public abstract partial class SharedVoidAdaptionSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _netManager = default!;
     [Dependency] private readonly AlertsSystem _alerts = default!;

@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 namespace Content.Server.Points;
 
 /// <inheritdoc/>
-public sealed class PointSystem : SharedPointSystem
+public sealed partial class PointSystem : SharedPointSystem
 {
     [Dependency] private IPlayerManager _player = default!;
     [Dependency] private PvsOverrideSystem _pvsOverride = default!;

@@ -21,7 +21,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._White.Xenomorphs.Xenomorph;
 
-public sealed class XenomorphSystem : SharedXenomorphSystem
+public sealed partial class XenomorphSystem : SharedXenomorphSystem
 {
     [Dependency] private IAdminManager _adminManager = default!;
     [Dependency] private IChatManager _chatManager = default!;

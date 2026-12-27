@@ -20,7 +20,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DV.CosmicCult.EntitySystems;
 
-public sealed class CosmicColossusSystem : EntitySystem
+public sealed partial class CosmicColossusSystem : EntitySystem
 {
     [Dependency] private ActionsSystem _actions = default!;
     [Dependency] private DamageableSystem _damage = default!;

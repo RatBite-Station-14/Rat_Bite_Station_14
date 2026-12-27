@@ -8,7 +8,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._White.StoreDiscount;
 
-public sealed class StoreDiscountSystem : EntitySystem
+public sealed partial class StoreDiscountSystem : EntitySystem
 {
     [Dependency] private IRobustRandom _random = default!;
 

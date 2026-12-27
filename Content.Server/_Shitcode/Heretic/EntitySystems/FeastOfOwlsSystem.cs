@@ -12,7 +12,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Server.Heretic.EntitySystems;
 
-public sealed class FeastOfOwlsSystem : EntitySystem
+public sealed partial class FeastOfOwlsSystem : EntitySystem
 {
     [Dependency] private StatusEffectsSystem _status = default!;
     [Dependency] private JitteringSystem _jitter = default!;

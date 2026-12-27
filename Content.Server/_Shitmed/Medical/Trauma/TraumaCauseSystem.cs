@@ -10,7 +10,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._Shitmed.Medical.Trauma;
 
-public sealed class TraumaCauseSystem : EntitySystem
+public sealed partial class TraumaCauseSystem : EntitySystem
 {
     [Dependency] private IPrototypeManager _prototype = default!;
     [Dependency] private IRobustRandom _random = default!;

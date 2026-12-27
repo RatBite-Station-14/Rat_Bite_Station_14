@@ -16,7 +16,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client.Outline;
 
-public sealed class InteractionOutlineSystem : EntitySystem
+public sealed partial class InteractionOutlineSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _configManager = default!;
     [Dependency] private readonly IEyeManager _eyeManager = default!;

@@ -8,7 +8,7 @@ namespace Content.Goobstation.Shared.Silicon.Bots;
 /// <summary>
 /// Handles emagging Weldbots
 /// </summary>
-public sealed class WeldbotSystem : EntitySystem
+public sealed partial class WeldbotSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
 

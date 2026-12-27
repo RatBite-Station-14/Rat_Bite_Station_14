@@ -22,7 +22,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._Shitcode.Heretic.EntitySystems.PathSpecific;
 
-public sealed class FireBlastSystem : SharedFireBlastSystem
+public sealed partial class FireBlastSystem : SharedFireBlastSystem
 {
     [Dependency] private PhysicsSystem _physics = default!;
     [Dependency] private EntityLookupSystem _lookup = default!;

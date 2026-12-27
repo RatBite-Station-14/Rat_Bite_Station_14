@@ -9,7 +9,7 @@ using Robust.Shared.Animations;
 
 namespace Content.Goobstation.Client.Waddle;
 
-public sealed class WaddleAnimationSystem : SharedWaddleAnimationSystem
+public sealed partial class WaddleAnimationSystem : SharedWaddleAnimationSystem
 {
     [Dependency] private readonly AnimationPlayerSystem _animation = default!;
 

@@ -7,7 +7,7 @@ using Content.Shared.Fluids.Components;
 namespace Content.Shared.Fluids.EntitySystems;
 
 /// <inheritdoc cref="SpillWhenWornComponent"/>
-public sealed class SpillWhenWornSystem : EntitySystem
+public sealed partial class SpillWhenWornSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solutionContainer = default!;
     [Dependency] private readonly SharedPuddleSystem _puddle = default!;

@@ -12,7 +12,7 @@ using Content.Shared.Popups;
 
 namespace Content.Server._White.Xenomorphs.Queen;
 
-public sealed class XenomorphQueenSystem : EntitySystem
+public sealed partial class XenomorphQueenSystem : EntitySystem
 {
     [Dependency] private ActionsSystem _actions = default!;
     [Dependency] private PlasmaSystem _plasma = default!;

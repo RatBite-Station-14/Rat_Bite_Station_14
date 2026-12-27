@@ -19,7 +19,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Shared.SecondSkin;
 
-public abstract class SharedSecondSkinSystem : EntitySystem
+public abstract partial class SharedSecondSkinSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
 

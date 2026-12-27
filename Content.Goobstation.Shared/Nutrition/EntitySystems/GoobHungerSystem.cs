@@ -5,7 +5,7 @@ using Content.Shared.Nutrition.EntitySystems;
 
 namespace Content.Goobstation.Shared.Nutrition.EntitySystems;
 
-public sealed class GoobHungerSystem : EntitySystem
+public sealed partial class GoobHungerSystem : EntitySystem
 {
     [Dependency] private readonly HungerSystem _hunger = null!;
 

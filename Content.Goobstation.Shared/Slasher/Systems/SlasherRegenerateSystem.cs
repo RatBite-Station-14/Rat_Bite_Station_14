@@ -11,7 +11,7 @@ using Robust.Shared.Network;
 
 namespace Content.Goobstation.Shared.Slasher.Systems;
 
-public sealed class SlasherRegenerateSystem : EntitySystem
+public sealed partial class SlasherRegenerateSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solutions = default!;
     [Dependency] private readonly SharedActionsSystem _actions = default!;

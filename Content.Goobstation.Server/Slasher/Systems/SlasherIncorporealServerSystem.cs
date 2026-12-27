@@ -26,7 +26,7 @@ namespace Content.Goobstation.Server.Slasher.Systems;
 /// <summary>
 /// Server-side system for slasher incorporeal mechanics.
 /// </summary>
-public sealed class SlasherIncorporealCameraSystem : EntitySystem
+public sealed partial class SlasherIncorporealCameraSystem : EntitySystem
 {
     [Dependency] private readonly SharedInteractionSystem _interaction = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

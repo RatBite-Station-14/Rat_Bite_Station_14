@@ -13,7 +13,7 @@ using Robust.Shared.Configuration; //Goobstation - Crawling
 
 namespace Content.Shared.Damage.Components;
 
-public sealed class RequireProjectileTargetSystem : EntitySystem
+public sealed partial class RequireProjectileTargetSystem : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _container = default!;
 

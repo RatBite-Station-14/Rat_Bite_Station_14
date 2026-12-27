@@ -15,7 +15,7 @@ using Content.Shared._Shitmed.Targeting;
 
 namespace Content.Goobstation.Server.Blob;
 
-public sealed class BlobMobSystem : SharedBlobMobSystem
+public sealed partial class BlobMobSystem : SharedBlobMobSystem
 {
     [Dependency] private readonly LanguageSystem _language = default!;
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;

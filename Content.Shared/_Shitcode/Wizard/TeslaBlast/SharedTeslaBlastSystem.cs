@@ -11,7 +11,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._Goobstation.Wizard.TeslaBlast;
 
-public abstract class SharedTeslaBlastSystem : EntitySystem
+public abstract partial class SharedTeslaBlastSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

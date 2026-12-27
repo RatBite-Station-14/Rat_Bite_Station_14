@@ -7,7 +7,7 @@ using Content.Shared.Popups;
 
 namespace Content.Goobstation.Server.Blob;
 
-public sealed class BlobResourceSystem : EntitySystem
+public sealed partial class BlobResourceSystem : EntitySystem
 {
     [Dependency] private readonly BlobCoreSystem _blobCoreSystem = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

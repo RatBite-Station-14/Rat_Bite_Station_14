@@ -17,7 +17,7 @@ using Content.Server.Atmos.Components;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class SpellbladeSystem : SharedSpellbladeSystem
+public sealed partial class SpellbladeSystem : SharedSpellbladeSystem
 {
     [Dependency] private LightningSystem _lightning = default!;
     [Dependency] private FlammableSystem _flammable = default!;

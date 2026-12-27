@@ -27,7 +27,7 @@ namespace Content.Goobstation.Shared.TableSlam;
 /// <summary>
 /// This handles the slamming of individuals onto the furniture known as tables.
 /// </summary>
-public sealed class TableSlamSystem : EntitySystem
+public sealed partial class TableSlamSystem : EntitySystem
 {
     [Dependency] private readonly PullingSystem _pullingSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transformSystem = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.MedicalPatch;
 
-public sealed class MedicalPatchSystem : EntitySystem
+public sealed partial class MedicalPatchSystem : EntitySystem
 {
     [Dependency] private readonly PopupSystem _popupSystem = default!;
     [Dependency] private readonly StickySystem _stickySystem = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._DV.CosmicCult.EntitySystems;
 
-public sealed class CosmicChantrySystem : EntitySystem
+public sealed partial class CosmicChantrySystem : EntitySystem
 {
     [Dependency] private AntagSelectionSystem _antag = default!;
     [Dependency] private ChatSystem _chatSystem = default!;

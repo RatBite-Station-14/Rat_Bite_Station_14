@@ -31,7 +31,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Goobstation.Heretic.Systems;
 
-public abstract class SharedEntropicPlumeSystem : EntitySystem
+public abstract partial class SharedEntropicPlumeSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _net = default!;

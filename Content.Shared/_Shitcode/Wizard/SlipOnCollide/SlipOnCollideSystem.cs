@@ -5,7 +5,7 @@ using Robust.Shared.Physics.Events;
 
 namespace Content.Shared._Goobstation.Wizard.SlipOnCollide;
 
-public sealed class SlipOnCollideSystem : EntitySystem
+public sealed partial class SlipOnCollideSystem : EntitySystem
 {
     [Dependency] private readonly SlipperySystem _slippery = default!;
 

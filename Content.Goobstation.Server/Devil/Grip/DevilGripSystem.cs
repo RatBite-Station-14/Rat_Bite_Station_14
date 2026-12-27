@@ -15,7 +15,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Goobstation.Server.Devil.Grip;
 
-public sealed class DevilGripSystem : EntitySystem
+public sealed partial class DevilGripSystem : EntitySystem
 {
     [Dependency] private readonly SharedStaminaSystem _stamina = default!;
     [Dependency] private readonly SharedStunSystem _stun = default!;

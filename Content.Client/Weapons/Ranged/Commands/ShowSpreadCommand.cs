@@ -5,7 +5,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Weapons.Ranged.Commands;
 
-public sealed class ShowSpreadCommand : LocalizedEntityCommands
+public sealed partial class ShowSpreadCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly GunSystem _gunSystem = default!;
 

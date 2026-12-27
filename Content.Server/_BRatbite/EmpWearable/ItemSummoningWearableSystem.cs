@@ -11,7 +11,7 @@ namespace Content.Server._BRatbite.EmpWearable;
 /// This handles spawning in items for wearables.
 /// Functions very similarly to mansus grasp, but can take any entity.
 /// </summary>
-public sealed class ItemSummoningWearableSystem : EntitySystem
+public sealed partial class ItemSummoningWearableSystem : EntitySystem
 {
     [Dependency] private SharedHandsSystem _hands = default!;
     [Dependency] private ActionContainerSystem _actionContainer = default!;

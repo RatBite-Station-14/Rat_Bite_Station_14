@@ -30,7 +30,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Goobstation.Shared.FloorGoblin;
 
-public abstract class SharedCrawlUnderFloorSystem : EntitySystem
+public abstract partial class SharedCrawlUnderFloorSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;

@@ -6,7 +6,7 @@ using static Content.Shared.Paper.PaperComponent;
 
 namespace Content.Client.Paper.UI;
 
-public sealed class PaperVisualizerSystem : VisualizerSystem<PaperVisualsComponent>
+public sealed partial class PaperVisualizerSystem : VisualizerSystem<PaperVisualsComponent>
 {
     [Dependency] private readonly SpriteSystem _sprite = default!;
 

@@ -10,7 +10,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server._DV.CosmicCult.EntitySystems;
 
-public sealed class CosmicSpireSystem : EntitySystem
+public sealed partial class CosmicSpireSystem : EntitySystem
 {
     [Dependency] private AmbientSoundSystem _ambient = default!;
     [Dependency] private SharedAppearanceSystem _appearance = default!;

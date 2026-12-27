@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class GlobalTileMovementSystem : EntitySystem
+public sealed partial class GlobalTileMovementSystem : EntitySystem
 {
     [Dependency] private AudioSystem _audio = default!;
     [Dependency] private GameTicker _gameTicker = default!;

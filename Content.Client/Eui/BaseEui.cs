@@ -5,7 +5,7 @@ using Robust.Shared.Network;
 
 namespace Content.Client.Eui
 {
-    public abstract class BaseEui
+    public abstract partial class BaseEui
     {
         [Dependency] private readonly IClientNetManager _netManager = default!;
 

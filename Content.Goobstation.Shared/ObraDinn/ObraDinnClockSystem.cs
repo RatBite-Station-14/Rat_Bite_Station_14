@@ -13,7 +13,7 @@ namespace Content.Goobstation.Shared.ObraDinn;
 /// <summary>
 /// This handles the clock item
 /// </summary>
-public sealed class ObraDinnClockSystem : EntitySystem
+public sealed partial class ObraDinnClockSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly MobStateSystem _mobstate = default!;

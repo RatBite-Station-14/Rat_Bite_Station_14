@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.MomentumSteering;
 
-public sealed class MomentumSteeringSystem : CommonMomentumSteeringSystem
+public sealed partial class MomentumSteeringSystem : CommonMomentumSteeringSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedJitteringSystem _jittering = default!;

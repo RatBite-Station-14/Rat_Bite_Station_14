@@ -13,7 +13,7 @@ namespace Content.Goobstation.Shared.Nightmare;
 /// <summary>
 /// This handles nightmare logic
 /// </summary>
-public sealed class NightmareSystem : EntitySystem
+public sealed partial class NightmareSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
     [Dependency] private readonly SharedStunSystem _stunSystem = default!;

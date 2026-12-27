@@ -19,7 +19,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.Shadowling.Rules;
 
-public sealed class ShadowlingRuleSystem : GameRuleSystem<ShadowlingRuleComponent>
+public sealed partial class ShadowlingRuleSystem : GameRuleSystem<ShadowlingRuleComponent>
 {
     [Dependency] private readonly SharedRoleSystem _role = default!;
     [Dependency] private readonly AntagSelectionSystem _antag = default!;

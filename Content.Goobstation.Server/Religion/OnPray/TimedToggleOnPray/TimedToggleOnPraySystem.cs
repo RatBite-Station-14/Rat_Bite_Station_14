@@ -7,7 +7,7 @@ using Content.Shared.Item.ItemToggle.Components;
 
 namespace Content.Goobstation.Server.Religion.OnPray.TimedToggleOnPray;
 
-public sealed class TimedToggleOnPraySystem : EntitySystem
+public sealed partial class TimedToggleOnPraySystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

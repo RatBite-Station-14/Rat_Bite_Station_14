@@ -32,7 +32,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Heretic.EntitySystems;
 
-public sealed class CarvingKnifeSystem : EntitySystem
+public sealed partial class CarvingKnifeSystem : EntitySystem
 {
     [Dependency] private PopupSystem _popup = default!;
     [Dependency] private DoAfterSystem _doAfter = default!;

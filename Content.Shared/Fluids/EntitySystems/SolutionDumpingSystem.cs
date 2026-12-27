@@ -20,7 +20,7 @@ namespace Content.Shared.Fluids.EntitySystems;
 /// </remarks>
 /// <seealso cref="DumpableSolutionComponent" />
 /// <seealso cref="DrainableSolutionComponent" />
-public sealed class SolutionDumpingSystem : EntitySystem
+public sealed partial class SolutionDumpingSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;

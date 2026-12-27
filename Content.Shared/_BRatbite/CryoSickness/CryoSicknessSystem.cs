@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._BRatbite.CryoSickness;
 
-public abstract class SharedCryoSicknessSystem : EntitySystem
+public abstract partial class SharedCryoSicknessSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedActionsSystem _actions = default!;

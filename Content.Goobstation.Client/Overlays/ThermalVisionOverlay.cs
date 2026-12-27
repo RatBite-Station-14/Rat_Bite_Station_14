@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Client.Overlays;
 
-public sealed class ThermalVisionOverlay : Overlay
+public sealed partial class ThermalVisionOverlay : Overlay
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
     [Dependency] private readonly IEntityManager _entity = default!;

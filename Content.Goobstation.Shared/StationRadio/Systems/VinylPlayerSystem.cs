@@ -11,7 +11,7 @@ using Robust.Shared.Network;
 
 namespace Content.Goobstation.Shared.StationRadio.Systems;
 
-public sealed class VinylPlayerSystem : EntitySystem
+public sealed partial class VinylPlayerSystem : EntitySystem
 {
 
     [Dependency] private readonly INetManager _net = default!;

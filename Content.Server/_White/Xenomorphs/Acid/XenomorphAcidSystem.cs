@@ -4,7 +4,7 @@ using Content.Shared.Damage;
 
 namespace Content.Server._White.Xenomorphs.Acid;
 
-public sealed class XenomorphAcidSystem : SharedXenomorphAcidSystem
+public sealed partial class XenomorphAcidSystem : SharedXenomorphAcidSystem
 {
     [Dependency] private DamageableSystem _damageable = default!;
 

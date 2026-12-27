@@ -17,7 +17,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Lavaland.Shuttles.Systems;
 
-public sealed class DockingShuttleSystem : SharedDockingShuttleSystem
+public sealed partial class DockingShuttleSystem : SharedDockingShuttleSystem
 {
     [Dependency] private DockingConsoleSystem _console = default!;
     [Dependency] private EntityWhitelistSystem _whitelist = default!;

@@ -18,7 +18,7 @@ namespace Content.Server._BRatbite.Bed.Cryostorage;
 /// Prevents players from ejecting AFK people from the cryostorage if they don't have
 /// cryo access
 /// </summary>
-public sealed class PreventCryostorageRemovalSystem : EntitySystem
+public sealed partial class PreventCryostorageRemovalSystem : EntitySystem
 {
     [Dependency] private ISharedAdminLogManager _adminLog = default!;
     [Dependency] private SharedContainerSystem _sharedContainerSystem = default!;

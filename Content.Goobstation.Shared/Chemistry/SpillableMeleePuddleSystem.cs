@@ -11,7 +11,7 @@ using Robust.Shared.Map;
 
 namespace Content.Goobstation.Shared.Chemistry;
 
-public sealed class SpillableMeleePuddleSystem : EntitySystem
+public sealed partial class SpillableMeleePuddleSystem : EntitySystem
 {
 
     [Dependency] private readonly SharedMapSystem _map = default!;

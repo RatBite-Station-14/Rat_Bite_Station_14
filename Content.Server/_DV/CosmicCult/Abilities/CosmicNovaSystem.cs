@@ -18,7 +18,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicNovaSystem : EntitySystem
+public sealed partial class CosmicNovaSystem : EntitySystem
 {
     [Dependency] private CosmicCultSystem _cult = default!;
     [Dependency] private DamageableSystem _damageable = default!;

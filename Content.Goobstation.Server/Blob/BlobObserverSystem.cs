@@ -26,7 +26,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.Blob;
 
-public sealed class BlobObserverSystem : SharedBlobObserverSystem
+public sealed partial class BlobObserverSystem : SharedBlobObserverSystem
 {
     [Dependency] private readonly ActionsSystem _action = default!;
     [Dependency] private readonly BlobCoreSystem _blobCoreSystem = default!;

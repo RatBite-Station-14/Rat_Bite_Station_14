@@ -8,7 +8,7 @@ using Content.Shared.Inventory.Events;
 
 namespace Content.Shared.Heretic.Systems;
 
-public sealed class HereticMagicItemSystem : EntitySystem
+public sealed partial class HereticMagicItemSystem : EntitySystem
 {
     [Dependency] private readonly SharedHereticSystem _heretic = default!;
 

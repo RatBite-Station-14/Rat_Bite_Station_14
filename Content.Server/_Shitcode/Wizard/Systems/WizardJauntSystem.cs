@@ -11,7 +11,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class WizardJauntSystem : EntitySystem
+public sealed partial class WizardJauntSystem : EntitySystem
 {
     [Dependency] private TransformSystem _transform = default!;
     [Dependency] private AudioSystem _audio = default!;

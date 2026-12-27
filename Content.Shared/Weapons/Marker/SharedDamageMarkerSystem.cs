@@ -15,7 +15,7 @@ using Content.Shared._Lavaland.Mobs;
 using Content.Shared._Shitmed.Damage; // Shitmed Change
 namespace Content.Shared.Weapons.Marker;
 
-public abstract class SharedDamageMarkerSystem : EntitySystem
+public abstract partial class SharedDamageMarkerSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _netManager = default!;

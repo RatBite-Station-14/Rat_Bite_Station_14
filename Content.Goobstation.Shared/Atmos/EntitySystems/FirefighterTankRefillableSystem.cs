@@ -16,7 +16,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Goobstation.Shared.Atmos.Systems;
 
-public sealed class FirefighterTankRefillableSystem : EntitySystem
+public sealed partial class FirefighterTankRefillableSystem : EntitySystem
 {
     [Dependency] private readonly InventorySystem _inventory = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;

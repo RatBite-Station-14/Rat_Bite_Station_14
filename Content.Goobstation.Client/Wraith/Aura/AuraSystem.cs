@@ -9,7 +9,7 @@ namespace Content.Goobstation.Client.Wraith.Aura;
 /// <summary>
 /// This be handling your aura 🥀
 /// </summary>
-public sealed class AuraSystem : EntitySystem
+public sealed partial class AuraSystem : EntitySystem
 {
     private static readonly ProtoId<ShaderPrototype> Shader = "Aura";
 

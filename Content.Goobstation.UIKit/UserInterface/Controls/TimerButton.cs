@@ -3,7 +3,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.UIKit.UserInterface.Controls;
 
-public sealed class TimerButton : Button
+public sealed partial class TimerButton : Button
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

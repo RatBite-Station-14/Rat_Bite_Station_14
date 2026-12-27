@@ -11,7 +11,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Weapons.CounterattackWeapon;
 
-public sealed class CounterattackWeaponSystem : EntitySystem
+public sealed partial class CounterattackWeaponSystem : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _container = default!;
     [Dependency] private readonly UseDelaySystem _delay = default!;

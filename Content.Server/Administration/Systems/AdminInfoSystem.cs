@@ -7,7 +7,7 @@ using Content.Shared.Database;
 
 namespace Content.Server.Administration.Systems;
 
-public sealed class AdminInfoSystem : EntitySystem
+public sealed partial class AdminInfoSystem : EntitySystem
 {
     [Dependency] private IAdminLogManager _adminLog = default!;
     [Dependency] private IChatManager _chatManager = default!;

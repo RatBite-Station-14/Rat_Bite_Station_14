@@ -9,7 +9,7 @@ using Content.Server.Disposal.Unit;
 
 namespace Content.Goobstation.Server.Disposals;
 
-public sealed class DisposalSignalSystem : EntitySystem
+public sealed partial class DisposalSignalSystem : EntitySystem
 {
     [Dependency] private readonly DisposalUnitSystem _disposal = default!;
     [Dependency] private readonly PowerReceiverSystem _power = default!;

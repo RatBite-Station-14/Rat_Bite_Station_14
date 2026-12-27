@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.ChronoLegionnaire.Systems;
 
-public sealed class TimelineDisruptorSystem : SharedTimelineDisruptorSystem
+public sealed partial class TimelineDisruptorSystem : SharedTimelineDisruptorSystem
 {
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
     [Dependency] private readonly SharedAudioSystem _audioSystem = default!;

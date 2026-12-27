@@ -6,7 +6,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Goobstation.Server.PhaseShift;
 
-public sealed class PhaseShiftSystem : SharedPhaseShiftSystem
+public sealed partial class PhaseShiftSystem : SharedPhaseShiftSystem
 {
     [Dependency] private readonly VisibilitySystem _visibilitySystem = default!;
 

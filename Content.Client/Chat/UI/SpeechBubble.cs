@@ -14,7 +14,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Chat.UI
 {
-    public abstract class SpeechBubble : Control
+    public abstract partial class SpeechBubble : Control
     {
         // Ratbite
         public static readonly Type[] AllowedTags =

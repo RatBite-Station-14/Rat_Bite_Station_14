@@ -12,7 +12,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.PreAscension;
 /// <summary>
 /// This handles Shadow Walk!
 /// </summary>
-public sealed class ShadowlingShadowWalkSystem : EntitySystem
+public sealed partial class ShadowlingShadowWalkSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedStealthSystem _stealth = default!;

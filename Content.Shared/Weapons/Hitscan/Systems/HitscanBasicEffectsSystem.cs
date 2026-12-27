@@ -7,7 +7,7 @@ using Robust.Shared.Player;
 
 namespace Content.Shared.Weapons.Hitscan.Systems;
 
-public sealed class HitscanBasicEffectsSystem : EntitySystem
+public sealed partial class HitscanBasicEffectsSystem : EntitySystem
 {
     [Dependency] private readonly SharedColorFlashEffectSystem _color = default!;
     [Dependency] private readonly SharedGunSystem _gun = default!;

@@ -3,7 +3,7 @@ using Content.Shared.Radio.Components;
 
 namespace Content.Shared.Radio.EntitySystems;
 
-public abstract class SharedRadioDeviceSystem : EntitySystem
+public abstract partial class SharedRadioDeviceSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
@@ -50,4 +50,3 @@ public abstract class SharedRadioDeviceSystem : EntitySystem
     }
     #endregion
 }
-

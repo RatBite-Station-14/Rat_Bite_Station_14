@@ -33,7 +33,7 @@ namespace Content.Server.Objectives;
 
 // heavily edited by goobstation contributor gang
 // if you wanna upstream something think twice
-public sealed class ObjectivesSystem : SharedObjectivesSystem
+public sealed partial class ObjectivesSystem : SharedObjectivesSystem
 {
     [Dependency] private GameTicker _gameTicker = default!;
     [Dependency] private IPrototypeManager _prototypeManager = default!;

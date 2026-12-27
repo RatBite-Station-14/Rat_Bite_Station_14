@@ -14,7 +14,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._Goobstation.Wizard.SupermatterHalberd;
 
-public sealed class SupermatterHalberdSystem : EntitySystem
+public sealed partial class SupermatterHalberdSystem : EntitySystem
 {
     [Dependency] private readonly ISharedAdminLogManager _admin = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;

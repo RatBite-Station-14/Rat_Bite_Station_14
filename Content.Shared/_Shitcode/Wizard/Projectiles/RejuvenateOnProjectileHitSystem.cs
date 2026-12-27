@@ -10,7 +10,7 @@ using Content.Shared.Whitelist;
 
 namespace Content.Shared._Goobstation.Wizard.Projectiles;
 
-public sealed class RejuvenateOnProjectileHitSystem : EntitySystem
+public sealed partial class RejuvenateOnProjectileHitSystem : EntitySystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly DamageableSystem _damageable = default!;

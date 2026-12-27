@@ -8,7 +8,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Shared._Lavaland.DeployableGrid;
 
-public abstract class SharedDeployableGridSystem : EntitySystem
+public abstract partial class SharedDeployableGridSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;

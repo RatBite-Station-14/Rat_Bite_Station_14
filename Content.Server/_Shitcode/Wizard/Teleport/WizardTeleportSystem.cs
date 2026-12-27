@@ -25,7 +25,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Wizard.Teleport;
 
-public sealed class WizardTeleportSystem : SharedWizardTeleportSystem
+public sealed partial class WizardTeleportSystem : SharedWizardTeleportSystem
 {
     [Dependency] private UserInterfaceSystem _uiSystem = default!;
     [Dependency] private EntityLookupSystem _lookup = default!;

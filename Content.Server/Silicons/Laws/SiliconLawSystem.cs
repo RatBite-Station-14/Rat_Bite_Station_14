@@ -42,7 +42,7 @@ using Content.Shared.Tag;
 using Content.Shared._CorvaxNext.Silicons.Borgs.Components;
 namespace Content.Server.Silicons.Laws;
 
-public sealed class SiliconLawSystem : SharedSiliconLawSystem
+public sealed partial class SiliconLawSystem : SharedSiliconLawSystem
 {
     [Dependency] private IChatManager _chatManager = default!;
     [Dependency] private IAdminLogManager _adminLogger = default!; // goob logging

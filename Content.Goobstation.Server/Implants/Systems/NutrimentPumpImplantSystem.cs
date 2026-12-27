@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.Implants.Systems;
 
-public sealed class NutrimentPumpImplantSystem : EntitySystem
+public sealed partial class NutrimentPumpImplantSystem : EntitySystem
 {
     [Dependency] private readonly HungerSystem _hunger = default!;
     [Dependency] private readonly ThirstSystem _thirst = default!;

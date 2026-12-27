@@ -8,7 +8,7 @@ using Robust.Shared.Map;
 
 namespace Content.Client._Shitcode.Heretic;
 
-public sealed class StarGazerSystem : SharedStarGazerSystem
+public sealed partial class StarGazerSystem : SharedStarGazerSystem
 {
     [Dependency] private readonly IPlayerManager _player = default!;
     [Dependency] private readonly IEyeManager _eye = default!;

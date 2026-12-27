@@ -6,7 +6,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public sealed class VelocityModifierContactsSystem : EntitySystem
+public sealed partial class VelocityModifierContactsSystem : EntitySystem
 {
     [Dependency] private readonly SharedPhysicsSystem _physics = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;

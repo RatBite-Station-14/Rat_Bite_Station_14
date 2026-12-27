@@ -9,7 +9,7 @@ using Content.Shared.Weapons.Melee.Events;
 
 namespace Content.Goobstation.Shared.ContractorBaton;
 
-public sealed class StungBorgsOnHitSystem : EntitySystem
+public sealed partial class StungBorgsOnHitSystem : EntitySystem
 {
     [Dependency] private readonly ItemToggleSystem _toggle = default!;
     [Dependency] private readonly SharedStunSystem _stun = default!;

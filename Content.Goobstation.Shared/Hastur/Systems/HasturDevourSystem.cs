@@ -12,7 +12,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Goobstation.Shared.Hastur.Systems;
 
-public sealed class HasturDevourSystem : EntitySystem
+public sealed partial class HasturDevourSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

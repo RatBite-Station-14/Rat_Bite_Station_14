@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Client.Blob;
 
-public sealed class BlobObserverSystem : SharedBlobObserverSystem
+public sealed partial class BlobObserverSystem : SharedBlobObserverSystem
 {
     [Dependency] private readonly ILightManager _lightManager = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

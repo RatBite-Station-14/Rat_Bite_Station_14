@@ -12,7 +12,7 @@ using InternalsComponent = Content.Shared.Body.Components.InternalsComponent;
 
 namespace Content.Shared.Atmos.EntitySystems;
 
-public abstract class SharedGasTankSystem : EntitySystem
+public abstract partial class SharedGasTankSystem : EntitySystem
 {
     [Dependency] private   readonly SharedActionsSystem _actions = default!;
     [Dependency] private   readonly SharedAudioSystem _audio = default!;

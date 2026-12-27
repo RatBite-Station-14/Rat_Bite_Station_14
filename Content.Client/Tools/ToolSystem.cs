@@ -9,7 +9,7 @@ using SharedToolSystem = Content.Shared.Tools.Systems.SharedToolSystem;
 
 namespace Content.Client.Tools
 {
-    public sealed class ToolSystem : SharedToolSystem
+    public sealed partial class ToolSystem : SharedToolSystem
     {
         [Dependency] private readonly SpriteSystem _sprite = default!;
 

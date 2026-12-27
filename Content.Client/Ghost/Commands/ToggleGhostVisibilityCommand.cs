@@ -4,7 +4,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Ghost.Commands;
 
-public sealed class ToggleGhostVisibilityCommand : LocalizedEntityCommands
+public sealed partial class ToggleGhostVisibilityCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly GhostSystem _ghost = default!;
 

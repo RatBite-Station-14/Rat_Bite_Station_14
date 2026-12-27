@@ -21,7 +21,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Goobstation.Server.Footprints;
 
-public sealed class FootprintSystem : EntitySystem
+public sealed partial class FootprintSystem : EntitySystem
 {
     [Dependency] private readonly TransformSystem _transform = default!;
     [Dependency] private readonly SharedMapSystem _map = default!;

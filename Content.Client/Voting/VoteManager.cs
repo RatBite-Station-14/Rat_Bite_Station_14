@@ -27,7 +27,7 @@ namespace Content.Client.Voting
         event Action CanCallStandardVotesChanged;
     }
 
-    public sealed class VoteManager : IVoteManager
+    public sealed partial class VoteManager : IVoteManager
     {
         [Dependency] private readonly IAudioManager _audio = default!;
         [Dependency] private readonly IBaseClient _client = default!;

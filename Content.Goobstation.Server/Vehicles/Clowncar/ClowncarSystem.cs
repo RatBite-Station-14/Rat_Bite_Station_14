@@ -17,7 +17,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Goobstation.Server.Vehicles.Clowncar;
 
-public sealed class ClowncarSystem : SharedClowncarSystem
+public sealed partial class ClowncarSystem : SharedClowncarSystem
 {
     [Dependency] private readonly ChatSystem _chatSystem = default!;
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Impstation.TooShortForUI;
 
-public sealed class TooShortForUI : EntitySystem
+public sealed partial class TooShortForUI : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _net = default!;

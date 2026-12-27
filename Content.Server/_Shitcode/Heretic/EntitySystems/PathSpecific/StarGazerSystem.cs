@@ -30,7 +30,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._Shitcode.Heretic.EntitySystems.PathSpecific;
 
-public sealed class StarGazerSystem : SharedStarGazerSystem
+public sealed partial class StarGazerSystem : SharedStarGazerSystem
 {
     [Dependency] private PvsOverrideSystem _pvs = default!;
     [Dependency] private EntityLookupSystem _lookup = default!;

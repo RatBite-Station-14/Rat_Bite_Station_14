@@ -12,7 +12,7 @@ using Content.Shared.Stunnable;
 // This shit is heavy goob edit god help you, if you are upstreaming take upstream and fix it later.
 namespace Content.Goobstation.Shared.Traits.Systems;
 
-public sealed class LegsParalyzedSystem : EntitySystem
+public sealed partial class LegsParalyzedSystem : EntitySystem
 {
     [Dependency] private readonly MovementSpeedModifierSystem _movementSpeedModifierSystem = default!;
     [Dependency] private readonly StandingStateSystem _standingSystem = default!;

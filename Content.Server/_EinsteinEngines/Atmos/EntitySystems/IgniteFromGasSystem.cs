@@ -17,7 +17,7 @@ using Content.Shared.Mobs.Components;
 
 namespace Content.Server._EinsteinEngines.Atmos.EntitySystems;
 
-public sealed class IgniteFromGasSystem : EntitySystem
+public sealed partial class IgniteFromGasSystem : EntitySystem
 {
     [Dependency] private SharedBodySystem _body = default!;
     [Dependency] private InventorySystem _inventory = default!;

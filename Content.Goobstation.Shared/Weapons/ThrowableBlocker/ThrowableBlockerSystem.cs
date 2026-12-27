@@ -17,7 +17,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Goobstation.Shared.Weapons.ThrowableBlocker;
 
-public sealed class ThrowableBlockerSystem : EntitySystem
+public sealed partial class ThrowableBlockerSystem : EntitySystem
 {
     [Dependency] private readonly ItemToggleSystem _toggle = default!;
     [Dependency] private readonly SharedHandsSystem _hands = default!;

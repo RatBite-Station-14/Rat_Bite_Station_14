@@ -9,7 +9,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Server._Lavaland.Weapons.Ranged;
 
-public sealed class GunUpgradesSystem : SharedGunUpgradesSystem
+public sealed partial class GunUpgradesSystem : SharedGunUpgradesSystem
 {
     [Dependency] private PressureEfficiencyChangeSystem _pressure = default!;
 

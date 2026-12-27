@@ -8,7 +8,7 @@ using Robust.Shared.Random;                     //skill issue.
 // todo: clean these usings
 namespace Content.Goobstation.Server.NTR.Documents
 {
-    public sealed class RandomDocumentSystem : EntitySystem
+    public sealed partial class RandomDocumentSystem : EntitySystem
     {
         [Dependency] private readonly ILocalizationManager _loc = default!;
         [Dependency] private readonly IRobustRandom _random = default!;

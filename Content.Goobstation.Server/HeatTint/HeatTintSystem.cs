@@ -6,7 +6,7 @@ using Content.Shared.Temperature.Components;
 
 namespace Content.Goobstation.Server.HeatTint;
 
-public sealed class HeatTintSystem : SharedHeatTintSystem
+public sealed partial class HeatTintSystem : SharedHeatTintSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 

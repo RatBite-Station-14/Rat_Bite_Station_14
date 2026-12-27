@@ -26,7 +26,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public abstract class SharedStarMarkSystem : EntitySystem
+public abstract partial class SharedStarMarkSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;

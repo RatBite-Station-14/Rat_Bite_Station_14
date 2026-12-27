@@ -7,7 +7,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Commands;
 
-public sealed class GroupingEntityMenuCommand : LocalizedCommands
+public sealed partial class GroupingEntityMenuCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;
 

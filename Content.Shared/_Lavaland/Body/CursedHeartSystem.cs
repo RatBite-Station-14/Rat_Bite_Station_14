@@ -17,7 +17,7 @@ using Content.Shared._Shitmed.Damage; // Shitmed Change
 namespace Content.Shared._Lavaland.Body;
 
 // TODO: Use Shitmed instead of Shitcode
-public sealed class CursedHeartSystem : EntitySystem
+public sealed partial class CursedHeartSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

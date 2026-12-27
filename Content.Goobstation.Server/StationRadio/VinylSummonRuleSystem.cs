@@ -24,7 +24,7 @@ namespace Content.Goobstation.Server.StationRadio;
 /// <summary>
 /// System that handles spawning game rules when vinyl disks finish playing.
 /// </summary>
-public sealed class VinylSummonRuleSystem : EntitySystem
+public sealed partial class VinylSummonRuleSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

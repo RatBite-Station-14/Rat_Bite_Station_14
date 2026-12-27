@@ -4,7 +4,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Audio;
 
-public sealed class AmbientOverlayCommand : LocalizedEntityCommands
+public sealed partial class AmbientOverlayCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly AmbientSoundSystem _ambient = default!;
 

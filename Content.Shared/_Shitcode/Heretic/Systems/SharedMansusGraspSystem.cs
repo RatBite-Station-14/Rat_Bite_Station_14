@@ -31,7 +31,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public abstract class SharedMansusGraspSystem : EntitySystem
+public abstract partial class SharedMansusGraspSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IComponentFactory _compFactory = default!;

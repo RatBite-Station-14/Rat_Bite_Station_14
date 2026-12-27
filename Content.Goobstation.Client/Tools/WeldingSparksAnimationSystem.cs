@@ -8,7 +8,7 @@ using System.Numerics;
 
 namespace Content.Goobstation.Client.Tools;
 
-public sealed class WeldingSparksAnimationSystem : EntitySystem
+public sealed partial class WeldingSparksAnimationSystem : EntitySystem
 {
     [Dependency] private readonly AnimationPlayerSystem _animation = default!;
     [Dependency] private readonly IEyeManager _eyeManager = default!;

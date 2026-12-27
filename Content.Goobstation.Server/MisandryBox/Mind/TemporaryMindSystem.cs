@@ -16,7 +16,7 @@ namespace Content.Goobstation.Server.MisandryBox.Mind;
 /// disposable one for a temporary body. On cleanup the disposable mind is deleted
 /// and the player reconnects to their original mind, preserving all roles and objectives.
 /// </summary>
-public sealed class TemporaryMindSystem : EntitySystem
+public sealed partial class TemporaryMindSystem : EntitySystem
 {
     [Dependency] private readonly MindSystem _mind = default!;
     [Dependency] private readonly MindExamineSystem _mindEx = default!;

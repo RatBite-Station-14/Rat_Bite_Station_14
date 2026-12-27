@@ -7,7 +7,7 @@ using Content.Shared.Throwing;
 
 namespace Content.Shared._White.Collision.Blur;
 
-public sealed class BlurOnCollideSystem : EntitySystem
+public sealed partial class BlurOnCollideSystem : EntitySystem
 {
     [Dependency] private readonly StatusEffectsSystem _statusEffects = default!;
 

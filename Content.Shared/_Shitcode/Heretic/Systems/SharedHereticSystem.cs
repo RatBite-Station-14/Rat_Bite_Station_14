@@ -6,7 +6,7 @@ using Content.Shared.Mind;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public abstract class SharedHereticSystem : EntitySystem
+public abstract partial class SharedHereticSystem : EntitySystem
 {
     [Dependency] private readonly SharedMindSystem _mind = default!;
 

@@ -10,7 +10,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Shared._EinsteinEngines.Items;
 
-public sealed class RestrictedMeleeSystem : EntitySystem
+public sealed partial class RestrictedMeleeSystem : EntitySystem
 {
     [Dependency] private readonly SharedStunSystem _stun = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

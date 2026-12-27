@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DV.CosmicCult;
 
-public sealed class CosmicGlyphSystem : SharedCosmicGlyphSystem
+public sealed partial class CosmicGlyphSystem : SharedCosmicGlyphSystem
 {
     [Dependency] private DamageableSystem _damageable = default!;
     [Dependency] private EntityLookupSystem _lookup = default!;

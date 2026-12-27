@@ -16,7 +16,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Chemistry.Visualizers;
 
-public sealed class SolutionContainerVisualsSystem : VisualizerSystem<SolutionContainerVisualsComponent>
+public sealed partial class SolutionContainerVisualsSystem : VisualizerSystem<SolutionContainerVisualsComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly ItemSystem _itemSystem = default!;
@@ -183,7 +183,7 @@ public sealed class SolutionContainerVisualsSystem : VisualizerSystem<SolutionCo
         if (itemSlotsComponent == null) return false;
 
         var slot = itemSlotsComponent.Slots[insertedItemSlotID];
-        var insertedUid = slot.Item;  //Uid of item (beaker for example) inserted into machine 
+        var insertedUid = slot.Item;  //Uid of item (beaker for example) inserted into machine
 
         if (insertedUid == null ||
             // Ratbite edit: No need to assume that it's a beaker

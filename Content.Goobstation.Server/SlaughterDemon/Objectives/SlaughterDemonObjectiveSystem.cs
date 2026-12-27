@@ -16,7 +16,7 @@ namespace Content.Goobstation.Server.SlaughterDemon.Objectives;
 /// <summary>
 /// A lot of the objectives are fluff. The actual ones are listed in this system.
 /// </summary>
-public sealed class SlaughterDemonObjectiveSystem : EntitySystem
+public sealed partial class SlaughterDemonObjectiveSystem : EntitySystem
 {
     [Dependency] private readonly NumberObjectiveSystem _number = default!;
     [Dependency] private readonly TargetObjectiveSystem _target = default!;

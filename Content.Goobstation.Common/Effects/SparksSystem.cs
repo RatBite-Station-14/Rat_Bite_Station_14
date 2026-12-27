@@ -10,7 +10,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Common.Effects;
 
-public sealed class SparksSystem : EntitySystem
+public sealed partial class SparksSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

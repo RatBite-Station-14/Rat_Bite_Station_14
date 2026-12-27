@@ -4,7 +4,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._DV.CosmicCult;
 
-public abstract class SharedCosmicGlyphSystem : EntitySystem
+public abstract partial class SharedCosmicGlyphSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly SharedCosmicCultSystem _cosmicCult = default!;

@@ -15,7 +15,7 @@ namespace Content.Goobstation.Shared.Wraith.Systems;
 /// This handles the command ability of Wraith.
 /// Hurls a few nearby loose objects at the chosen target.
 /// </summary>
-public sealed class WraithCommandSystem : EntitySystem
+public sealed partial class WraithCommandSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookupSystem = default!;
     [Dependency] private readonly ThrowingSystem _throwingSystem = default!;

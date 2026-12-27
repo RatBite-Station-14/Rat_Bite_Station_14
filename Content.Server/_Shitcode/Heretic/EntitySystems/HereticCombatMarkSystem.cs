@@ -26,7 +26,7 @@ using Content.Shared.Stunnable;
 
 namespace Content.Server.Heretic.EntitySystems;
 
-public sealed class HereticCombatMarkSystem : SharedHereticCombatMarkSystem
+public sealed partial class HereticCombatMarkSystem : SharedHereticCombatMarkSystem
 {
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SharedDoorSystem _door = default!;

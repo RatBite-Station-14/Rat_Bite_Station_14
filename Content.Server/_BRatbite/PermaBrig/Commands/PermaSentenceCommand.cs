@@ -14,7 +14,7 @@ using Robust.Shared.Player;
 namespace Content.Server._BRatbite.PermaBrig.Commands
 {
     [AnyCommand]
-    public sealed class PermaSentenceCommand : IConsoleCommand
+    public sealed partial class PermaSentenceCommand : IConsoleCommand
     {
         [Dependency] private PermaBrigManager _permaBrigManager = default!;
         [Dependency] private IChatManager _chatManager = default!;
@@ -118,7 +118,7 @@ namespace Content.Server._BRatbite.PermaBrig.Commands
     }
 
     [AdminCommand(AdminFlags.Ban)]
-    public sealed class PermaSentenceAddCommand : IConsoleCommand
+    public sealed partial class PermaSentenceAddCommand : IConsoleCommand
     {
         [Dependency] private PermaBrigManager _permaBrigManager = default!;
         [Dependency] private IChatManager _chatManager = default!;
@@ -180,7 +180,7 @@ namespace Content.Server._BRatbite.PermaBrig.Commands
     }
 
     [AdminCommand(AdminFlags.Ban)]
-    public sealed class PermaSentenceRemoveCommand : IConsoleCommand
+    public sealed partial class PermaSentenceRemoveCommand : IConsoleCommand
     {
         [Dependency] private PermaBrigManager _permaBrigManager = default!;
         [Dependency] private IChatManager _chatManager = default!;
@@ -241,7 +241,7 @@ namespace Content.Server._BRatbite.PermaBrig.Commands
     }
 
     [AdminCommand(AdminFlags.Ban)]
-    public sealed class PermaSentenceSetCommand : IConsoleCommand
+    public sealed partial class PermaSentenceSetCommand : IConsoleCommand
     {
         [Dependency] private PermaBrigManager _permaBrigManager = default!;
         [Dependency] private IChatManager _chatManager = default!;
@@ -303,7 +303,7 @@ namespace Content.Server._BRatbite.PermaBrig.Commands
     }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class PermaSentenceInpatientCommand : IConsoleCommand
+public sealed partial class PermaSentenceInpatientCommand : IConsoleCommand
 {
         [Dependency] private PermaBrigManager _permaBrigManager = default!;
         [Dependency] private IChatManager _chatManager = default!;
@@ -390,7 +390,7 @@ public sealed class PermaSentenceInpatientCommand : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class PermaQueueCommand : IConsoleCommand
+public sealed partial class PermaQueueCommand : IConsoleCommand
 {
         [Dependency] private IEntitySystemManager _systems = default!;
 

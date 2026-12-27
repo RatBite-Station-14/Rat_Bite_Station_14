@@ -7,7 +7,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Client.Polls;
 
-public sealed class PollBoothSystem : EntitySystem
+public sealed partial class PollBoothSystem : EntitySystem
 {
     [Dependency] private readonly IUserInterfaceManager _ui = default!;
     [Dependency] private readonly PollManager _polls = default!;

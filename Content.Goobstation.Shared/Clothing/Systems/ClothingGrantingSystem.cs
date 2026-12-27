@@ -8,7 +8,7 @@ using Robust.Shared.Serialization.Manager;
 
 namespace Content.Goobstation.Shared.Clothing.Systems;
 
-public sealed class ClothingGrantingSystem : EntitySystem
+public sealed partial class ClothingGrantingSystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _componentFactory = default!;
     [Dependency] private readonly ISerializationManager _serializationManager = default!;

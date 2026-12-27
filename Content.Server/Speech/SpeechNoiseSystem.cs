@@ -19,7 +19,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Server.Speech
 {
-    public sealed class SpeechSoundSystem : EntitySystem
+    public sealed partial class SpeechSoundSystem : EntitySystem
     {
         [Dependency] private IConfigurationManager _cfg = default!; // Goob
         [Dependency] private IGameTiming _gameTiming = default!;

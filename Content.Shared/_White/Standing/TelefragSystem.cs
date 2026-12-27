@@ -7,7 +7,7 @@ using Robust.Shared.Map;
 
 namespace Content.Shared._White.Standing;
 
-public sealed class TelefragSystem : EntitySystem
+public sealed partial class TelefragSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly StandingStateSystem _standing = default!;

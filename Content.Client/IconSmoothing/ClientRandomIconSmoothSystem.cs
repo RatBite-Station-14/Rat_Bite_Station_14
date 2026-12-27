@@ -5,7 +5,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.IconSmoothing;
 
-public sealed class ClientRandomIconSmoothSystem : SharedRandomIconSmoothSystem
+public sealed partial class ClientRandomIconSmoothSystem : SharedRandomIconSmoothSystem
 {
     [Dependency] private readonly IconSmoothSystem _iconSmooth = default!;
     [Dependency] private readonly AppearanceSystem _appearance = default!;

@@ -10,7 +10,7 @@ using Content.Shared.Speech.Muting;
 
 namespace Content.Goobstation.Server.Mimery;
 
-public sealed class MimeFuckYouSystem : EntitySystem
+public sealed partial class MimeFuckYouSystem : EntitySystem
 {
     [Dependency] private readonly LanguageSystem _languages = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;

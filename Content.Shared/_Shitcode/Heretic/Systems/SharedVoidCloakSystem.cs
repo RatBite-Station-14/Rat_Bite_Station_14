@@ -11,7 +11,7 @@ using Robust.Shared.Network;
 
 namespace Content.Shared._Goobstation.Heretic.Systems;
 
-public abstract class SharedVoidCloakSystem : EntitySystem
+public abstract partial class SharedVoidCloakSystem : EntitySystem
 {
     [Dependency] private readonly ClothingSystem _clothing = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

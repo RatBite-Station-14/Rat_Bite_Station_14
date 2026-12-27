@@ -9,7 +9,7 @@ using System.Linq;
 
 namespace Content.Shared._BRatbite.Body;
 
-public sealed class HealBoneSystem : EntitySystem
+public sealed partial class HealBoneSystem : EntitySystem
 {
     [Dependency] private readonly TraumaSystem _traumaSystem = default!;
     [Dependency] private readonly WoundSystem _woundSystem = default!;

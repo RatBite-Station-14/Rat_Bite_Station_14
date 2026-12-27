@@ -14,7 +14,7 @@ namespace Content.Goobstation.Shared.Enchanting.Components;
 /// <summary>
 /// Relays events from enchanted items to their enchants.
 /// </summary>
-public sealed class EnchantRelaySystem : EntitySystem
+public sealed partial class EnchantRelaySystem : EntitySystem
 {
     [Dependency] private readonly InventorySystem _inventory = default!;
 

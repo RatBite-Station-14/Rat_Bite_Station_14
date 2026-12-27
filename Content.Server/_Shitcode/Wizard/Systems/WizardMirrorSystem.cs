@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class WizardMirrorSystem : SharedWizardMirrorSystem
+public sealed partial class WizardMirrorSystem : SharedWizardMirrorSystem
 {
     [Dependency] private IPrototypeManager _proto = default!;
     [Dependency] private HumanoidAppearanceSystem _humanoid = default!;

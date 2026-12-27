@@ -6,7 +6,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._BRatbite.Speech.EntitySystems;
 
-public sealed class KetamineSlurredSystem : EntitySystem
+public sealed partial class KetamineSlurredSystem : EntitySystem
 {
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private SharedSolutionContainerSystem _solutions = default!;

@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.MisandryBox.Appender;
 
-public sealed class AccountAppenderSystem : EntitySystem
+public sealed partial class AccountAppenderSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
 

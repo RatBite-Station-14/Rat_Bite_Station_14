@@ -17,7 +17,7 @@ using Robust.Shared.Threading;
 
 namespace Content.Shared.Physics.Controllers;
 
-public abstract class SharedConveyorController : VirtualController
+public abstract partial class SharedConveyorController : VirtualController
 {
     [Dependency] protected readonly SharedMapSystem MapSystem = default!;
     [Dependency] private   readonly IParallelManager _parallel = default!;

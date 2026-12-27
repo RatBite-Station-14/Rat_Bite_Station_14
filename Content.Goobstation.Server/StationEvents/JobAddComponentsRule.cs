@@ -11,7 +11,7 @@ using Robust.Server.Player;
 
 namespace Content.Goobstation.Server.StationEvents;
 
-public sealed class JobAddComponentsRule : StationEventSystem<JobAddComponentsRuleComponent>
+public sealed partial class JobAddComponentsRule : StationEventSystem<JobAddComponentsRuleComponent>
 {
     [Dependency] private readonly IChatManager _chat = default!;
     [Dependency] private readonly SharedJobSystem _job = default!;

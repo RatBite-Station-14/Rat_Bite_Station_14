@@ -10,7 +10,7 @@ namespace Content.Goobstation.Shared.Wraith.WraithPoints;
 /// <summary>
 /// This handles the Wraith Points.
 /// </summary>
-public sealed class WraithPointsSystem : EntitySystem
+public sealed partial class WraithPointsSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;

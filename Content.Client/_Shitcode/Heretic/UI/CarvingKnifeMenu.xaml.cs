@@ -11,7 +11,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._Shitcode.Heretic.UI;
 
-public sealed class CarvingKnifeMenu : RadialMenu
+public sealed partial class CarvingKnifeMenu : RadialMenu
 {
     [Dependency] private readonly EntityManager _ent = default!;
     [Dependency] private readonly IPrototypeManager _prot = default!;

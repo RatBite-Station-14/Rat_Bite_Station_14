@@ -12,7 +12,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.Thrall;
 /// Guise makes you become invisible only in the dark.
 /// That doesn't mean it doesn't work on light, however.
 /// </summary>
-public sealed class ThrallGuiseSystem : EntitySystem
+public sealed partial class ThrallGuiseSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedStealthSystem _stealth = default!;

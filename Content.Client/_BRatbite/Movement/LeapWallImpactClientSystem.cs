@@ -3,7 +3,7 @@ using Content.Shared.Stunnable;
 
 namespace Content.Client._BRatbite.Movement;
 
-public sealed class LeapWallImpactClientSystem : EntitySystem
+public sealed partial class LeapWallImpactClientSystem : EntitySystem
 {
     [Dependency] private readonly SharedStunSystem _stun = default!;
 

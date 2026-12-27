@@ -7,7 +7,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.StationEvents.Events;
 
-public sealed class JobDistributionErrorRule : StationEventSystem<JobDistributionErrorRuleComponent>
+public sealed partial class JobDistributionErrorRule : StationEventSystem<JobDistributionErrorRuleComponent>
 {
     /// <summary>
     /// Early merged from wizden in pr #4677.

@@ -5,7 +5,7 @@ using Robust.Shared.Physics.Events;
 
 namespace Content.Goobstation.Shared.Wraith.Other;
 
-public sealed class DamageOnCollideSystem : EntitySystem
+public sealed partial class DamageOnCollideSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageable  = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;

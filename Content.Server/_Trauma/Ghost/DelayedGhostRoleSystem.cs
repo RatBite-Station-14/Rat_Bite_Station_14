@@ -10,7 +10,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Trauma.Server.Ghost;
 
-public sealed class DelayedGhostRoleSystem : EntitySystem
+public sealed partial class DelayedGhostRoleSystem : EntitySystem
 {
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private IGameTiming _timing = default!;

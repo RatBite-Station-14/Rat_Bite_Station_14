@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Electrocution;
 
-public sealed class ExplosiveShockSystem : EntitySystem
+public sealed partial class ExplosiveShockSystem : EntitySystem
 {
     [Dependency] private readonly SharedBodySystem _body = default!;
     [Dependency] private readonly DamageableSystem _damageable = default!;

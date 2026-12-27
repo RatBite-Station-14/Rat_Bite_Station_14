@@ -8,7 +8,7 @@ using Content.Shared.Stunnable;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicReturnSystem : EntitySystem
+public sealed partial class CosmicReturnSystem : EntitySystem
 {
     [Dependency] private DamageableSystem _damageable = default!;
     [Dependency] private SharedMindSystem _mind = default!;

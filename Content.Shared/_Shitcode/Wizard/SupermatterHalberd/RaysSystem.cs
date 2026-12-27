@@ -7,7 +7,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared._Goobstation.Wizard.SupermatterHalberd;
 
-public sealed class RaysSystem : EntitySystem
+public sealed partial class RaysSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

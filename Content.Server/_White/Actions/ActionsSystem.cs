@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._White.Actions;
 
-public sealed class ActionsSystem : EntitySystem
+public sealed partial class ActionsSystem : EntitySystem
 {
     [Dependency] private ITileDefinitionManager _tileDef = default!;
 

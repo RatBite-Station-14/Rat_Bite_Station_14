@@ -9,7 +9,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared.Weapons.Melee.EnergySword;
 
-public sealed class EnergySwordSystem : EntitySystem
+public sealed partial class EnergySwordSystem : EntitySystem
 {
     [Dependency] private readonly SharedRgbLightControllerSystem _rgbSystem = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

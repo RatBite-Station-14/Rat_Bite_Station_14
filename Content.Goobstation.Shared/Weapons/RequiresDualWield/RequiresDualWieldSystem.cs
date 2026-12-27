@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Weapons.RequiresDualWield;
 
-public sealed class RequiresDualWieldSystem : EntitySystem
+public sealed partial class RequiresDualWieldSystem : EntitySystem
 {
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

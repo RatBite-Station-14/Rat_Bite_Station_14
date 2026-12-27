@@ -20,7 +20,7 @@ using System.Linq;
 
 namespace Content.Goobstation.Shared.SpecialPassives.BoostedImmunity;
 
-public abstract class SharedBoostedImmunitySystem : EntitySystem
+public abstract partial class SharedBoostedImmunitySystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

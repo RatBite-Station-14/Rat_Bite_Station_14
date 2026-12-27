@@ -15,7 +15,7 @@ using Content.Shared.Silicons.Borgs.Components;
 
 namespace Content.Server._BRatbite.Traits;
 
-public sealed class NeurogenesisImperfectaSystem : EntitySystem
+public sealed partial class NeurogenesisImperfectaSystem : EntitySystem
 {
     [Dependency] private SharedBodySystem _body = default!;
     [Dependency] private SharedPopupSystem _popup = default!;

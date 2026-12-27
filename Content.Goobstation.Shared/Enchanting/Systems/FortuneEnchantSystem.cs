@@ -9,7 +9,7 @@ namespace Content.Goobstation.Shared.Enchanting.Systems;
 /// <summary>
 /// Handles events for <see cref="FortuneEnchantComponent"/>.
 /// </summary>
-public sealed class FortuneEnchantSystem : EntitySystem
+public sealed partial class FortuneEnchantSystem : EntitySystem
 {
     [Dependency] private readonly EnchantingSystem _enchanting = default!;
 

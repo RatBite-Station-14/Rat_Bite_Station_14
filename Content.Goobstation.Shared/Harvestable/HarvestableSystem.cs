@@ -7,7 +7,7 @@ namespace Content.Goobstation.Shared.Harvestable;
 /// <summary>
 /// "Click on me to get loot" behavior system
 /// </summary>
-public sealed class HarvestableSystem : EntitySystem
+public sealed partial class HarvestableSystem : EntitySystem
 {
     [Dependency] private readonly SharedHandsSystem _handSystem = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;

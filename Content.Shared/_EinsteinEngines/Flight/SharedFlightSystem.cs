@@ -26,7 +26,7 @@ using Robust.Shared.Physics.Systems;
 
 
 namespace Content.Shared._EinsteinEngines.Flight;
-public abstract class SharedFlightSystem : EntitySystem
+public abstract partial class SharedFlightSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
     [Dependency] private readonly SharedVirtualItemSystem _virtualItem = default!;

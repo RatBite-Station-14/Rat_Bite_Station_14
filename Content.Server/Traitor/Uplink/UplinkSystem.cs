@@ -16,7 +16,7 @@ namespace Content.Server.Traitor.Uplink;
 
 // goobstation - heavily edited. fuck newstore
 // do not touch unless you want to shoot yourself in the leg
-public sealed class UplinkSystem : EntitySystem
+public sealed partial class UplinkSystem : EntitySystem
 {
     [Dependency] private InventorySystem _inventorySystem = default!;
     [Dependency] private SharedHandsSystem _handsSystem = default!;

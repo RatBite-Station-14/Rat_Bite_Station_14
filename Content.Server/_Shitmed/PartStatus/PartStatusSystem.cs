@@ -29,7 +29,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Shitmed.PartStatus;
 
-public sealed class PartStatusSystem : EntitySystem
+public sealed partial class PartStatusSystem : EntitySystem
 {
     [Dependency] private WoundSystem _woundSystem = default!;
     [Dependency] private BodySystem _bodySystem = default!;

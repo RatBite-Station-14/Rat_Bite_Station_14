@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicImpositionSystem : EntitySystem
+public sealed partial class CosmicImpositionSystem : EntitySystem
 {
     [Dependency] private CosmicCultSystem _cult = default!;
     [Dependency] private IGameTiming _timing = default!;

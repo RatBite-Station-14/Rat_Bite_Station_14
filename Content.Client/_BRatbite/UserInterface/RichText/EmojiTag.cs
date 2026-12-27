@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 namespace Content.Client._BRatbite.UserInterface.RichText;
 
 [UsedImplicitly]
-public sealed class EmojiTag : IMarkupTagHandler
+public sealed partial class EmojiTag : IMarkupTagHandler
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IEntityManager _entMan = default!;

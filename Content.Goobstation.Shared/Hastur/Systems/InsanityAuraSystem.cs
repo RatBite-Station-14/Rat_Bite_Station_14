@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Shared.Hastur.Systems;
 
-public sealed class InsanityAuraSystem : EntitySystem
+public sealed partial class InsanityAuraSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedSolutionContainerSystem _solution = default!;

@@ -13,7 +13,7 @@ using Content.Shared.Database;
 
 namespace Content.Server._EinsteinEngines.TelescopicBaton;
 
-public sealed class KnockdownOnHitSystem : EntitySystem
+public sealed partial class KnockdownOnHitSystem : EntitySystem
 {
     [Dependency] private StunSystem _stun = default!;
     [Dependency] private MobStateSystem _mobState = default!; // Goobstation

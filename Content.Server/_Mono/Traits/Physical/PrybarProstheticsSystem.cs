@@ -18,7 +18,7 @@ namespace Content.Server._Mono.Traits.Physical;
 /// <summary>
 /// Handles replacing arms with JWL arms on spawn for entities with PrybarProstheticsComponent.
 /// </summary>
-public sealed class PrybarProstheticsSystem : EntitySystem
+public sealed partial class PrybarProstheticsSystem : EntitySystem
 {
     private const string LeftArmSlot = "left arm";
     private const string RightArmSlot = "right arm";

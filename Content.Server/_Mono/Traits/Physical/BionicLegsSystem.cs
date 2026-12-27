@@ -16,7 +16,7 @@ using Content.Shared.Standing;
 
 namespace Content.Server._Mono.Traits.Physical;
 
-public sealed class BionicLegsSystem : EntitySystem
+public sealed partial class BionicLegsSystem : EntitySystem
 {
     private const string LeftLegSlot = "left leg";
     private const string RightLegSlot = "right leg";

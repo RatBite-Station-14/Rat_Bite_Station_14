@@ -15,7 +15,7 @@ namespace Content.Goobstation.Shared.SlotMachine.CoinFlipper;
 /// <summary>
 /// This handles the coinflipper machine logic
 /// </summary>
-public sealed class CoinFlipperMachineSystem : EntitySystem
+public sealed partial class CoinFlipperMachineSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

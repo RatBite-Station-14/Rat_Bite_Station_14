@@ -15,7 +15,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.Ascension;
 /// The ascendance ability only forms the Ascension Egg.
 /// Other info about the Ascension Egg exists in its own system.
 /// </summary>
-public sealed class ShadowlingAscendanceSystem : EntitySystem
+public sealed partial class ShadowlingAscendanceSystem : EntitySystem
 {
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;

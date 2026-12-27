@@ -5,7 +5,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared._Goobstation.Wizard.HighFrequencyBlade;
 
-public sealed class RandomRotationSystem : EntitySystem
+public sealed partial class RandomRotationSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

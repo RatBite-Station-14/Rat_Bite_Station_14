@@ -27,7 +27,7 @@ using Content.Shared.Whitelist;
 namespace Content.Server._EinsteinEngines.Power;
 
 // Goobstation - Energycrit: Create SharedBatteryDrinkerSystem and Client BatteryDrinkerSystem so client can predict drink verbs
-public sealed class BatteryDrinkerSystem : SharedBatteryDrinkerSystem
+public sealed partial class BatteryDrinkerSystem : SharedBatteryDrinkerSystem
 {
     [Dependency] private SharedDoAfterSystem _doAfter = default!;
     [Dependency] private SharedAudioSystem _audio = default!;

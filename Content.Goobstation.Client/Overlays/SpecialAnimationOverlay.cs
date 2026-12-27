@@ -13,7 +13,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Client.Overlays;
 
-public sealed class SpecialAnimationOverlay : Overlay
+public sealed partial class SpecialAnimationOverlay : Overlay
 {
     [Dependency] private readonly IPlayerManager _player = default!;
     [Dependency] private readonly IResourceCache _cache = default!;

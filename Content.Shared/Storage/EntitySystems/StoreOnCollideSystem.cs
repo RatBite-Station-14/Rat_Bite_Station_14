@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Storage.EntitySystems;
 
-internal sealed class StoreOnCollideSystem : EntitySystem
+internal sealed partial class StoreOnCollideSystem : EntitySystem
 {
     [Dependency] private readonly SharedEntityStorageSystem _storage = default!;
     [Dependency] private readonly LockSystem _lock = default!;

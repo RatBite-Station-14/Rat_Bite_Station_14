@@ -24,7 +24,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Goobstation.Wizard.Traps;
 
-public abstract class SharedWizardTrapsSystem : EntitySystem
+public abstract partial class SharedWizardTrapsSystem : EntitySystem
 {
     [Dependency] protected readonly SharedAppearanceSystem Appearance = default!;
     [Dependency] private   readonly SharedTransformSystem _transform = default!;

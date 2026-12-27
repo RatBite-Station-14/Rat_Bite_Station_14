@@ -12,7 +12,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.SecondSkin;
 
-public sealed class DisgustSystem : EntitySystem
+public sealed partial class DisgustSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly AlertsSystem _alets = default!;

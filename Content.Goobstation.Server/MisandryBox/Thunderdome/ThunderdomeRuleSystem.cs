@@ -46,7 +46,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.MisandryBox.Thunderdome;
 
-public sealed class ThunderdomeRuleSystem : EntitySystem
+public sealed partial class ThunderdomeRuleSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

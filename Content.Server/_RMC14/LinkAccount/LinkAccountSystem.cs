@@ -18,7 +18,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._RMC14.LinkAccount;
 
-public sealed class LinkAccountSystem : EntitySystem
+public sealed partial class LinkAccountSystem : EntitySystem
 {
     [Dependency] private IConfigurationManager _config = default!;
     [Dependency] private IServerDbManager _db = default!;

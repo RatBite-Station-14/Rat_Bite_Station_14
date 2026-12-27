@@ -9,7 +9,7 @@ using Content.Shared.Whitelist;
 
 namespace Content.Goobstation.Shared.RandomizeMovementSpeed;
 
-public sealed class ItemRandomizeMovementSpeedSystem : EntitySystem
+public sealed partial class ItemRandomizeMovementSpeedSystem : EntitySystem
 {
     [Dependency] private readonly MovementSpeedModifierSystem _movementSpeedModifier = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

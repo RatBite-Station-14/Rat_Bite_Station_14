@@ -7,7 +7,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Factory.Plumbing;
 
-public sealed class PlumbingPumpSystem : EntitySystem
+public sealed partial class PlumbingPumpSystem : EntitySystem
 {
     [Dependency] private readonly ExclusiveSlotsSystem _exclusive = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

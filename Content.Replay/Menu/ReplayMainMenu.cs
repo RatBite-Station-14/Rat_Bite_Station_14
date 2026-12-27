@@ -24,7 +24,7 @@ namespace Content.Replay.Menu;
 /// <summary>
 /// Main menu screen for selecting and loading replays.
 /// </summary>
-public sealed class ReplayMainScreen : State
+public sealed partial class ReplayMainScreen : State
 {
     [Dependency] private readonly IResourceManager _resMan = default!;
     [Dependency] private readonly IComponentFactory _factory = default!;

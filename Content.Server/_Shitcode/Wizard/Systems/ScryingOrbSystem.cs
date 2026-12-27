@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class ScryingOrbSystem : SharedScryingOrbSystem
+public sealed partial class ScryingOrbSystem : SharedScryingOrbSystem
 {
     [Dependency] private SharedTransformSystem _transformSystem = default!;
     [Dependency] private SharedMindSystem _mind = default!;

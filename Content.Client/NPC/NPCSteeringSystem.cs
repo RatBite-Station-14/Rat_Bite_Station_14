@@ -11,7 +11,7 @@ using Robust.Shared.Enums;
 
 namespace Content.Client.NPC;
 
-public sealed class NPCSteeringSystem : SharedNPCSteeringSystem
+public sealed partial class NPCSteeringSystem : SharedNPCSteeringSystem
 {
     [Dependency] private readonly IOverlayManager _overlay = default!;
 

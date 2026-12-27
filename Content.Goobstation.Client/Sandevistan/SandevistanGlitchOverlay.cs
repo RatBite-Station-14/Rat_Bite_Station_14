@@ -5,7 +5,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Trauma.Client.Sandevistan;
 
-public sealed class SandevistanGlitchOverlay : Overlay
+public sealed partial class SandevistanGlitchOverlay : Overlay
 {
     private static readonly ProtoId<ShaderPrototype> Shader = "SandevistanGlitch";
 

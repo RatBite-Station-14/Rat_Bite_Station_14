@@ -18,7 +18,7 @@ namespace Content.Goobstation.Server.Shadowling.Systems.Abilities.Ascension;
 /// This handles the Annihilate abiltiy logic.
 /// Gib from afar!
 /// </summary>
-public sealed class ShadowlingAnnihilateSystem : EntitySystem
+public sealed partial class ShadowlingAnnihilateSystem : EntitySystem
 {
     [Dependency] private readonly BodySystem _body = default!;
     [Dependency] private readonly SharedActionsSystem _actions = default!;

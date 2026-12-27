@@ -27,7 +27,7 @@ using Robust.Shared.Spawners;
 
 namespace Content.Shared._Goobstation.Wizard.BindSoul;
 
-public abstract class SharedBindSoulSystem : EntitySystem
+public abstract partial class SharedBindSoulSystem : EntitySystem
 {
     [Dependency] protected readonly SharedTransformSystem TransformSystem = default!;
     [Dependency] protected readonly SharedMindSystem Mind = default!;

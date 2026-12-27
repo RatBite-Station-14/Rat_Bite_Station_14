@@ -28,7 +28,7 @@ using Content.Shared.Database;
 
 namespace Content.Shared.Implants;
 
-public abstract class SharedImplanterSystem : EntitySystem
+public abstract partial class SharedImplanterSystem : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _container = default!;
     [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;
@@ -379,7 +379,7 @@ public abstract class SharedImplanterSystem : EntitySystem
 
         Dirty(uid, component);
     }
-    
+
     // Funky edit - For reagent implanters
     private void TransferImplantSolution(EntityUid implanter, EntityUid implant)
     {

@@ -32,7 +32,7 @@ using Content.Shared.Mind.Components;
 
 namespace Content.Shared._DV.Carrying;
 
-public sealed class CarryingSystem : EntitySystem
+public sealed partial class CarryingSystem : EntitySystem
 {
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private readonly CarryingSlowdownSystem _slowdown = default!;

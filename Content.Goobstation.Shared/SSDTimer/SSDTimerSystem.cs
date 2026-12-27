@@ -6,11 +6,11 @@ using Robust.Shared.Configuration;
 
 namespace Content.Goobstation.Shared.SSDTimer;
 
-public sealed class SSDTimerSystem : EntitySystem
+public sealed partial class SSDTimerSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
-	
+
 	private float _icSsdSleepTime;
 
     public override void Initialize()
@@ -18,11 +18,11 @@ public sealed class SSDTimerSystem : EntitySystem
         base.Initialize();
 
         SubscribeLocalEvent<SSDIndicatorComponent, ExaminedEvent>(OnExamined);
-		
+
         _cfg.OnValueChanged(CCVars.ICSSDSleepTime, obj => _icSsdSleepTime = obj, true);
 
     }
-	
+
     private void OnExamined(EntityUid uid, SSDIndicatorComponent component, ExaminedEvent args)
     {
         if (!args.IsInDetailsRange || !component.IsSSD)

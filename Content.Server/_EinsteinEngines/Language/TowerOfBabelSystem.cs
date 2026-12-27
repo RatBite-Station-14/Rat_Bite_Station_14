@@ -5,7 +5,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._EinsteinEngines.Language;
 
-public sealed class TowerOfBabelSystem : EntitySystem
+public sealed partial class TowerOfBabelSystem : EntitySystem
 {
     [Dependency] private IPrototypeManager _prototype = default!;
 

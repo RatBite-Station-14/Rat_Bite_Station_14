@@ -10,7 +10,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client._Shitcode.Heretic;
 
-public sealed class RustRuneSystem : EntitySystem
+public sealed partial class RustRuneSystem : EntitySystem
 {
     [Dependency] private readonly TagSystem _tag = default!;
     [Dependency] private readonly SpriteSystem _spriteSystem = default!;

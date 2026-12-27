@@ -51,7 +51,7 @@ public abstract partial class InteractionAction
     /// <remarks>
     ///     To acquire a working instance of this class, allocate a new instance and use IoCManager.InjectDependencies().
     /// </remarks>
-    public sealed class VerbDependencies
+    public sealed partial class VerbDependencies
     {
         [Dependency] public readonly IEntityManager EntMan = default!;
         [Dependency] public readonly IPrototypeManager ProtoMan = default!;

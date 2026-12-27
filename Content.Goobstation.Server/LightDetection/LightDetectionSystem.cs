@@ -16,7 +16,7 @@ namespace Content.Goobstation.Server.LightDetection;
 /// This system detects if an entity is standing on light.
 /// It casts rays from the PointLight to the player.
 /// </summary>
-public sealed class LightDetectionSystem : SharedLightDetectionSystem
+public sealed partial class LightDetectionSystem : SharedLightDetectionSystem
 {
     [Dependency] private readonly SharedPhysicsSystem _physicsSystem = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

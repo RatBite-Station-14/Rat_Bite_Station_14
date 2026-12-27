@@ -8,7 +8,7 @@ using System.Numerics;
 
 namespace Content.Goobstation.Shared.Hastur.Systems;
 
-public sealed class OmnipresenceSystem : EntitySystem
+public sealed partial class OmnipresenceSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

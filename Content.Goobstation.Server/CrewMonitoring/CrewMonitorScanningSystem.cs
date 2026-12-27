@@ -13,7 +13,7 @@ using Content.Shared.Popups;
 
 namespace Content.Goobstation.Server.CrewMonitoring;
 
-public sealed class CrewMonitorScanningSystem : EntitySystem
+public sealed partial class CrewMonitorScanningSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;

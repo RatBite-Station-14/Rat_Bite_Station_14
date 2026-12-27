@@ -8,7 +8,7 @@ using Content.Shared.Popups;
 
 namespace Content.Goobstation.Server.PairedExtendable;
 
-public sealed class PairedExtendableSystem : EntitySystem
+public sealed partial class PairedExtendableSystem : EntitySystem
 {
     [Dependency] private readonly SharedHandsSystem _hands = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

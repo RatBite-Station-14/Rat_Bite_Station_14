@@ -11,7 +11,7 @@ namespace Content.Shared._Lavaland.Megafauna.Systems;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed class MegafaunaBlinkSystem : EntitySystem
+public sealed partial class MegafaunaBlinkSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedTransformSystem _xform = default!;

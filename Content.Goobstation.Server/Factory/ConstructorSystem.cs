@@ -8,7 +8,7 @@ using Robust.Shared.Maths;
 
 namespace Content.Goobstation.Server.Factory;
 
-public sealed class ConstructorSystem : SharedConstructorSystem
+public sealed partial class ConstructorSystem : SharedConstructorSystem
 {
     [Dependency] private readonly ConstructionSystem _construction = default!;
     [Dependency] private readonly StartableMachineSystem _machine = default!;

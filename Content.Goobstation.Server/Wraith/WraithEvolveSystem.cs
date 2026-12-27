@@ -14,7 +14,7 @@ namespace Content.Goobstation.Server.Wraith;
 /// <summary>
 /// This handles evolving into a higher form with Wraith.
 /// </summary>
-public sealed class WraithEvolveSystem : EntitySystem
+public sealed partial class WraithEvolveSystem : EntitySystem
 {
     [Dependency] private readonly UserInterfaceSystem _ui = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

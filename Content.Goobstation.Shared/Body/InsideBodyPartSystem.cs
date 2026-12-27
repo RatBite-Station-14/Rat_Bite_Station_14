@@ -16,7 +16,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Shared.Body;
 
-public sealed class InsideBodyPartSystem : CommonInsideBodyPartSystem
+public sealed partial class InsideBodyPartSystem : CommonInsideBodyPartSystem
 {
     [Dependency] private readonly DamageableSystem _damage = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

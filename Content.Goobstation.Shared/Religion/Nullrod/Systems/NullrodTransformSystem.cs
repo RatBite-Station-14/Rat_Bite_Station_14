@@ -11,7 +11,7 @@ using Content.Goobstation.Common.Religion;
 
 namespace Content.Goobstation.Shared.Religion.Nullrod.Systems;
 
-public sealed class NullrodTransformSystem : EntitySystem
+public sealed partial class NullrodTransformSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly INetManager _netManager = default!;

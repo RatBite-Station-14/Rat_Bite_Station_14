@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server.Light.EntitySystems
 {
-    public sealed class MatchstickSystem : SharedMatchstickSystem // Shitmed Change
+    public sealed partial class MatchstickSystem : SharedMatchstickSystem // Shitmed Change
     {
         [Dependency] private AtmosphereSystem _atmosphereSystem = default!;
         [Dependency] private SharedAppearanceSystem _appearance = default!;

@@ -21,7 +21,7 @@ namespace Content.Goobstation.Server.Xenobiology.XenobiologyBountyConsole;
 /// <summary>
 /// This handles the Xenobiology console.
 /// </summary>
-public sealed class XenobiologyBountyConsoleSystem : EntitySystem
+public sealed partial class XenobiologyBountyConsoleSystem : EntitySystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly StationSystem _station = default!;

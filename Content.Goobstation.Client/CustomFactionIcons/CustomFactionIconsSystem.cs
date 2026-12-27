@@ -4,7 +4,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Client.CustomFactionIcons;
 
-public sealed class CustomFactionIconsSystem : EntitySystem
+public sealed partial class CustomFactionIconsSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
 

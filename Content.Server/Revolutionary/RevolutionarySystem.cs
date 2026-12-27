@@ -8,7 +8,7 @@ using Content.Shared.Revolutionary.Components;
 
 namespace Content.Server.Revolutionary;
 
-public sealed class RevolutionarySystem : SharedRevolutionarySystem  // Goob Station - Revolutionary Language (entire class body)
+public sealed partial class RevolutionarySystem : SharedRevolutionarySystem  // Goob Station - Revolutionary Language (entire class body)
 {
     [Dependency] private LanguageSystem _languageSystem = default!;
     [Dependency] private PolymorphSystem _polymorph = default!;

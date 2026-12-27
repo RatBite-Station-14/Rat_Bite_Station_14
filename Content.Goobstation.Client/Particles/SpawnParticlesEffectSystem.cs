@@ -5,7 +5,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Client.Particles;
 
-public sealed class SpawnParticlesEffectSystem : SharedSpawnParticlesEffectSystem
+public sealed partial class SpawnParticlesEffectSystem : SharedSpawnParticlesEffectSystem
 {
     [Dependency] private readonly ParticleSystem _particles = default!;
 

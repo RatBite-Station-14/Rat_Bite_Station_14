@@ -17,7 +17,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Client.Weapons.LaserPointer;
 
-public sealed class LaserPointerSystem : SharedLaserPointerSystem
+public sealed partial class LaserPointerSystem : SharedLaserPointerSystem
 {
     [Dependency] private readonly IOverlayManager _overlay = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

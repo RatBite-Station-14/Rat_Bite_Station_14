@@ -10,7 +10,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Shared.Trigger;
 
-public sealed class GoobTriggerSystem : EntitySystem
+public sealed partial class GoobTriggerSystem : EntitySystem
 {
     [Dependency] private readonly SharedStunSystem _stun = default!;
     [Dependency] private readonly SharedEnsnareableSystem _snare = default!;

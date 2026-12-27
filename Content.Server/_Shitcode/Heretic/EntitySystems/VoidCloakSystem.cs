@@ -7,7 +7,7 @@ using Content.Shared.Inventory;
 
 namespace Content.Server.Heretic.EntitySystems;
 
-public sealed class VoidCloakSystem : SharedVoidCloakSystem
+public sealed partial class VoidCloakSystem : SharedVoidCloakSystem
 {
     [Dependency] private InventorySystem _inventory = default!;
 

@@ -9,7 +9,7 @@ namespace Content.Goobstation.Shared.Slasher.Systems;
 /// <summary>
 /// Handles summoning a meat spike at the slasher's position.
 /// </summary>
-public sealed class SlasherSummonMeatSpikeSystem : EntitySystem
+public sealed partial class SlasherSummonMeatSpikeSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly SharedTransformSystem _xform = default!;

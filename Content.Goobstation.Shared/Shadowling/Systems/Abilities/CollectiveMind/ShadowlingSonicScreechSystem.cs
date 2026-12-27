@@ -19,7 +19,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.CollectiveMind
 /// This handles the Sonic Screech ability logic.
 /// Sonic Screech "confuses" and "deafens" (flash effect + tinnitus sound) nearby people, damages windows, and stuns silicons/borgs. All in one pack!
 /// </summary>
-public sealed class ShadowlingSonicScreechSystem : EntitySystem
+public sealed partial class ShadowlingSonicScreechSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly SharedStunSystem _stun = default!;

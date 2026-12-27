@@ -37,7 +37,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public abstract class SharedHereticBladeSystem : EntitySystem
+public abstract partial class SharedHereticBladeSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedTransformSystem _xform = default!;

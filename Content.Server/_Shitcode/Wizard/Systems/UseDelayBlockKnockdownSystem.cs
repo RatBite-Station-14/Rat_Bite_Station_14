@@ -9,7 +9,7 @@ using Robust.Server.Audio;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class UseDelayBlockKnockdownSystem : EntitySystem
+public sealed partial class UseDelayBlockKnockdownSystem : EntitySystem
 {
     [Dependency] private UseDelaySystem _delay = default!;
     [Dependency] private AudioSystem _audio = default!;

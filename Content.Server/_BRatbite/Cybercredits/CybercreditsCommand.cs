@@ -7,7 +7,7 @@ using Robust.Shared.Console;
 namespace Content.Server._BRatbite.Cybercredits;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class CybercreditsCommand : LocalizedEntityCommands
+public sealed partial class CybercreditsCommand : LocalizedEntityCommands
 {
     [Dependency] private IPlayerLocator _playerLocator = default!;
     [Dependency] private IPlayerManager _players = default!;

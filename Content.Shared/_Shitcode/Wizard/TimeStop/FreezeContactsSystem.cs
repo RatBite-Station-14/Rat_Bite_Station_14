@@ -25,7 +25,7 @@ using Robust.Shared.Spawners;
 
 namespace Content.Shared._Goobstation.Wizard.TimeStop;
 
-public sealed class FreezeContactsSystem : EntitySystem
+public sealed partial class FreezeContactsSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly SharedPhysicsSystem _physics = default!;

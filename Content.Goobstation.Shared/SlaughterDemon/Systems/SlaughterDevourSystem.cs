@@ -19,7 +19,7 @@ namespace Content.Goobstation.Shared.SlaughterDemon.Systems;
 /// <summary>
 /// This handles the devouring system for the slaughter demons
 /// </summary>
-public sealed class SlaughterDevourSystem : EntitySystem
+public sealed partial class SlaughterDevourSystem : EntitySystem
 {
     [Dependency] private readonly MobStateSystem _mobState = default!;
     [Dependency] private readonly DamageableSystem _damageable = default!;

@@ -18,7 +18,7 @@ using static Robust.Client.UserInterface.Controls.TabContainer;
 
 namespace Content.Client._RMC14.LinkAccount;
 
-public sealed class LinkAccountUIController : UIController, IOnSystemChanged<LinkAccountSystem>
+public sealed partial class LinkAccountUIController : UIController, IOnSystemChanged<LinkAccountSystem>
 {
     [Dependency] private readonly IEntityManager _entityManager = default!; // Goob - ghost cosmetics
     [Dependency] private readonly IEntityNetworkManager _entityNet = default!; // Goob - ghost cosmetics

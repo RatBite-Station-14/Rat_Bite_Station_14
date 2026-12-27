@@ -3,7 +3,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.ContributorName;
 
-public sealed class ContributorNameSystem : EntitySystem
+public sealed partial class ContributorNameSystem : EntitySystem
 {
     [Dependency] private readonly IResourceManager _resourceManager = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

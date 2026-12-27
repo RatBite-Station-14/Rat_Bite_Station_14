@@ -12,7 +12,7 @@ namespace Content.Goobstation.Shared.Wraith.Curses;
 /// This handles applying curses to an entity.
 /// This system also handles entities that are not allowed to get curses
 /// </summary>
-public sealed class CursedActionSystem : EntitySystem
+public sealed partial class CursedActionSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

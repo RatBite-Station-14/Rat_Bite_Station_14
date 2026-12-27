@@ -11,7 +11,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Server.Slasher.Systems;
 
-public sealed class SlasherKitSelectSystem : EntitySystem
+public sealed partial class SlasherKitSelectSystem : EntitySystem
 {
     [Dependency] private readonly SharedUserInterfaceSystem _ui = default!;
     [Dependency] private readonly SharedStationSpawningSystem _stationSpawning = default!;

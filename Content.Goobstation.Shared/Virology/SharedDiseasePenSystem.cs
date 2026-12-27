@@ -6,7 +6,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Goobstation.Shared.Virology;
 
-public sealed class SharedDiseasePenSystem : EntitySystem
+public sealed partial class SharedDiseasePenSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

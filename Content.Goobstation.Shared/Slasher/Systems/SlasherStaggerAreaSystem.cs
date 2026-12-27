@@ -14,7 +14,7 @@ namespace Content.Goobstation.Shared.Slasher.Systems;
 /// <summary>
 /// Handles the Slasher Stagger Area action. When used, slows nearby mobs in range for a short duration.
 /// </summary>
-public sealed class SlasherStaggerAreaSystem : EntitySystem
+public sealed partial class SlasherStaggerAreaSystem : EntitySystem
 {
 
     public static readonly EntProtoId EffectId = "SlasherSlowdownStatusEffect";

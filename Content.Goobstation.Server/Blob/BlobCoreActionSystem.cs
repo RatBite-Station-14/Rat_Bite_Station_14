@@ -32,7 +32,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Server.Blob;
 
-public sealed class BlobCoreActionSystem : SharedBlobCoreActionSystem
+public sealed partial class BlobCoreActionSystem : SharedBlobCoreActionSystem
 {
     [Dependency] private readonly PopupSystem _popup = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;

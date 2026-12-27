@@ -9,7 +9,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.Wraith.Systems;
 
-public sealed class SummonVoidCreatureSystem : EntitySystem
+public sealed partial class SummonVoidCreatureSystem : EntitySystem
 {
     [Dependency] private readonly UserInterfaceSystem _ui = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

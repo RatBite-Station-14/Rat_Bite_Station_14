@@ -6,7 +6,7 @@ using Content.Shared.Whitelist;
 
 namespace Content.Shared._Goobstation.Wizard.UserInterface;
 
-public sealed class ActivatableUiUserWhitelistSystem : EntitySystem
+public sealed partial class ActivatableUiUserWhitelistSystem : EntitySystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly SharedMindSystem _mind = default!;

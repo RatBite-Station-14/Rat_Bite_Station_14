@@ -7,7 +7,7 @@ using Robust.Shared.Map;
 
 namespace Content.Goobstation.Server.Antag.MaintsSpawn;
 
-public sealed class MaintsSpawnRule : StationEventSystem<MaintsSpawnRuleComponent>
+public sealed partial class MaintsSpawnRule : StationEventSystem<MaintsSpawnRuleComponent>
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
 

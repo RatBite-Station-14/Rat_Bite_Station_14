@@ -24,7 +24,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DV.CosmicCult;
 
-public sealed class DeconversionSystem : EntitySystem
+public sealed partial class DeconversionSystem : EntitySystem
 {
     [Dependency] private DamageableSystem _damageable = default!;
     [Dependency] private IEntityManager _entityManager = default!;

@@ -5,7 +5,7 @@ using Content.Shared.PowerCell;
 
 namespace Content.Goobstation.Shared.Augments;
 
-public sealed class AugmentPowerDrawSystem : EntitySystem
+public sealed partial class AugmentPowerDrawSystem : EntitySystem
 {
     [Dependency] private readonly AugmentSystem _augment = default!;
     [Dependency] private readonly ItemToggleSystem _toggle = default!;

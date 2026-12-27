@@ -7,7 +7,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Client.CriminalRecords;
 
-public sealed class WantedMenuBoundUserInterface : BoundUserInterface
+public sealed partial class WantedMenuBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly IPlayerManager _proto = default!;

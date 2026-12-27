@@ -4,7 +4,7 @@ using Content.Shared.Whitelist;
 
 namespace Content.Server._Lavaland.Trigger;
 
-public sealed class TriggerBlockerSystem : EntitySystem
+public sealed partial class TriggerBlockerSystem : EntitySystem
 {
     [Dependency] private EntityWhitelistSystem _whitelist = default!;
 

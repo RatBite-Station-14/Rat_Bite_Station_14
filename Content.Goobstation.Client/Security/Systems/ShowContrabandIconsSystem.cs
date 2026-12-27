@@ -6,7 +6,7 @@ using VisibleContrabandComponent = Content.Goobstation.Shared.Security.Contraban
 
 namespace Content.Goobstation.Client.Security.Systems;
 
-public sealed class ShowContrabandIconsSystem : EquipmentHudSystem<ShowContrabandIconsComponent>
+public sealed partial class ShowContrabandIconsSystem : EquipmentHudSystem<ShowContrabandIconsComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
 
@@ -21,7 +21,7 @@ public sealed class ShowContrabandIconsSystem : EquipmentHudSystem<ShowContraban
     {
         if (!IsActive)
             return;
-        
+
         if (_prototype.TryIndex(component.StatusIcon, out var iconPrototype))
             ev.StatusIcons.Add(iconPrototype);
     }

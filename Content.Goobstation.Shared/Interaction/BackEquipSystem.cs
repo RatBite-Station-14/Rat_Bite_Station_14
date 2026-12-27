@@ -11,7 +11,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Shared.Interaction;
 
-public sealed class BackEquipSystem : EntitySystem
+public sealed partial class BackEquipSystem : EntitySystem
 {
     [Dependency] private readonly SharedHandsSystem _hands = default!;
     [Dependency] private readonly InventorySystem _inventory = default!;

@@ -4,7 +4,7 @@ using Content.Shared._BRatbite.Machines;
 
 namespace Content.Server._BRatbite.Machines;
 
-public sealed class BoltableMachineSystem : SharedBoltableMachineSystem
+public sealed partial class BoltableMachineSystem : SharedBoltableMachineSystem
 {
     [Dependency] private SharedAppearanceSystem _appearance = default!;
 

@@ -6,7 +6,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.PDA;
 
-public sealed class PdaVisualizerSystem : VisualizerSystem<PdaVisualsComponent>
+public sealed partial class PdaVisualizerSystem : VisualizerSystem<PdaVisualsComponent>
 {
     [Dependency] private readonly SpriteSystem _sprite = default!;
     protected override void OnAppearanceChange(EntityUid uid, PdaVisualsComponent comp, ref AppearanceChangeEvent args)

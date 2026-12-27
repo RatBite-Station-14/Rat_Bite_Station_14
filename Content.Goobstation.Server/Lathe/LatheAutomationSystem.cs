@@ -5,7 +5,7 @@ using Content.Shared.Lathe;
 
 namespace Content.Goobstation.Server.Lathe;
 
-public sealed class LatheAutomationSystem : EntitySystem
+public sealed partial class LatheAutomationSystem : EntitySystem
 {
     [Dependency] private readonly AutomationSystem _automation = default!;
     [Dependency] private readonly LatheSystem _lathe = default!;

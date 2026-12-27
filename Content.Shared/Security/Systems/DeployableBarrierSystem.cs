@@ -8,7 +8,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Shared.Security.Systems;
 
-public sealed class DeployableBarrierSystem : EntitySystem
+public sealed partial class DeployableBarrierSystem : EntitySystem
 {
     [Dependency] private readonly FixtureSystem _fixtures = default!;
     [Dependency] private readonly SharedPointLightSystem _pointLight = default!;

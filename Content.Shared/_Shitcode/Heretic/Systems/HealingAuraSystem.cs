@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public sealed class HealingAuraSystem : EntitySystem
+public sealed partial class HealingAuraSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IComponentFactory _compFact = default!;

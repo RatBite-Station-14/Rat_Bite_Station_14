@@ -7,7 +7,7 @@ using Robust.Shared.Map;
 
 namespace Content.Goobstation.Shared.Blob;
 
-public abstract class SharedBlobObserverSystem : EntitySystem
+public abstract partial class SharedBlobObserverSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;

@@ -28,7 +28,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Imp.Drone
 {
-    public sealed class DroneSystem : SharedDroneSystem
+    public sealed partial class DroneSystem : SharedDroneSystem
     {
         [Dependency] private AlertsSystem _alerts = default!;
         [Dependency] private BodySystem _bodySystem = default!;

@@ -11,7 +11,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared._Lavaland.Aggression;
 
-public sealed class AggressorsSystem : EntitySystem
+public sealed partial class AggressorsSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;

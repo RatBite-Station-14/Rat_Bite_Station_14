@@ -8,7 +8,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Client.Entry;
 
-public sealed class EntryPoint : GameClient
+public sealed partial class EntryPoint : GameClient
 {
     [Dependency] private readonly IVoiceChatManager _voiceManager = default!;
     [Dependency] private readonly JoinQueueManager _joinQueue = default!;

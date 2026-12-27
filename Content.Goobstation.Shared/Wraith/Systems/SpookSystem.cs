@@ -13,7 +13,7 @@ namespace Content.Goobstation.Shared.Wraith.Systems;
 /// Handles UI opening of spook menu and activating an action.
 /// The actions exist in the server-sided system.
 /// </summary>
-public sealed class SpookSystem : EntitySystem
+public sealed partial class SpookSystem : EntitySystem
 {
     [Dependency] private readonly SharedUserInterfaceSystem _userInterfaceSystem = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._BRatbite.GameTicking.Rules;
 
-public sealed class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
+public sealed partial class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
 {
     private sealed record MidroundOption(
         string Rule,

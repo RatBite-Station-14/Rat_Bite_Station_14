@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.Research.Systems;
 
-public abstract class SharedResearchStealerSystem : EntitySystem
+public abstract partial class SharedResearchStealerSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedNinjaGlovesSystem _gloves = default!;

@@ -5,7 +5,7 @@ using Content.Shared.Storage.Events;
 
 namespace Content.Shared.Storage.EntitySystems;
 
-public sealed class StoreAfterFailedInteractSystem : EntitySystem
+public sealed partial class StoreAfterFailedInteractSystem : EntitySystem
 {
     [Dependency] private readonly SharedStorageSystem _storage = default!;
 

@@ -8,7 +8,7 @@ using Robust.Shared.Audio;
 
 namespace Content.Server._White.Xenomorphs.Queen;
 
-public sealed class XenomorphQueenDeathSystem : EntitySystem
+public sealed partial class XenomorphQueenDeathSystem : EntitySystem
 {
     [Dependency] private ChatSystem _chat = default!;
 

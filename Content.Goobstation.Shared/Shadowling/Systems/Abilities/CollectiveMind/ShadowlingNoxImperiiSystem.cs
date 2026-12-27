@@ -17,7 +17,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.CollectiveMind
 /// This handles the Nox Imperii system.
 /// When used, the shadowling no longer becomes affected by lightning damage.
 /// </summary>
-public sealed class ShadowlingNoxImperiiSystem : EntitySystem
+public sealed partial class ShadowlingNoxImperiiSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedActionsSystem _actions = default!;

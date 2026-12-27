@@ -11,7 +11,7 @@ using Robust.Shared.ContentPack;
 namespace Content.Replay;
 
 [UsedImplicitly]
-public sealed class EntryPoint : GameClient
+public sealed partial class EntryPoint : GameClient
 {
     [Dependency] private readonly IBaseClient _client = default!;
     [Dependency] private readonly IStateManager _stateMan = default!;

@@ -19,7 +19,7 @@ namespace Content.Goobstation.Server.Antag;
 /// <summary>
 /// System for AntagBetterRandomSpawn that finds safe spawn locations avoiding cameras and solid objects.
 /// </summary>
-public sealed class AntagBetterRandomSpawnSystem : GameRuleSystem<AntagBetterRandomSpawnComponent>
+public sealed partial class AntagBetterRandomSpawnSystem : GameRuleSystem<AntagBetterRandomSpawnComponent>
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly SharedInteractionSystem _interaction = default!;

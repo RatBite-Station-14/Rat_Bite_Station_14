@@ -17,7 +17,7 @@ public sealed partial class AdjustOrganDamage : EntityEffectBase<AdjustOrganDama
         => null;
 }
 
-public sealed class AdjustOrganDamageEffectSystem : EntityEffectSystem<BodyComponent, AdjustOrganDamage>
+public sealed partial class AdjustOrganDamageEffectSystem : EntityEffectSystem<BodyComponent, AdjustOrganDamage>
 {
     [Dependency] private readonly SharedBodySystem _body = default!;
     [Dependency] private readonly TraumaSystem _trauma = default!;

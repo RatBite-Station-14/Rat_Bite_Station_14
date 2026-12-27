@@ -16,7 +16,7 @@ using Robust.Shared.Spawners;
 
 namespace Content.Goobstation.Shared.Wraith.Minions.Harbinger;
 
-public sealed class TentacleHookSystem : EntitySystem
+public sealed partial class TentacleHookSystem : EntitySystem
 {
     [Dependency] private readonly SharedGunSystem _gun = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;

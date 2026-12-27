@@ -19,7 +19,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._White.Teleporter;
 
-public sealed class ExperimentalTeleporterSystem : EntitySystem
+public sealed partial class ExperimentalTeleporterSystem : EntitySystem
 {
     [Dependency] private TransformSystem _transform = default!;
     [Dependency] private BodySystem _bodySystem = default!;

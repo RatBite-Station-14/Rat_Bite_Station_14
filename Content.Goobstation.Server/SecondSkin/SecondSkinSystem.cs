@@ -9,7 +9,7 @@ using Content.Shared.Mobs.Components;
 
 namespace Content.Goobstation.Server.SecondSkin;
 
-public sealed class SecondSkinSystem : SharedSecondSkinSystem
+public sealed partial class SecondSkinSystem : SharedSecondSkinSystem
 {
     [Dependency] private readonly DamageableSystem _dmg = default!;
 

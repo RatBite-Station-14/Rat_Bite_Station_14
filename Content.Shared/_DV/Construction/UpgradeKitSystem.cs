@@ -13,7 +13,7 @@ namespace Content.Shared._DV.Construction;
 /// <summary>
 /// Handles upgrading machines using upgrade kits.
 /// </summary>
-public sealed class UpgradeKitSystem : EntitySystem
+public sealed partial class UpgradeKitSystem : EntitySystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly INetManager _net = default!;

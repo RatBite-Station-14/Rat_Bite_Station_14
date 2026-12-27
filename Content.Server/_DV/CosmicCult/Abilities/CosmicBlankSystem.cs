@@ -23,7 +23,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicBlankSystem : EntitySystem
+public sealed partial class CosmicBlankSystem : EntitySystem
 {
     [Dependency] private CosmicCultSystem _cult = default!;
     [Dependency] private IGameTiming _timing = default!;

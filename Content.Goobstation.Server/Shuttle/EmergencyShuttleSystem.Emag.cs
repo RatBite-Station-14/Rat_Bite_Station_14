@@ -13,7 +13,7 @@ using Content.Shared.Shuttles.Components;
 
 namespace Content.Goobstation.Server.Shuttle;
 
-public sealed class GoobEmergencyShuttleSystem : EntitySystem
+public sealed partial class GoobEmergencyShuttleSystem : EntitySystem
 {
     [Dependency] private readonly IAdminLogManager _logger = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;

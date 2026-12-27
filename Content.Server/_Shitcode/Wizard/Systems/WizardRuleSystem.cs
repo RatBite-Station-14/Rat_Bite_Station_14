@@ -38,7 +38,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class WizardRuleSystem : GameRuleSystem<WizardRuleComponent>
+public sealed partial class WizardRuleSystem : GameRuleSystem<WizardRuleComponent>
 {
     [Dependency] private StationSystem _station = default!;
     [Dependency] private AntagSelectionSystem _antag = default!;

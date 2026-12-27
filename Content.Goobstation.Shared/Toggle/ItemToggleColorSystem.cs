@@ -5,7 +5,7 @@ using Content.Shared.Toggleable;
 
 namespace Content.Goobstation.Shared.Toggle;
 
-public sealed class ItemToggleColorSystem : EntitySystem
+public sealed partial class ItemToggleColorSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 

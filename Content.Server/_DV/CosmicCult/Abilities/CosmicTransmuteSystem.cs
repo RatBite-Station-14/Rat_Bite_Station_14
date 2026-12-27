@@ -4,7 +4,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicTransmuteSystem : EntitySystem
+public sealed partial class CosmicTransmuteSystem : EntitySystem
 {
     [Dependency] private EntityLookupSystem _lookup = default!;
     [Dependency] private IRobustRandom _random = default!;

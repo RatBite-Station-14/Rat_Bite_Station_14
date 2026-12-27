@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._DV.Abilities;
 
-public sealed class ItemCougherSystem : EntitySystem
+public sealed partial class ItemCougherSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _net = default!;

@@ -5,7 +5,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.Changelog
 {
-    public sealed class ChangelogButton : Button
+    public sealed partial class ChangelogButton : Button
     {
         [Dependency] private readonly ChangelogManager _changelogManager = default!;
 

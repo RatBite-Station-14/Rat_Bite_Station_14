@@ -16,7 +16,7 @@ using Content.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Weapons.DelayedKnockdown;
 
-public sealed class DelayedKnockdownOnHitSystem : EntitySystem
+public sealed partial class DelayedKnockdownOnHitSystem : EntitySystem
 {
     [Dependency] private readonly Content.Shared.StatusEffectNew.StatusEffectsSystem _status = default!;
     [Dependency] private readonly SharedStunSystem _stun = default!;

@@ -11,7 +11,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.PlushieBite;
 
-public sealed class PlushieBiteSystem : EntitySystem
+public sealed partial class PlushieBiteSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageable = default!;
     [Dependency] private readonly PopupSystem _popup = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._DV.CosmicCult;
 
-public abstract class SharedMonumentSystem : EntitySystem
+public abstract partial class SharedMonumentSystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _componentFactory = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

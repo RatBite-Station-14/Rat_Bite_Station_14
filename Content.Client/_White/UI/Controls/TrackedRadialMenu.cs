@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 namespace Content.Client._White.UI.Controls;
 
 [Virtual]
-public class TrackedRadialMenu : RadialMenu
+public partial class TrackedRadialMenu : RadialMenu
 {
     [Dependency] private readonly IClyde _clyde = default!;
     [Dependency] private readonly IEntityManager _entManager = default!;

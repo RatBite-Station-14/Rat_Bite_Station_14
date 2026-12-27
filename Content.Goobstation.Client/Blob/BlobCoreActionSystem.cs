@@ -7,7 +7,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Client.Blob;
 
-public sealed class BlobCoreActionSystem : SharedBlobCoreActionSystem
+public sealed partial class BlobCoreActionSystem : SharedBlobCoreActionSystem
 {
     [Dependency] private readonly MeleeWeaponSystem _meleeWeaponSystem = default!;
 

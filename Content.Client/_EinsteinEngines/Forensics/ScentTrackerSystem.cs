@@ -9,7 +9,7 @@ using Robust.Client.Player;
 
 namespace Content.Client._EinsteinEngines.Forensics;
 
-public sealed class ScentTrackerSystem : SharedScentTrackerSystem
+public sealed partial class ScentTrackerSystem : SharedScentTrackerSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

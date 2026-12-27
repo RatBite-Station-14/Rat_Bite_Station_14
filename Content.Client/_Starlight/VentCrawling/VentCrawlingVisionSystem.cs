@@ -7,7 +7,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client._Starlight.VentCrawling;
 
-public sealed class VentCrawlingSystem : EntitySystem
+public sealed partial class VentCrawlingSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

@@ -7,7 +7,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Changeling.Systems;
 
-public sealed class ChangelingEquipmentSystem : EntitySystem
+public sealed partial class ChangelingEquipmentSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
 

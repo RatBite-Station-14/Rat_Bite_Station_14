@@ -10,7 +10,7 @@ using Robust.Shared.Network;
 
 namespace Content.Shared._Shitcode.Heretic.Systems;
 
-public sealed class CosmosComboSystem : EntitySystem
+public sealed partial class CosmosComboSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
 

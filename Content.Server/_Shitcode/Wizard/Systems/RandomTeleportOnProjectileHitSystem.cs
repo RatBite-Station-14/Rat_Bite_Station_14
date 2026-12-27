@@ -8,7 +8,7 @@ using Content.Shared.Whitelist;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class RandomTeleportOnProjectileHitSystem : EntitySystem
+public sealed partial class RandomTeleportOnProjectileHitSystem : EntitySystem
 {
     [Dependency] private SharedRandomTeleportSystem _teleport = default!;
     [Dependency] private EntityWhitelistSystem _whitelist = default!;

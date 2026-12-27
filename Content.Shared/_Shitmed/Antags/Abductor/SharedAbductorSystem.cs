@@ -7,7 +7,7 @@ using Content.Shared._Shitmed.Body.Organ;
 
 namespace Content.Shared._Shitmed.Antags.Abductor;
 
-public abstract class SharedAbductorSystem : EntitySystem
+public abstract partial class SharedAbductorSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _entityLookup = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

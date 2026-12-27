@@ -13,7 +13,7 @@ namespace Content.Goobstation.Client.Voice;
 /// Client-side manager for voice chat functionality.
 /// Handles network messages and manages voice streams.
 /// </summary>
-public sealed class VoiceChatClientManager : IVoiceChatManager
+public sealed partial class VoiceChatClientManager : IVoiceChatManager
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IAudioManager _audioManager = default!;

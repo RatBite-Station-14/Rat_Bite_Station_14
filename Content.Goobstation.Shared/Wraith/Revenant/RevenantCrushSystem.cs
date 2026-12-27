@@ -17,7 +17,7 @@ namespace Content.Goobstation.Shared.Wraith.Revenant;
 /// as their bones crack and their body implodes. The victim explodes into gibs once this damage becomes lethal,
 /// but the process is interrupted if they are removed from your line of sight or you move (or are moved).
 /// </summary>
-public sealed class RevenantCrushSystem : EntitySystem
+public sealed partial class RevenantCrushSystem : EntitySystem
 {
     [Dependency] private readonly SharedStunSystem _stunSystem = default!;
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;

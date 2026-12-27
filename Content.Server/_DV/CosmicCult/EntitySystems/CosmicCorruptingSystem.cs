@@ -14,7 +14,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._DV.CosmicCult.EntitySystems;
 
-public sealed class CosmicCorruptingSystem : EntitySystem
+public sealed partial class CosmicCorruptingSystem : EntitySystem
 {
     [Dependency] private MapSystem _map = default!;
 

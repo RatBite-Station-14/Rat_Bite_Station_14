@@ -6,7 +6,7 @@ using Robust.Shared.Network;
 
 namespace Content.Shared.Implants;
 
-public sealed class StorageImplantSystem : EntitySystem
+public sealed partial class StorageImplantSystem : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _container = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;

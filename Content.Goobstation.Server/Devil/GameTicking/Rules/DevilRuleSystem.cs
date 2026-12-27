@@ -17,7 +17,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.Devil.GameTicking.Rules;
 
-public sealed class DevilRuleSystem : GameRuleSystem<DevilRuleComponent>
+public sealed partial class DevilRuleSystem : GameRuleSystem<DevilRuleComponent>
 {
     [Dependency] private readonly MindSystem _mind = default!;
     [Dependency] private readonly AntagSelectionSystem _antag = default!;

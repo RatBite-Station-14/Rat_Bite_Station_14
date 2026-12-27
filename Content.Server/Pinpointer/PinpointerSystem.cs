@@ -11,7 +11,7 @@ using Content.Shared.Whitelist;
 
 namespace Content.Server.Pinpointer;
 
-public sealed class PinpointerSystem : SharedPinpointerSystem
+public sealed partial class PinpointerSystem : SharedPinpointerSystem
 {
     [Dependency] private AlertsSystem _alerts = default!; // WD EDIT
     [Dependency] private SharedTransformSystem _transform = default!;

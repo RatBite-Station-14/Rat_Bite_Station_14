@@ -7,7 +7,7 @@ using Content.Shared.Whitelist;
 
 namespace Content.Shared._Goobstation.Wizard.Projectiles;
 
-public sealed class LifeStealOnProjectileHitSystem : EntitySystem
+public sealed partial class LifeStealOnProjectileHitSystem : EntitySystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly SharedSanguineStrikeSystem _sanguine = default!;

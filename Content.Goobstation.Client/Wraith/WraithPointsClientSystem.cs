@@ -3,7 +3,7 @@ using Content.Shared.Alert.Components;
 
 namespace Content.Goobstation.Client.Wraith;
 
-public sealed class WraithPointsClientSystem : EntitySystem
+public sealed partial class WraithPointsClientSystem : EntitySystem
 {
     [Dependency] private readonly WraithPointsSystem _wraithPointsSystem = default!;
 

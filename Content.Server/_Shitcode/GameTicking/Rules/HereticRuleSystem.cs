@@ -22,7 +22,7 @@ using Content.Shared.Station.Components;
 
 namespace Content.Server.GameTicking.Rules;
 
-public sealed class HereticRuleSystem : GameRuleSystem<HereticRuleComponent>
+public sealed partial class HereticRuleSystem : GameRuleSystem<HereticRuleComponent>
 {
     [Dependency] private MindSystem _mind = default!;
     [Dependency] private AntagSelectionSystem _antag = default!;

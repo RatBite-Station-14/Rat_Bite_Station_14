@@ -7,7 +7,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Server.MisandryBox.JumpScare;
 
-public sealed class ServerFullScreenImageJumpscare : IFullScreenImageJumpscare, IPostInjectInit
+public sealed partial class ServerFullScreenImageJumpscare : IFullScreenImageJumpscare, IPostInjectInit
 {
     [Dependency] private readonly INetManager _netManager = default!;
 

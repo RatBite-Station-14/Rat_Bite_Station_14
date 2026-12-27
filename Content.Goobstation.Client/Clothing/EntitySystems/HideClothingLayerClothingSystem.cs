@@ -8,7 +8,7 @@ using Content.Shared.Item;
 
 namespace Content.Goobstation.Client.Clothing.EntitySystems;
 
-public sealed class HideClothingLayerClothingSystem : EntitySystem
+public sealed partial class HideClothingLayerClothingSystem : EntitySystem
 {
     [Dependency] private readonly InventorySystem _inventory = default!;
     [Dependency] private readonly SharedItemSystem _item = default!;

@@ -6,7 +6,7 @@ using Robust.Shared.Map;
 
 namespace Content.Goobstation.Shared.Boomerang;
 
-public sealed class BoomerangSystem : EntitySystem
+public sealed partial class BoomerangSystem : EntitySystem
 {
     [Dependency] private readonly ThrowingSystem _throwingSystem = default!;
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;

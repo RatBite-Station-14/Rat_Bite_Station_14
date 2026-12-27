@@ -19,7 +19,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.Server.RelayedDeathrattle;
 
-public sealed class RelayedDeathrattleSystem : EntitySystem
+public sealed partial class RelayedDeathrattleSystem : EntitySystem
 {
     [Dependency] private readonly NavMapSystem _navMap = default!;
     [Dependency] private readonly ChatSystem _chat = default!;

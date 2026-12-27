@@ -4,7 +4,7 @@ using Content.Shared.Gibbing.Events;
 
 namespace Content.Goobstation.Shared.Gib;
 
-public sealed class GibIgnoreSolutionContainersSystem : EntitySystem
+public sealed partial class GibIgnoreSolutionContainersSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _soln = default!;
 

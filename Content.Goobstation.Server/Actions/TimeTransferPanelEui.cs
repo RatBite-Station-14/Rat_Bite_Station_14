@@ -12,7 +12,7 @@ using Robust.Shared.Network;
 
 namespace Content.Goobstation.Server.Actions;
 
-public sealed class TimeTransferPanelEui : BaseEui
+public sealed partial class TimeTransferPanelEui : BaseEui
 {
     [Dependency] private readonly IAdminManager _adminMan = default!;
     [Dependency] private readonly ILogManager _log = default!;

@@ -7,7 +7,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Goobstation.Client.Patron;
 
-public sealed class PatronSupportUIController : UIController, IOnStateEntered<LobbyState>, IOnStateExited<LobbyState>
+public sealed partial class PatronSupportUIController : UIController, IOnStateEntered<LobbyState>, IOnStateExited<LobbyState>
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IUriOpener _uriOpener = default!;

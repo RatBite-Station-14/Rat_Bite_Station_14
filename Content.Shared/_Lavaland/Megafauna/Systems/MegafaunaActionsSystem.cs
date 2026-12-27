@@ -10,7 +10,7 @@ namespace Content.Shared._Lavaland.Megafauna.Systems;
 /// <summary>
 /// Handles general actions that are useful for all megafauna bosses.
 /// </summary>
-public sealed class MegafaunaActionsSystem : EntitySystem
+public sealed partial class MegafaunaActionsSystem : EntitySystem
 {
     [Dependency] private readonly SharedTransformSystem _xform = default!;
     [Dependency] private readonly INetManager _net = default!;

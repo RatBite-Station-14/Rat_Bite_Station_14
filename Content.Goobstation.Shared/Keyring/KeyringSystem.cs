@@ -13,7 +13,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Shared.Keyring;
 
-public sealed class KeyringSystem : EntitySystem
+public sealed partial class KeyringSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
@@ -70,7 +70,7 @@ public sealed class KeyringSystem : EntitySystem
 
         _audioSystem.PlayPredicted(keyring.Comp.UseSound, keyring, args.User);
 
-        args.Handled = true; 
+        args.Handled = true;
     }
 
     private void OnDoAfterEvent(Entity<KeyringComponent> keyring, ref KeyringDoAfterEvent args)

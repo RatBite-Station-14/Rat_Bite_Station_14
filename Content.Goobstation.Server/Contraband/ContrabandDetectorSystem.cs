@@ -10,7 +10,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.Contraband;
 
-public sealed class ContrabandDetectorSystem : SharedContrabandDetectorSystem
+public sealed partial class ContrabandDetectorSystem : SharedContrabandDetectorSystem
 {
     [Dependency] private readonly AudioSystem _audioSystem = default!;
     [Dependency] private readonly PowerReceiverSystem _powerReceiverSystem = default!;

@@ -13,7 +13,7 @@ using Content.Shared.Mind;
 
 namespace Content.Goobstation.Server.StationEvents;
 
-public sealed class JobAddCollectiveMindRule : StationEventSystem<JobAddCollectiveMindRuleComponent>
+public sealed partial class JobAddCollectiveMindRule : StationEventSystem<JobAddCollectiveMindRuleComponent>
 {
     [Dependency] private readonly IChatManager _chat = default!;
     [Dependency] private readonly MindSystem _mind = default!;

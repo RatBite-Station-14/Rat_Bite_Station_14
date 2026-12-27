@@ -9,7 +9,7 @@ using Robust.Shared.Audio.Systems;
 using Robust.Shared.Network;
 
 namespace Content.Goobstation.Shared.Wraith.Systems;
-public sealed class MakeRevenentSystem : EntitySystem
+public sealed partial class MakeRevenentSystem : EntitySystem
 {
     [Dependency] private readonly SharedMindSystem _mind = default!;
     [Dependency] private readonly WraithPossessedSystem _wraithPossessed = default!;

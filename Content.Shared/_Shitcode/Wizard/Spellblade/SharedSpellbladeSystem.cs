@@ -18,7 +18,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Shared._Goobstation.Wizard.Spellblade;
 
-public abstract class SharedSpellbladeSystem : EntitySystem
+public abstract partial class SharedSpellbladeSystem : EntitySystem
 {
     [Dependency] protected readonly UseDelaySystem UseDelay = default!;
     [Dependency] protected readonly SharedAudioSystem Audio = default!;

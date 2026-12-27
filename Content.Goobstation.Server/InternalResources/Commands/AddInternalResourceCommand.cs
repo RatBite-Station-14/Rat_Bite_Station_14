@@ -13,7 +13,7 @@ using System.Linq;
 namespace Content.Goobstation.Server.InternalResources.Commands;
 
 [AdminCommand(AdminFlags.Debug)]
-public sealed class AddInternalResourceCommand : LocalizedEntityCommands
+public sealed partial class AddInternalResourceCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly SharedInternalResourcesSystem _internalResources = default!;

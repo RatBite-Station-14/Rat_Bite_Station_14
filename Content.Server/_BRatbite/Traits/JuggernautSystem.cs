@@ -10,7 +10,7 @@ using Content.Shared.Mobs.Systems;
 
 namespace Content.Server._BRatbite.Traits;
 
-public sealed class JuggernautSystem : EntitySystem
+public sealed partial class JuggernautSystem : EntitySystem
 {
     [Dependency] private MobThresholdSystem _mobThresholds = default!;
 

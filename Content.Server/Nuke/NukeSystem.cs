@@ -32,7 +32,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server.Nuke;
 
-public sealed class NukeSystem : EntitySystem
+public sealed partial class NukeSystem : EntitySystem
 {
     [Dependency] private SharedTrackingTargetSystem _trackingTargetSystem = default!;
     [Dependency] private AlertLevelSystem _alertLevel = default!;

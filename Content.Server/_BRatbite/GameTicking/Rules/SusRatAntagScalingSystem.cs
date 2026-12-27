@@ -10,7 +10,7 @@ namespace Content.Server._BRatbite.GameTicking.Rules;
 /// <summary>
 /// Randomizes SusRat roundstart antag counts from the connected population.
 /// </summary>
-public sealed class SusRatAntagScalingSystem : EntitySystem
+public sealed partial class SusRatAntagScalingSystem : EntitySystem
 {
     [Dependency] private AntagSelectionSystem _antag = default!;
     [Dependency] private IPlayerManager _player = default!;

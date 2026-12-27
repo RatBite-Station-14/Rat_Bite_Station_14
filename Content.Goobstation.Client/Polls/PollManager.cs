@@ -4,7 +4,7 @@ using Robust.Shared.Network;
 
 namespace Content.Goobstation.Client.Polls;
 
-public sealed class PollManager
+public sealed partial class PollManager
 {
     [Dependency] private readonly IClientNetManager _net = default!;
 

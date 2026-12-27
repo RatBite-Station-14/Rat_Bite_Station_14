@@ -15,7 +15,7 @@ namespace Content.Goobstation.Server.StationEvents.Metric;
 ///
 ///   Jani - JaniMetricComponent.Puddles points per BaselineQty of various substances
 /// </summary>
-public sealed class PuddleMetricSystem : ChaosMetricSystem<PuddleMetricComponent>
+public sealed partial class PuddleMetricSystem : ChaosMetricSystem<PuddleMetricComponent>
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solutionContainerSystem = default!;
 

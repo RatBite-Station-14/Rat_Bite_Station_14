@@ -11,7 +11,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared._Lavaland.Chasm;
 
-public sealed class PreventChasmFallingSystem : EntitySystem
+public sealed partial class PreventChasmFallingSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;

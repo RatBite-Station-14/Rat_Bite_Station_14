@@ -26,7 +26,7 @@ using Content.Server.Players.JobWhitelist;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class PermaBrigCommand : LocalizedCommands
+public sealed partial class PermaBrigCommand : LocalizedCommands
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private JobWhitelistManager _jobWhitelist = default!;
@@ -104,7 +104,7 @@ public sealed class PermaBrigCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class PermaPardonCommand : LocalizedCommands
+public sealed partial class PermaPardonCommand : LocalizedCommands
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private JobWhitelistManager _jobWhitelist = default!;

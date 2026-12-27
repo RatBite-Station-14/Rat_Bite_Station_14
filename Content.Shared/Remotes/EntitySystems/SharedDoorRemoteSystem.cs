@@ -14,7 +14,7 @@ namespace Content.Shared.Remotes.EntitySystems;
 // make it more generic using an event. This is to allow other
 // machines like lathes and vending machines to be affected by the
 // remote too
-public abstract class SharedDoorRemoteSystem : EntitySystem
+public abstract partial class SharedDoorRemoteSystem : EntitySystem
 {
     [Dependency] private readonly ExamineSystemShared _examine = default!;
     [Dependency] private readonly SharedPowerReceiverSystem _powerReceiver = default!;

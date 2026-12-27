@@ -31,7 +31,7 @@ namespace Content.Goobstation.Server.PlayerListener;
 ///     Fires faster if at least 1 out of 2 or more players has nothing in their body clothing slot.
 ///     This is called "expedited" here.
 /// </remarks>
-public sealed class DormNotifier : EntitySystem
+public sealed partial class DormNotifier : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

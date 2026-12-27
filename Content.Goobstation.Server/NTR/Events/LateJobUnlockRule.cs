@@ -9,7 +9,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.NTR.Events;
 
-public sealed class LateJobUnlockRule : StationEventSystem<LateJobUnlockRuleComponent>
+public sealed partial class LateJobUnlockRule : StationEventSystem<LateJobUnlockRuleComponent>
 {
     [Dependency] private readonly StationJobsSystem _stationJobs = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

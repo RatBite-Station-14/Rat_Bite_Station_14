@@ -4,7 +4,7 @@ using Robust.Shared.Physics.Events;
 
 namespace Content.Goobstation.Shared.Wraith.Collisions;
 
-public abstract class SharedStatusEffectOnCollideGhostSystem : EntitySystem
+public abstract partial class SharedStatusEffectOnCollideGhostSystem : EntitySystem
 {
     [Dependency] private readonly StatusEffectsSystem _statusEffectsSystem = default!;
     [Dependency] private readonly EntityWhitelistSystem _entityWhitelist = default!;

@@ -9,7 +9,7 @@ using Content.Shared.Body.Components;
 
 namespace Content.Server._Shitmed.Body.Organ;
 
-public sealed class HeartSystem : EntitySystem
+public sealed partial class HeartSystem : EntitySystem
 {
     [Dependency] private SharedBodySystem _bodySystem = default!;
     public override void Initialize()

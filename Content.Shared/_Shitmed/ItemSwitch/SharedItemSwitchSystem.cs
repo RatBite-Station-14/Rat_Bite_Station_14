@@ -20,7 +20,7 @@ using Content.Shared.Weapons.Melee;
 using Robust.Shared.Containers;
 
 namespace Content.Shared._Shitmed.ItemSwitch;
-public abstract class SharedItemSwitchSystem : EntitySystem
+public abstract partial class SharedItemSwitchSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _netManager = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

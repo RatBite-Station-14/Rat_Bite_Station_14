@@ -4,7 +4,7 @@ using Content.Shared.Movement.Systems;
 
 namespace Content.Shared._DV.Carrying;
 
-public sealed class CarryingSlowdownSystem : EntitySystem
+public sealed partial class CarryingSlowdownSystem : EntitySystem
 {
     [Dependency] private readonly MovementSpeedModifierSystem _movementSpeed = default!;
 

@@ -8,7 +8,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Goobstation.Shared.Wraith.Minions.Harbinger;
 
-public sealed class SpikerShuffleSystem : EntitySystem
+public sealed partial class SpikerShuffleSystem : EntitySystem
 {
     [Dependency] private readonly Content.Shared.StatusEffect.StatusEffectsSystem _statusOld = default!;
     [Dependency] private readonly StatusEffectsSystem _statusNew = default!;
@@ -66,4 +66,3 @@ public sealed class SpikerShuffleSystem : EntitySystem
         }
     }
 }
-

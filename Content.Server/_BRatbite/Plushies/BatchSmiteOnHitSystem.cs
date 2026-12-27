@@ -7,7 +7,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._BRatbite.Plushies;
 
-public sealed class BatchSmiteOnHitSystem : EntitySystem
+public sealed partial class BatchSmiteOnHitSystem : EntitySystem
 {
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private BodySystem _body = default!;

@@ -16,7 +16,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.Clothing;
 
-public sealed class MadnessMaskSystem : EntitySystem
+public sealed partial class MadnessMaskSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly SharedStaminaSystem _stamina = default!;

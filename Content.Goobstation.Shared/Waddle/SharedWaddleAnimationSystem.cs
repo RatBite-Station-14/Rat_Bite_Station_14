@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Waddle;
 
-public abstract class SharedWaddleAnimationSystem : EntitySystem
+public abstract partial class SharedWaddleAnimationSystem : EntitySystem
 {
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

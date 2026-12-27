@@ -8,7 +8,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Client.Shadowling;
 
-public sealed class EnthrallOverlay : Overlay
+public sealed partial class EnthrallOverlay : Overlay
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IGameTiming _gameTiming = default!;

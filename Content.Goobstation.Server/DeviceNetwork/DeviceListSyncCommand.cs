@@ -13,7 +13,7 @@ namespace Content.Goobstation.Server.DeviceNetwork;
 /// </summary>
 
 [AdminCommand(AdminFlags.Mapping)]
-public sealed class DeviceListSyncCommand : LocalizedCommands
+public sealed partial class DeviceListSyncCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     public override string Command => "synchronizedevicelists";

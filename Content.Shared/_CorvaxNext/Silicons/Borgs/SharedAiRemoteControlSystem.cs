@@ -8,7 +8,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._CorvaxNext.Silicons.Borgs;
 
-public abstract class SharedAiRemoteControlSystem : EntitySystem
+public abstract partial class SharedAiRemoteControlSystem : EntitySystem
 {
     [Dependency] private readonly SharedStationAiSystem _stationAiSystem = default!;
     [Dependency] private readonly SharedTransformSystem _xformSystem = default!;

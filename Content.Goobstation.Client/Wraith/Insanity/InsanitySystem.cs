@@ -5,7 +5,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Client.Wraith.Insanity;
 
-public sealed class InsanitySystem : EntitySystem
+public sealed partial class InsanitySystem : EntitySystem
 {
     private InsanityOverlay _overlay = default!;
 

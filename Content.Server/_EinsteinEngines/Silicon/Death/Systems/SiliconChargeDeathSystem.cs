@@ -23,7 +23,7 @@ using Content.Shared.Stunnable;
 
 namespace Content.Server._EinsteinEngines.Silicon.Death;
 
-public sealed class SiliconDeathSystem : SharedSiliconDeathSystem
+public sealed partial class SiliconDeathSystem : SharedSiliconDeathSystem
 {
     [Dependency] private SleepingSystem _sleep = default!;
     [Dependency] private StatusEffectsSystem _status = default!;

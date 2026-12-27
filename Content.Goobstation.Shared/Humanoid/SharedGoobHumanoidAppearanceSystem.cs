@@ -5,7 +5,7 @@ using Robust.Shared.Enums;
 
 namespace Content.Goobstation.Shared.Humanoid;
 
-public sealed class SharedGoobHumanoidAppearanceSystem : EntitySystem
+public sealed partial class SharedGoobHumanoidAppearanceSystem : EntitySystem
 {
     [Dependency] private readonly SharedHumanoidAppearanceSystem _humanoidAppearanceSystem = default!;
 

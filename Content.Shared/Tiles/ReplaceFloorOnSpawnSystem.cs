@@ -7,7 +7,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared.Tiles;
 
-public sealed class ReplaceFloorOnSpawnSystem : EntitySystem
+public sealed partial class ReplaceFloorOnSpawnSystem : EntitySystem
 {
     [Dependency] private readonly ITileDefinitionManager _tile = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

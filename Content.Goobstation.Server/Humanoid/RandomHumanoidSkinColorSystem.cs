@@ -5,7 +5,7 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Server.Humanoid;
 
-public sealed class RandomHumanoidSkinColorSystem : EntitySystem
+public sealed partial class RandomHumanoidSkinColorSystem : EntitySystem
 {
     [Dependency] private readonly SharedHumanoidAppearanceSystem _appearance = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

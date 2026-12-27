@@ -13,7 +13,7 @@ namespace Content.Server._Lavaland.TileChaser;
 ///     Chaser works as a self replicator.
 ///     It searches for the player, picks a neat position and spawns itself with something else
 /// </summary>
-public sealed class TileChaserSystem : EntitySystem
+public sealed partial class TileChaserSystem : EntitySystem
 {
     [Dependency] private AngerSystem _anger = default!;
     [Dependency] private SharedMapSystem _map = default!;

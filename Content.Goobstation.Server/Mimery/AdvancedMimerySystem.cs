@@ -7,7 +7,7 @@ using Content.Shared.Chat;
 
 namespace Content.Goobstation.Server.Mimery;
 
-public sealed class AdvancedMimerySystem : SharedAdvancedMimerySystem
+public sealed partial class AdvancedMimerySystem : SharedAdvancedMimerySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly ChatSystem _chat = default!;

@@ -8,7 +8,7 @@ using System.Numerics;
 
 namespace Content.Goobstation.Client.Projectiles;
 
-public sealed class DodgeEffectOverlay : Overlay
+public sealed partial class DodgeEffectOverlay : Overlay
 {
     private static readonly ProtoId<ShaderPrototype> ShaderProto = "Dodge";
 

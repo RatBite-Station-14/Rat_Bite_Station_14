@@ -10,7 +10,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Server.Implants.Systems;
 
-public sealed class StypticStimulatorImplantSystem : EntitySystem
+public sealed partial class StypticStimulatorImplantSystem : EntitySystem
 {
     [Dependency] private readonly BloodstreamSystem _bloodstream = default!;
     [Dependency] private readonly IGameTiming _gameTiming = default!;

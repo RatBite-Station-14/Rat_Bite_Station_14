@@ -25,7 +25,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._DV.CosmicCult.Abilities;
 
-public sealed class CosmicSiphonSystem : EntitySystem
+public sealed partial class CosmicSiphonSystem : EntitySystem
 {
     [Dependency] private AlertsSystem _alerts = default!;
     [Dependency] private CosmicCultRuleSystem _cultRule = default!;

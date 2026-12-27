@@ -6,7 +6,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Goobstation.Client.SecondSkin;
 
-public sealed class SecondSkinSystem : SharedSecondSkinSystem
+public sealed partial class SecondSkinSystem : SharedSecondSkinSystem
 {
     [Dependency] private readonly SpriteSystem _sprite = default!;
     [Dependency] private readonly HumanoidAppearanceSystem _humanoid = default!;

@@ -8,7 +8,7 @@ using Robust.Shared.Animations;
 
 namespace Content.Client.Trigger.Systems;
 
-public sealed class ProximityTriggerAnimationSystem : EntitySystem
+public sealed partial class ProximityTriggerAnimationSystem : EntitySystem
 {
     [Dependency] private readonly AnimationPlayerSystem _player = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

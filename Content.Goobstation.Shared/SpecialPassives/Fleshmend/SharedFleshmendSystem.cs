@@ -23,7 +23,7 @@ using Content.Shared.Movement.Systems;
 
 namespace Content.Goobstation.Shared.SpecialPassives.Fleshmend;
 
-public sealed class SharedFleshmendSystem : EntitySystem
+public sealed partial class SharedFleshmendSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _netManager = default!;

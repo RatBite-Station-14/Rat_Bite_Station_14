@@ -5,7 +5,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Server.VoiceChat;
 
-public sealed class VoiceChatSystem : EntitySystem
+public sealed partial class VoiceChatSystem : EntitySystem
 {
     [Dependency] private readonly IVoiceChatServerManager _voiceChatManager = default!;
 

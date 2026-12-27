@@ -8,7 +8,7 @@ using Content.Shared.Toggleable;
 
 namespace Content.Goobstation.Shared.Augments;
 
-public sealed class AugmentActionSystem : EntitySystem
+public sealed partial class AugmentActionSystem : EntitySystem
 {
     [Dependency] private readonly ActionContainerSystem _actionContainer = default!;
     [Dependency] private readonly AugmentSystem _augment = default!;

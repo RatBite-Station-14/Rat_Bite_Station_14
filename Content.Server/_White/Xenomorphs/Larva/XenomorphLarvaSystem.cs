@@ -16,7 +16,7 @@ using Content.Shared._Shitmed.Targeting; // Omu
 
 namespace Content.Server._White.Xenomorphs.Larva;
 
-public sealed class XenomorphLarvaSystem : EntitySystem
+public sealed partial class XenomorphLarvaSystem : EntitySystem
 {
     [Dependency] private BodySystem _body = default!;
     [Dependency] private ContainerSystem _container = default!;

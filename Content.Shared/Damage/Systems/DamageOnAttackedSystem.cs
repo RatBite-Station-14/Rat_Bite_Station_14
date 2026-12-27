@@ -12,7 +12,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Shared.Damage.Systems;
 
-public sealed class DamageOnAttackedSystem : EntitySystem
+public sealed partial class DamageOnAttackedSystem : EntitySystem
 {
     [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;

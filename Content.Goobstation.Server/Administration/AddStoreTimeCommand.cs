@@ -11,7 +11,7 @@ using Content.Server.Administration;
 namespace Content.Goobstation.Server.Administration
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed class AddStoreTimeCommand : IConsoleCommand
+    public sealed partial class AddStoreTimeCommand : IConsoleCommand
     {
         [Dependency] private readonly IAdminManager _adminManager = default!;
         [Dependency] private readonly IEntityManager _entities = default!;

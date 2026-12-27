@@ -19,7 +19,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.Mindcontrol;
 
-public sealed class MindcontrolSystem : EntitySystem
+public sealed partial class MindcontrolSystem : EntitySystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogManager = default!;
     [Dependency] private readonly RoleSystem _roleSystem = default!;

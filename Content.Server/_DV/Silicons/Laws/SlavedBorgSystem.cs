@@ -12,7 +12,7 @@ namespace Content.Server._DV.Silicons.Laws;
 /// Handles adding the slave law for the first time.
 /// Borg chassis switches preserve this on its own.
 /// </summary>
-public sealed class SlavedBorgSystem : SharedSlavedBorgSystem
+public sealed partial class SlavedBorgSystem : SharedSlavedBorgSystem
 {
     [Dependency] private IPrototypeManager _proto = default!;
 

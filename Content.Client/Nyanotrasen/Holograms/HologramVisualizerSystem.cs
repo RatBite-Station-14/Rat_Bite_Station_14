@@ -7,7 +7,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Nyanotrasen.Holograms;
 
-public sealed class HologramVisualizerSystem : EntitySystem
+public sealed partial class HologramVisualizerSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
 
