@@ -558,6 +558,7 @@
   - type: MeleeWeapon
     soundhit:
       path: /Audio/_Goobstation/Hailer/dredd.ogg  # I. AM. THE. LAW.
+      volume: -3
 
 - type: entity
   parent: PlushieLizard
