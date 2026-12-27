@@ -1,0 +1,18 @@
+# Syrolusite
+
+- type: entity
+  parent: DoorElectronics
+  id: DoorElectronicsRSO
+  suffix: RedsightOverseer, Locked
+  components:
+  - type: AccessReader
+    access: [["RedsightOverseer"]]
+
+- type: entity
+  parent: AirlockCentralCommandGlass
+  id: AirlockRedsightOverseerCommandGlassLocked
+  suffix: RedsightOverseer, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsRSO ]

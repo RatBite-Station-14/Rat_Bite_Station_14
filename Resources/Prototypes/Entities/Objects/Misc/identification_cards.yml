@@ -953,6 +953,8 @@
     # Goobstation
     - NanotrasenRepresentative
     - BlueshieldOfficer
+    # Ratbite
+    - RedsightOverseer
   - type: NanoChatCard # DeltaV
     notificationsMuted: true
     listNumber: false

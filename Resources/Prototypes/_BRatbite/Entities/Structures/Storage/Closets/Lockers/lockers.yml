@@ -1,0 +1,17 @@
+# Syrolusite
+
+- type: entity
+  id: LockerRedsightOverseer
+  name: redsight overseer Locker
+  parent: LockerBaseSecure
+  components:
+  - type: Appearance
+  - type: Sprite
+    sprite: _BRatbite/Objects/Storage/closet.rsi
+  - type: AccessReader
+    access: [["RedsightOverseer"]]
+    needsMindshield: true
+  - type: EntityStorageVisuals
+    stateBaseClosed: rso
+    stateDoorOpen: rso_open
+    stateDoorClosed: rso_door

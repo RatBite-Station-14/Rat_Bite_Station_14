@@ -24,6 +24,8 @@
   # Goobstation
   - NanotrasenRepresentative
   - BlueshieldOfficer
+  # Ratbite
+  - RedsightOverseer
   special: # Goobstation
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant, FreedomImplant, BluespaceLifelineImplant, RadioImplantCentcomm, NutrimentPumpImplant, StypticStimulatorImplant, DeathRattleImplantCentcomm ]

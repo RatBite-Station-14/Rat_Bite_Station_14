@@ -1,0 +1,24 @@
+# Syrolusite
+
+- type: entity
+  id: UniqueLockerRedsightOverseerFilled
+  suffix: MAP THIS, Unique, Filled
+  parent: LockerRedsightOverseerFilled
+  components:
+  - type: ConditionalSpawner
+    prototypes:
+    - UniqueMarkerRedsightLocker
+
+- type: entity
+  name: redsight locker unique marker
+  id: UniqueMarkerRedsightLocker
+  parent: MarkerBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _BRatbite/Objects/Storage/closet.rsi
+      state: rso
+  - type: UniqueEntityMarker
+    markerName: RedsightLocker

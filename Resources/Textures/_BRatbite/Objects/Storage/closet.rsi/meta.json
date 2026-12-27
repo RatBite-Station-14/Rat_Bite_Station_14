@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Made by Syro",
+  "states": [
+    {
+      "name": "rso"
+    },
+    {
+      "name": "rso_door"
+    },
+    {
+      "name": "rso_open"
+    },
+    {
+      "name": "generic"
+    },
+    {
+      "name": "welded"
+    },
+    {
+      "name": "unlocked"
+    },
+    {
+      "name": "locked"
+    },
+    {
+      "name": "generic_door"
+    },
+    {
+      "name": "generic_open"
+    },
+    {
+      "name": "generic_icon"
+    }
+  ]
+}

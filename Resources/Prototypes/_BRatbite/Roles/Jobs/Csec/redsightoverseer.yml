@@ -38,6 +38,7 @@
   canBeAntag: false
   access:
   - CentralCommand
+  - RedsightOverseer
   - Maintenance
   - External
   - Command
