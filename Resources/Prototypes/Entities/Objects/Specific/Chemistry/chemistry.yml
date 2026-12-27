@@ -348,8 +348,9 @@
   description: Used to contain chemicals or solutions without reactions.
   id: CryostasisBeaker
   components:
-  - type: Spillable
-    solution: beaker
+  # Ratbite - kill 10 billion cryostasis bombs
+  #- type: Spillable
+  #  solution: beaker
   - type: Sprite
     sprite: Objects/Specific/Chemistry/beaker_cryostasis.rsi
     layers:
