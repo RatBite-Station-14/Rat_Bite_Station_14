@@ -10,10 +10,10 @@ namespace Content.Goobstation.Server.MiscSignaller
     {
         [DataField]
         public ProtoId<SourcePortPrototype> Port = "Triggered";
-       
+
         [DataField]
         public TimeSpan ActivationInterval = TimeSpan.FromSeconds(3);
-       
+
         public TimeSpan NextActivationWindow;
     }
 }

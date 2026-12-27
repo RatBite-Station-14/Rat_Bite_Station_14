@@ -511,7 +511,7 @@
   components:
   - type: Sprite
     state: stone_deco
-    
+
 - type: entity
   parent: CMPlatform
   id: RMCPlatformSandstone
@@ -539,7 +539,7 @@
   - type: Sprite
     state: stone_deco
     color: "#b29082"
-    
+
 - type: entity
   parent: CMPlatform
   id: RMCPlatformSandstoneStairRight
