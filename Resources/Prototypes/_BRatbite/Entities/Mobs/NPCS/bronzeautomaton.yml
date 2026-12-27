@@ -4,7 +4,7 @@
   parent:
   - BaseMob
   - MobCombat
-  description: An articulated bronze construct humming with quiet purpose.
+  description: Forged from ancient bronze and powered by an unknown crystal, this heap of metal knows how to bust a move.
   components:
   - type: Sprite
     drawdepth: Mobs
