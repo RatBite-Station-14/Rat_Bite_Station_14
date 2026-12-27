@@ -11,8 +11,8 @@ using Content.Shared.Weapons.Melee;
 
 public sealed partial class PaciFistSystem : EntitySystem
 {
-    [Dependency] private readonly InventorySystem _inventory = default!;
-    [Dependency] private readonly UnarmedCombatSkillSystem _unarmedCombat = default!;
+    [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private UnarmedCombatSkillSystem _unarmedCombat = default!;
 
     public bool IsBarehandWeapon(EntityUid user, EntityUid? weapon)
     {

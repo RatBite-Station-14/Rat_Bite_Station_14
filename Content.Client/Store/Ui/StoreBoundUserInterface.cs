@@ -14,7 +14,7 @@ namespace Content.Client.Store.Ui;
 [UsedImplicitly]
 public sealed partial class StoreBoundUserInterface : BoundUserInterface
 {
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
 
     [ViewVariables]
     private StoreMenu? _menu;

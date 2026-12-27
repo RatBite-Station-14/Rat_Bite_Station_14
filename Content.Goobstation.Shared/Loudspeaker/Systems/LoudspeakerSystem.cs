@@ -14,8 +14,8 @@ namespace Content.Goobstation.Shared.Loudspeaker.Systems;
 public sealed partial class LoudSpeakerSystem : EntitySystem
 {
 
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()
     {

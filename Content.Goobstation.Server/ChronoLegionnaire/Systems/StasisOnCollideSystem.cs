@@ -11,7 +11,7 @@ namespace Content.Goobstation.Server.ChronoLegionnaire.Systems;
 [UsedImplicitly]
 public sealed partial class StasisOnCollideSystem : EntitySystem
 {
-    [Dependency] private readonly StasisSystem _stasisSystem = default!;
+    [Dependency] private StasisSystem _stasisSystem = default!;
 
     public override void Initialize()
     {

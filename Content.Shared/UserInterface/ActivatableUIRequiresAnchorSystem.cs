@@ -9,7 +9,7 @@ namespace Content.Shared.UserInterface;
 /// </summary>
 public sealed partial class ActivatableUIRequiresAnchorSystem : EntitySystem
 {
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()
     {

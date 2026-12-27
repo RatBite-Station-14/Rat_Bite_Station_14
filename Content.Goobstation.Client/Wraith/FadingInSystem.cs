@@ -5,7 +5,7 @@ namespace Content.Goobstation.Client.Wraith;
 
 public sealed partial class FadingInSystem : EntitySystem
 {
-    [Dependency] private readonly SpriteSystem _sprites = default!;
+    [Dependency] private SpriteSystem _sprites = default!;
 
     public override void Initialize()
     {

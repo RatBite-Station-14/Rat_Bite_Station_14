@@ -16,7 +16,7 @@ namespace Content.Goobstation.Shared.Enchanting.Components;
 /// </summary>
 public sealed partial class EnchantRelaySystem : EntitySystem
 {
-    [Dependency] private readonly InventorySystem _inventory = default!;
+    [Dependency] private InventorySystem _inventory = default!;
 
     public override void Initialize()
     {

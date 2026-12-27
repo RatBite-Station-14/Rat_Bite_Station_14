@@ -10,7 +10,7 @@ namespace Content.Goobstation.Shared.Stacks;
 /// </summary>
 public abstract partial class GoobSharedStackSystem : EntitySystem
 {
-    [Dependency] private readonly SharedUserInterfaceSystem _ui = default!;
+    [Dependency] private SharedUserInterfaceSystem _ui = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

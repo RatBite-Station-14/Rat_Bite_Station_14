@@ -7,8 +7,8 @@ namespace Content.Goobstation.Shared.ItemToggle;
 
 public sealed partial class ItemToggleVisualsSystem : EntitySystem
 {
-    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
-    [Dependency] private readonly SharedItemSystem _item = default!;
+    [Dependency] private SharedAppearanceSystem _appearance = default!;
+    [Dependency] private SharedItemSystem _item = default!;
     public override void Initialize()
     {
         base.Initialize();

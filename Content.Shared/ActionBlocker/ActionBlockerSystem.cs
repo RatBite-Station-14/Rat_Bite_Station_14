@@ -28,7 +28,7 @@ namespace Content.Shared.ActionBlocker
     [UsedImplicitly]
     public sealed partial class ActionBlockerSystem : EntitySystem
     {
-        [Dependency] private readonly SharedContainerSystem _container = default!;
+        [Dependency] private SharedContainerSystem _container = default!;
 
         private EntityQuery<ComplexInteractionComponent> _complexInteractionQuery;
 

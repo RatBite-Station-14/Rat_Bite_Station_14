@@ -15,9 +15,9 @@ internal abstract partial class BasePatronDbCommand : LocalizedCommands
 {
     protected static readonly string[] BoolOptions = ["true", "false"];
 
-    [Dependency] protected readonly IServerDbManager Db = default!;
-    [Dependency] protected readonly LinkAccountManager LinkAccount = default!;
-    [Dependency] protected readonly IPlayerManager PlayerManager = default!;
+    [Dependency] protected IServerDbManager Db = default!;
+    [Dependency] protected LinkAccountManager LinkAccount = default!;
+    [Dependency] protected IPlayerManager PlayerManager = default!;
 
     protected async Task<RMCPatronTier?> FindTier(IConsoleShell shell, string idOrName)
     {

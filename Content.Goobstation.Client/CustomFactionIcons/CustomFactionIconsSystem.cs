@@ -6,7 +6,7 @@ namespace Content.Goobstation.Client.CustomFactionIcons;
 
 public sealed partial class CustomFactionIconsSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _prototype = default!;
+    [Dependency] private IPrototypeManager _prototype = default!;
 
     public override void Initialize()
     {

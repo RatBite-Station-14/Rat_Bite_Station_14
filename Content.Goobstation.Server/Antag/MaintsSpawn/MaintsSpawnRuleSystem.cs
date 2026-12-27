@@ -9,7 +9,7 @@ namespace Content.Goobstation.Server.Antag.MaintsSpawn;
 
 public sealed partial class MaintsSpawnRule : StationEventSystem<MaintsSpawnRuleComponent>
 {
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
 
     public override void Initialize()
     {

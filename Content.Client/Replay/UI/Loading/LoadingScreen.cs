@@ -11,8 +11,8 @@ namespace Content.Client.Replay.UI.Loading;
 [Virtual]
 public partial class LoadingScreen<TResult> : State
 {
-    [Dependency] private readonly IResourceCache _resourceCache = default!;
-    [Dependency] private readonly IUserInterfaceManager _userInterfaceManager = default!;
+    [Dependency] private IResourceCache _resourceCache = default!;
+    [Dependency] private IUserInterfaceManager _userInterfaceManager = default!;
 
     public event Action<TResult?, Exception?>? OnJobFinished;
     private LoadingScreenControl _screen = default!;

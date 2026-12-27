@@ -8,7 +8,7 @@ namespace Content.Shared.Silicons.Bots;
 /// </summary>
 public abstract partial class SharedHugBotSystem : EntitySystem
 {
-    [Dependency] private readonly EmagSystem _emag = default!;
+    [Dependency] private EmagSystem _emag = default!;
 
     public override void Initialize()
     {

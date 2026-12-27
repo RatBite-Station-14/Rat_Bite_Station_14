@@ -11,8 +11,8 @@ namespace Content.Client.Light.EntitySystems;
 
 public sealed partial class RotatingLightSystem : SharedRotatingLightSystem
 {
-    [Dependency] private readonly AnimationPlayerSystem _animations = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private AnimationPlayerSystem _animations = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
     private Animation GetAnimation(float speed, int dir) // Goob edit
     {

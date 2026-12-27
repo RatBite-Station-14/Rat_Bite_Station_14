@@ -4,7 +4,7 @@ namespace Content.Goobstation.Shared.Augments;
 
 public sealed partial class AugmentRelaySystem : EntitySystem
 {
-    [Dependency] private readonly AugmentSystem _augment = default!;
+    [Dependency] private AugmentSystem _augment = default!;
 
     public override void Initialize()
     {

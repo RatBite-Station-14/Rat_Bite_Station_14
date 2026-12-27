@@ -5,7 +5,7 @@ namespace Content.Goobstation.Shared.Examine;
 
 public sealed partial class ToggleExamineSystem : EntitySystem
 {
-    [Dependency] private readonly ItemToggleSystem _toggle = default!;
+    [Dependency] private ItemToggleSystem _toggle = default!;
 
     public override void Initialize()
     {

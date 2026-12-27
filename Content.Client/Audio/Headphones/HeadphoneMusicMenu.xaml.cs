@@ -17,7 +17,7 @@ namespace Content.Client.Audio.Headphones;
 [GenerateTypedNameReferences]
 public sealed partial class HeadphoneMusicMenu : FancyWindow
 {
-    [Dependency] private readonly IEntityManager _entManager = default!;
+    [Dependency] private IEntityManager _entManager = default!;
     private readonly AudioSystem _audioSystem;
 
     public event Action<ProtoId<JukeboxPrototype>>? OnSongSelected;

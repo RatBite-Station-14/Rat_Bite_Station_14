@@ -16,7 +16,7 @@ namespace Content.Goobstation.Client.Enchanting.Systems;
 /// </summary>
 public sealed partial class EnchantVisualsSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public readonly ProtoId<ShaderPrototype> Shader = "Enchant";
 

@@ -22,7 +22,7 @@ namespace Content.Client._EinsteinEngines.Power.Systems;
 /// </remarks>
 public sealed partial class BatteryDrinkerSystem : SharedBatteryDrinkerSystem
 {
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
 
     public override void Initialize()
     {

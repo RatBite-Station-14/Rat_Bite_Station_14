@@ -10,7 +10,7 @@ namespace Content.Shared._Goobstation.Wizard.FadingTimedDespawn;
 /// </summary>
 public abstract partial class SharedFadingTimedDespawnSystem : EntitySystem
 {
-    [Dependency] protected readonly IGameTiming Timing = default!;
+    [Dependency] protected IGameTiming Timing = default!;
 
     private readonly HashSet<EntityUid> _queuedDespawnEntities = new();
 

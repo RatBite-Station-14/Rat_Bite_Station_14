@@ -10,7 +10,7 @@ namespace Content.Client.Commands;
 [UsedImplicitly]
 internal sealed partial class AtvRangeCommand : LocalizedCommands
 {
-    [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
+    [Dependency] private IEntitySystemManager _entitySystemManager = default!;
 
     public override string Command => "atvrange";
 
@@ -47,7 +47,7 @@ internal sealed partial class AtvRangeCommand : LocalizedCommands
 [UsedImplicitly]
 internal sealed partial class AtvModeCommand : LocalizedCommands
 {
-    [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
+    [Dependency] private IEntitySystemManager _entitySystemManager = default!;
 
     public override string Command => "atvmode";
 
@@ -106,7 +106,7 @@ internal sealed partial class AtvModeCommand : LocalizedCommands
 [UsedImplicitly]
 internal sealed partial class AtvCBMCommand : LocalizedCommands
 {
-    [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
+    [Dependency] private IEntitySystemManager _entitySystemManager = default!;
 
     public override string Command => "atvcbm";
 

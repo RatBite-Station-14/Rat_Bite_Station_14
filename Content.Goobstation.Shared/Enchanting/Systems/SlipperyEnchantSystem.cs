@@ -8,7 +8,7 @@ namespace Content.Goobstation.Shared.Enchanting.Systems;
 /// </summary>
 public sealed partial class SlipperyEnchantSystem : EntitySystem
 {
-    [Dependency] private readonly EnchantingSystem _enchanting = default!;
+    [Dependency] private EnchantingSystem _enchanting = default!;
 
     public override void Initialize()
     {

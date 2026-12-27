@@ -16,10 +16,10 @@ namespace Content.Goobstation.Server.SlaughterDemon;
 /// </summary>
 public sealed partial class DemonicWhisperSystem : EntitySystem
 {
-    [Dependency] private readonly QuickDialogSystem _quickDialog = default!;
-    [Dependency] private readonly PrayerSystem _prayer = default!;
-    [Dependency] private readonly PopupSystem _popup = default!;
-    [Dependency] private readonly IdentitySystem _identity = default!;
+    [Dependency] private QuickDialogSystem _quickDialog = default!;
+    [Dependency] private PrayerSystem _prayer = default!;
+    [Dependency] private PopupSystem _popup = default!;
+    [Dependency] private IdentitySystem _identity = default!;
 
     private EntityQuery<ActorComponent> _actorQuery;
 

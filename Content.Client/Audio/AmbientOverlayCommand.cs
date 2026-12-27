@@ -6,7 +6,7 @@ namespace Content.Client.Audio;
 
 public sealed partial class AmbientOverlayCommand : LocalizedEntityCommands
 {
-    [Dependency] private readonly AmbientSoundSystem _ambient = default!;
+    [Dependency] private AmbientSoundSystem _ambient = default!;
 
     public override string Command => "showambient";
 

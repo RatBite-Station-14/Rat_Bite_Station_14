@@ -9,7 +9,7 @@ namespace Content.Shared._Lavaland.EntityEffects.EffectConditions;
 
 public sealed partial class PressureThresholdEntityConditionSystem : EntityConditionSystem<TransformComponent, PressureThresholdCondition>
 {
-    [Dependency] private readonly SharedLavalandAtmosphereSystem _atmosLavaland = default!;
+    [Dependency] private SharedLavalandAtmosphereSystem _atmosLavaland = default!;
 
     protected override void Condition(Entity<TransformComponent> entity, ref EntityConditionEvent<PressureThresholdCondition> args)
     {

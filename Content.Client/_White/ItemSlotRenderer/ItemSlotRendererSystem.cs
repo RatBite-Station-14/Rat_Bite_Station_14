@@ -26,10 +26,10 @@ namespace Content.Client._White.ItemSlotRenderer;
 /// </summary>
 public sealed partial class ItemSlotRendererSystem : EntitySystem
 {
-    [Dependency] private readonly IReflectionManager _reflection = default!;
-    [Dependency] private readonly ItemSlotsSystem _slot = default!;
-    [Dependency] private readonly IClyde _clyde = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private IReflectionManager _reflection = default!;
+    [Dependency] private ItemSlotsSystem _slot = default!;
+    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     public override void Initialize()
     {
@@ -102,7 +102,7 @@ public sealed partial class ItemSlotRendererSystem : EntitySystem
 /// </summary>
 public sealed partial class SpriteToLayerBullshitOverlay : Overlay
 {
-    [Dependency] private readonly EntityManager _entMan = default!;
+    [Dependency] private EntityManager _entMan = default!;
 
     public override OverlaySpace Space => OverlaySpace.ScreenSpaceBelowWorld;
 

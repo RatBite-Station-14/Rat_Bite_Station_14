@@ -9,8 +9,8 @@ namespace Content.Goobstation.Server.Light.EntitySystems;
 /// </summary>
 public sealed partial class ToggleableOccluderSystem : EntitySystem
 {
-    [Dependency] private readonly DeviceLinkSystem _signalSystem = default!;
-    [Dependency] private readonly OccluderSystem _occluder = default!;
+    [Dependency] private DeviceLinkSystem _signalSystem = default!;
+    [Dependency] private OccluderSystem _occluder = default!;
 
     public override void Initialize()
     {

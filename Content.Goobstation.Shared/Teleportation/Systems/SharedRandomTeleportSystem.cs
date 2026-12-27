@@ -23,12 +23,12 @@ namespace Content.Goobstation.Shared.Teleportation.Systems;
 [Virtual]
 public partial class SharedRandomTeleportSystem : EntitySystem
 {
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly SharedTransformSystem _xform = default!;
-    [Dependency] private readonly PullingSystem _pullingSystem = default!;
-    [Dependency] private readonly SparksSystem _sparks = default!;
-    [Dependency] private readonly SharedMapSystem _map = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private SharedTransformSystem _xform = default!;
+    [Dependency] private PullingSystem _pullingSystem = default!;
+    [Dependency] private SparksSystem _sparks = default!;
+    [Dependency] private SharedMapSystem _map = default!;
 
     private EntityQuery<PhysicsComponent> _physicsQuery;
 

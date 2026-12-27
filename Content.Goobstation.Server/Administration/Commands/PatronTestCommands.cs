@@ -13,7 +13,7 @@ internal sealed partial class PatronTestAddCommand : LocalizedCommands
 {
     private static readonly string[] BoolOptions = ["true", "false"];
 
-    [Dependency] private readonly LinkAccountManager _linkAccount = default!;
+    [Dependency] private LinkAccountManager _linkAccount = default!;
 
     public override string Command => "patrontest:add";
 
@@ -86,8 +86,8 @@ internal sealed partial class PatronTestAddCommand : LocalizedCommands
 [AdminCommand(AdminFlags.Host)]
 internal sealed partial class PatronTestSetCommand : LocalizedCommands
 {
-    [Dependency] private readonly LinkAccountManager _linkAccount = default!;
-    [Dependency] private readonly ISharedPlayerManager _playerManager = default!;
+    [Dependency] private LinkAccountManager _linkAccount = default!;
+    [Dependency] private ISharedPlayerManager _playerManager = default!;
 
     public override string Command => "patrontest:set";
 
@@ -168,8 +168,8 @@ internal sealed partial class PatronTestSetCommand : LocalizedCommands
 [AdminCommand(AdminFlags.Host)]
 internal sealed partial class PatronTestListCommand : LocalizedCommands
 {
-    [Dependency] private readonly LinkAccountManager _linkAccount = default!;
-    [Dependency] private readonly ISharedPlayerManager _playerManager = default!;
+    [Dependency] private LinkAccountManager _linkAccount = default!;
+    [Dependency] private ISharedPlayerManager _playerManager = default!;
 
     public override string Command => "patrontest:list";
 

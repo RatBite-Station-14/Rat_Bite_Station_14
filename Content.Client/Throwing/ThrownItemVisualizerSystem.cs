@@ -12,8 +12,8 @@ namespace Content.Client.Throwing;
 /// </summary>
 public sealed partial class ThrownItemVisualizerSystem : EntitySystem
 {
-    [Dependency] private readonly AnimationPlayerSystem _anim = default!;
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private AnimationPlayerSystem _anim = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     private const string AnimationKey = "thrown-item";
 

@@ -8,8 +8,8 @@ namespace Content.Shared._White.Weapons.Ranged.Systems;
 
 public sealed partial class PlasmaAmmoProviderSystem : EntitySystem
 {
-    [Dependency] private readonly SharedGunSystem _gun = default!;
-    [Dependency] private readonly SharedPlasmaSystem _plasma = default!;
+    [Dependency] private SharedGunSystem _gun = default!;
+    [Dependency] private SharedPlasmaSystem _plasma = default!;
 
     public override void Initialize()
     {

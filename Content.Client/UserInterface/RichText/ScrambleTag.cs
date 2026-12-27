@@ -14,7 +14,7 @@ namespace Content.Client.UserInterface.RichText;
 [UsedImplicitly]
 public sealed partial class ScrambleTag : IMarkupTagHandler
 {
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     private const int MaxScrambleLength = 32;
 

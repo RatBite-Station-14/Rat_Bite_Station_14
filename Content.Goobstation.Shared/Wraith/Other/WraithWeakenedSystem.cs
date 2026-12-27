@@ -9,7 +9,7 @@ namespace Content.Goobstation.Shared.Wraith.Other;
 /// </summary>
 public sealed partial class WraithWeakenedSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
 
     public override void Initialize()
     {

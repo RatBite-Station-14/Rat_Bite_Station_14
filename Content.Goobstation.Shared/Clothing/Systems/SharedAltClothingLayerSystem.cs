@@ -13,7 +13,7 @@ namespace Content.Goobstation.Shared.Clothing.Systems;
 
 public sealed partial class SharedAltClothingLayerSystem : EntitySystem
 {
-    [Dependency] private readonly SharedItemSystem _item = default!;
+    [Dependency] private SharedItemSystem _item = default!;
 
     public override void Initialize()
     {

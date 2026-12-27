@@ -7,7 +7,7 @@ namespace Content.Client.Emp;
 
 public sealed partial class EmpSystem : SharedEmpSystem
 {
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
     public override void Initialize()
     {

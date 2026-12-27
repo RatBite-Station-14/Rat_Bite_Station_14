@@ -7,7 +7,7 @@ using Robust.Client.GameObjects;
 namespace Content.Goobstation.Client.Alert.EntitySystems;
 public sealed partial class ValueRelatedAlertSystem : EntitySystem
 {
-    [Dependency] private readonly SpriteSystem _spriteSystem = default!;
+    [Dependency] private SpriteSystem _spriteSystem = default!;
 
     public override void Initialize()
     {

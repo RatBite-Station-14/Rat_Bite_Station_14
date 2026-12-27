@@ -17,10 +17,10 @@ namespace Content.Shared.Body.Systems;
 
 public sealed partial class LungSystem : EntitySystem
 {
-    [Dependency] private readonly SharedAtmosphereSystem _atmos = default!;
-    [Dependency] private readonly SharedInternalsSystem _internals = default!;
-    [Dependency] private readonly InventorySystem _inventory = default!; // Goobstaiton
-    [Dependency] private readonly SharedSolutionContainerSystem _solutionContainerSystem = default!;
+    [Dependency] private SharedAtmosphereSystem _atmos = default!;
+    [Dependency] private SharedInternalsSystem _internals = default!;
+    [Dependency] private InventorySystem _inventory = default!; // Goobstaiton
+    [Dependency] private SharedSolutionContainerSystem _solutionContainerSystem = default!;
 
     public override void Initialize()
     {

@@ -8,8 +8,8 @@ namespace Content.Goobstation.Shared.MomentumSteering;
 
 public sealed partial class MomentumSteeringSystem : CommonMomentumSteeringSystem
 {
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly SharedJitteringSystem _jittering = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private SharedJitteringSystem _jittering = default!;
 
     private EntityQuery<JetpackUserComponent> _jetpackUserQuery;
 

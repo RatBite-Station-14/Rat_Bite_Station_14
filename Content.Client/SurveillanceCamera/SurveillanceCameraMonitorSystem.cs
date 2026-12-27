@@ -6,7 +6,7 @@ namespace Content.Client.SurveillanceCamera;
 
 public sealed partial class SurveillanceCameraMonitorSystem : EntitySystem
 {
-    [Dependency] private readonly IClientGameTiming _gameTiming = default!; // Goobstation
+    [Dependency] private IClientGameTiming _gameTiming = default!; // Goobstation
 
     public override void Update(float frameTime)
     {

@@ -9,8 +9,8 @@ namespace Content.Goobstation.Shared.Harvestable;
 /// </summary>
 public sealed partial class HarvestableSystem : EntitySystem
 {
-    [Dependency] private readonly SharedHandsSystem _handSystem = default!;
-    [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
+    [Dependency] private SharedHandsSystem _handSystem = default!;
+    [Dependency] private SharedDoAfterSystem _doAfter = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

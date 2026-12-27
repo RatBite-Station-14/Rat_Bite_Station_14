@@ -11,7 +11,7 @@ namespace Content.Client.UserInterface.Systems;
 /// </summary>
 public sealed partial class ProgressColorSystem : EntitySystem
 {
-    [Dependency] private readonly IConfigurationManager _configuration = default!;
+    [Dependency] private IConfigurationManager _configuration = default!;
 
     private bool _colorBlindFriendly;
 

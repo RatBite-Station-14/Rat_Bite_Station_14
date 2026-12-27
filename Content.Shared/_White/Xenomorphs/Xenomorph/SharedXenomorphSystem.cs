@@ -7,8 +7,8 @@ namespace Content.Shared._White.Xenomorphs.Xenomorph;
 
 public abstract partial class SharedXenomorphSystem : EntitySystem
 {
-    [Dependency] private readonly TagSystem _tag = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private TagSystem _tag = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     private static readonly ProtoId<TagPrototype> XenomorphItemTag = "XenomorphItem";
 

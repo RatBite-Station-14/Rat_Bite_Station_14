@@ -5,7 +5,7 @@ namespace Content.Goobstation.Shared.LightDetection.Systems;
 
 public abstract partial class SharedLightDetectionDamageSystem : EntitySystem
 {
-    [Dependency] private readonly AlertsSystem _alerts = default!;
+    [Dependency] private AlertsSystem _alerts = default!;
 
     public override void Initialize()
     {

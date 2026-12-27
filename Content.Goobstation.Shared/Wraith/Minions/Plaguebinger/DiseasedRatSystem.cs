@@ -9,7 +9,7 @@ namespace Content.Goobstation.Shared.Wraith.Minions.Plaguebringer;
 /// </summary>
 public abstract partial class SharedDiseasedRatSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public override void Initialize()
     {

@@ -12,8 +12,8 @@ namespace Content.Goobstation.Server.GameTicking;
 /// </summary>
 public sealed partial class AddGameRuleOnUseSystem : EntitySystem
 {
-    [Dependency] private readonly GameTicker _gameTicker = default!;
-    [Dependency] private readonly PopupSystem _popupSystem = default!;
+    [Dependency] private GameTicker _gameTicker = default!;
+    [Dependency] private PopupSystem _popupSystem = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

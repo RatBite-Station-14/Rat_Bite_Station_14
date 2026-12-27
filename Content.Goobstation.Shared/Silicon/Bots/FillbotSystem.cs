@@ -8,8 +8,8 @@ namespace Content.Goobstation.Shared.Silicon.Bots;
 
 public sealed partial class FillbotSystem : EntitySystem
 {
-    [Dependency] private readonly IEntityManager _entityManager = default!;
-    [Dependency] private readonly SharedDeviceLinkSystem _deviceLink = default!;
+    [Dependency] private IEntityManager _entityManager = default!;
+    [Dependency] private SharedDeviceLinkSystem _deviceLink = default!;
 
     [Dependency] private SharedHandsSystem _sharedHandsSystem = default!;
 

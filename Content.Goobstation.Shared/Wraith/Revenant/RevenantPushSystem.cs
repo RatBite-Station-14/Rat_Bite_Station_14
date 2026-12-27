@@ -9,9 +9,9 @@ namespace Content.Goobstation.Shared.Wraith.Revenant;
 /// </summary>
 public sealed partial class RevenantPushSystem : EntitySystem
 {
-    [Dependency] private readonly GrabThrownSystem _grab = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
+    [Dependency] private GrabThrownSystem _grab = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

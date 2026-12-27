@@ -5,7 +5,7 @@ namespace Content.Shared._Lavaland.Megafauna.Systems;
 
 public sealed partial class MegafaunaAnchorSystem : EntitySystem
 {
-    [Dependency] private readonly SharedTransformSystem _xform = default!;
+    [Dependency] private SharedTransformSystem _xform = default!;
 
     public override void Initialize()
     {

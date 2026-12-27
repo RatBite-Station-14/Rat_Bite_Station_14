@@ -9,7 +9,7 @@ namespace Content.Shared._Goobstation.Wizard.Simians;
 
 public sealed partial class DropItemsOnTimedDespawnSystem : EntitySystem
 {
-    [Dependency] private readonly SharedHandsSystem _hands = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
 
     public override void Initialize()
     {

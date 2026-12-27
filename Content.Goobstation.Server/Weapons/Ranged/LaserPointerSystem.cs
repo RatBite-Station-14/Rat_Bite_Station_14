@@ -9,7 +9,7 @@ namespace Content.Goobstation.Server.Weapons.Ranged;
 
 public sealed partial class LaserPointerSystem : SharedLaserPointerSystem
 {
-    [Dependency] private readonly PvsOverrideSystem _override = default!;
+    [Dependency] private PvsOverrideSystem _override = default!;
 
     protected override void PvsOverride(EntityUid entity)
     {

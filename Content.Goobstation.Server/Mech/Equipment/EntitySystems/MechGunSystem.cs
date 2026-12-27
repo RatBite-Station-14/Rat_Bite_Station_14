@@ -12,8 +12,8 @@ using Content.Shared.Weapons.Ranged.Components;
 namespace Content.Goobstation.Server.Mech.Equipment.EntitySystems;
 public sealed partial class MechGunSystem : EntitySystem
 {
-    [Dependency] private readonly MechSystem _mech = default!;
-    [Dependency] private readonly BatterySystem _battery = default!;
+    [Dependency] private MechSystem _mech = default!;
+    [Dependency] private BatterySystem _battery = default!;
 
     public override void Initialize()
     {

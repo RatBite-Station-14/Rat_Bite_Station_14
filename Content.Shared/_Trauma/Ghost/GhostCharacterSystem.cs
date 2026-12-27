@@ -13,7 +13,7 @@ namespace Content.Trauma.Shared.Ghost;
 /// </summary>
 public sealed partial class GhostCharacterSystem : EntitySystem
 {
-    [Dependency] private readonly ISharedPlayerManager _player = default!;
+    [Dependency] private ISharedPlayerManager _player = default!;
 
     [ViewVariables(VVAccess.ReadWrite)] // use vvwrite probably
     private Dictionary<NetUserId, CharacterData> _data = new();

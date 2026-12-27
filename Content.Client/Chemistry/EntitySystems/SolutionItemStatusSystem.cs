@@ -13,7 +13,7 @@ namespace Content.Client.Chemistry.EntitySystems;
 /// <seealso cref="SolutionStatusControl"/>
 public sealed partial class SolutionItemStatusSystem : EntitySystem
 {
-    [Dependency] private readonly SharedSolutionContainerSystem _solutionContainerSystem = default!;
+    [Dependency] private SharedSolutionContainerSystem _solutionContainerSystem = default!;
 
     public override void Initialize()
     {

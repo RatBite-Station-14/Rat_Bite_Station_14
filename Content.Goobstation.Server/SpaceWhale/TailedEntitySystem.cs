@@ -5,7 +5,7 @@ namespace Content.Goobstation.Server.SpaceWhale; // predictions? how bout you pr
 
 public sealed partial class TailedEntitySystem : EntitySystem
 {
-    [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
+    [Dependency] private SharedTransformSystem _transformSystem = default!;
 
 
     public override void Initialize()

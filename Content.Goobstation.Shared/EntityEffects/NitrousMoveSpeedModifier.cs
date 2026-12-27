@@ -37,7 +37,7 @@ public sealed partial class NitrousMovespeedModifier : EntityEffectBase<NitrousM
 /// </summary>
 public sealed partial class NitrousMovespeedModifierEffectSystem : EntityEffectSystem<InputMoverComponent, NitrousMovespeedModifier>
 {
-    [Dependency] private readonly MovementModStatusSystem _movementMod = default!;
+    [Dependency] private MovementModStatusSystem _movementMod = default!;
 
     public static readonly EntProtoId StatusEffect = "NitrousStatusEffect";
 

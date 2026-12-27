@@ -8,8 +8,8 @@ namespace Content.Goobstation.Shared.Containers.OnCollide;
 
 public sealed partial class InsertToContainerOnCollideSystem : EntitySystem
 {
-    [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
-    [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
+    [Dependency] private SharedContainerSystem _containerSystem = default!;
+    [Dependency] private EntityWhitelistSystem _whitelistSystem = default!;
 
 
     /// <inheritdoc/>

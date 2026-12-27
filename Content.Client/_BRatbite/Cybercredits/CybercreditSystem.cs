@@ -8,7 +8,7 @@ namespace Content.Client._BRatbite.Cybercredits;
 
 public sealed partial class CybercreditSystem : EntitySystem
 {
-    [Dependency] private readonly IPlayerManager _player = default!;
+    [Dependency] private IPlayerManager _player = default!;
 
     public int Available { get; private set; }
     public int CapLeft { get; private set; }

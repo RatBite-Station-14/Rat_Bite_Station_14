@@ -7,7 +7,7 @@ namespace Content.Shared.Physics;
 
 public sealed partial class SharedPreventCollideSystem : EntitySystem
 {
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
 
     public override void Initialize()
     {

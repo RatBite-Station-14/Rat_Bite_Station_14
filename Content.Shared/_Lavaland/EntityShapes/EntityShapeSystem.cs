@@ -11,11 +11,11 @@ namespace Content.Shared._Lavaland.EntityShapes;
 
 public sealed partial class EntityShapeSystem : EntitySystem
 {
-    [Dependency] private readonly AngerSystem _anger = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly IPrototypeManager _protoMan = default!;
-    [Dependency] private readonly INetManager _net = default!;
-    [Dependency] private readonly SharedMapSystem _mapSystem = default!;
+    [Dependency] private AngerSystem _anger = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private IPrototypeManager _protoMan = default!;
+    [Dependency] private INetManager _net = default!;
+    [Dependency] private SharedMapSystem _mapSystem = default!;
 
     private EntityQuery<ShapeSpawnerComponent> _spawnerQuery;
     private EntityQuery<ShapeSpawnerCounterComponent> _counterQuery;

@@ -13,10 +13,10 @@ namespace Content.Shared._Lavaland.Megafauna.Systems;
 /// </summary>
 public sealed partial class MegafaunaBlinkSystem : EntitySystem
 {
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly SharedTransformSystem _xform = default!;
-    [Dependency] private readonly SharedMapSystem _mapSystem = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private SharedTransformSystem _xform = default!;
+    [Dependency] private SharedMapSystem _mapSystem = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     private EntityQuery<MegafaunaBlinkComponent> _blinkQuery;
 

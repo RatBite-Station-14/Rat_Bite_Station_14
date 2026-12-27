@@ -9,7 +9,7 @@ namespace Content.Shared.Shuttles.Systems
 {
     public abstract partial class SharedShuttleConsoleSystem : EntitySystem
     {
-        [Dependency] protected readonly ActionBlockerSystem ActionBlockerSystem = default!;
+        [Dependency] protected ActionBlockerSystem ActionBlockerSystem = default!;
 
         public override void Initialize()
         {

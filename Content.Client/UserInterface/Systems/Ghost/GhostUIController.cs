@@ -18,12 +18,12 @@ namespace Content.Client.UserInterface.Systems.Ghost;
 public sealed partial class GhostUIController : UIController, IOnSystemChanged<GhostSystem>
 {
     public static event Action<GhostGui>? OnGuiLoaded;
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly IEntityNetworkManager _net = default!;
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private IEntityNetworkManager _net = default!;
 
     [UISystemDependency] private readonly GhostSystem? _system = default;
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
-    [Dependency] private readonly IGameController _gameController = default!;
+    [Dependency] private IConfigurationManager _cfg = default!;
+    [Dependency] private IGameController _gameController = default!;
 
     private int _altServerPopCount = 0;
 

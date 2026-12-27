@@ -7,7 +7,7 @@ namespace Content.Shared.Stunnable;
 
 public abstract partial class SharedStunbatonSystem : EntitySystem
 {
-    [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
+    [Dependency] private ActionBlockerSystem _actionBlocker = default!;
 
     public override void Initialize()
     {

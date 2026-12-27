@@ -11,8 +11,8 @@ namespace Content.Goobstation.Shared.EntityEffects;
 // Ratbite: Changed to transform component so it doesn't break when it becomes unreactive
 public sealed partial class CreateRQuantityEntityReactionEffectSystem : EntityEffectSystem<TransformComponent, CreateRQuantityEntityReactionEffect>
 {
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
     protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<CreateRQuantityEntityReactionEffect> args)
     {

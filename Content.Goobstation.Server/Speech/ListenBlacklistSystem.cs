@@ -10,7 +10,7 @@ namespace Content.Goobstation.Server.Speech;
 /// </summary>
 public sealed partial class ListenBlacklistSystem : EntitySystem
 {
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
 
     public override void Initialize()
     {

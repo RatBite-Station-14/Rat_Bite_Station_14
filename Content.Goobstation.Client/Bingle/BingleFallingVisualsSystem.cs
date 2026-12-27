@@ -14,7 +14,7 @@ namespace Content.Goobstation.Client.Bingle;
 /// </summary>
 public sealed partial class BingleFallingVisualsSystem : EntitySystem
 {
-    [Dependency] private readonly AnimationPlayerSystem _anim = default!;
+    [Dependency] private AnimationPlayerSystem _anim = default!;
 
     private readonly string _chasmFallAnimationKey = "chasm_fall";
 

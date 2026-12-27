@@ -9,7 +9,7 @@ namespace Content.Goobstation.Shared.Wraith.Actions;
 /// </summary>
 public sealed partial class ActionUseDelayOnUseSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
 
     private EntityQuery<ActionComponent> _actionQuery;
 

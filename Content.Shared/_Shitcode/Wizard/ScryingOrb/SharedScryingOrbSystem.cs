@@ -8,8 +8,8 @@ namespace Content.Shared._Goobstation.Wizard.ScryingOrb;
 
 public abstract partial class SharedScryingOrbSystem : EntitySystem
 {
-    [Dependency] private readonly InventorySystem _inventory = default!;
-    [Dependency] private readonly SharedHandsSystem _hands = default!;
+    [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
 
     public bool IsScryingOrbEquipped(EntityUid uid)
     {

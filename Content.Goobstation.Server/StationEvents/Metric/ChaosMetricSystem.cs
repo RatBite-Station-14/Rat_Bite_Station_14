@@ -12,7 +12,7 @@ namespace Content.Goobstation.Server.StationEvents.Metric;
 /// </summary>
 public abstract partial class ChaosMetricSystem<T> : EntitySystem where T : Component
 {
-    [Dependency] private readonly GameTicker _gameTicker = default!;
+    [Dependency] private GameTicker _gameTicker = default!;
     public abstract ChaosMetrics CalculateChaos(EntityUid uid, T component, CalculateChaosEvent args);
 
     public override void Initialize()

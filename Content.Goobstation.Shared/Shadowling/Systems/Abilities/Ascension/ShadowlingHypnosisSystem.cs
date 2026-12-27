@@ -14,8 +14,8 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.Ascension;
 /// </summary>
 public sealed partial class ShadowlingHypnosisSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public override void Initialize()
     {

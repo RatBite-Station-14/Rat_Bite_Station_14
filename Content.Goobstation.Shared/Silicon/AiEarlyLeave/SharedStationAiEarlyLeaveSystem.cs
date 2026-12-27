@@ -8,7 +8,7 @@ namespace Content.Goobstation.Shared.Silicon;
 
 public abstract partial class SharedStationAiEarlyLeaveSystem : EntitySystem
 {
-    [Dependency] private readonly SharedContainerSystem _containers = default!;
+    [Dependency] private SharedContainerSystem _containers = default!;
 
     public override void Initialize()
     {
@@ -19,7 +19,7 @@ public abstract partial class SharedStationAiEarlyLeaveSystem : EntitySystem
 
     private EntityUid? GetInsertedAI(Entity<StationAiCoreComponent> ent)
     {
-        if (!_containers.TryGetContainer(ent.Owner, StationAiHolderComponent.Container, out var container) 
+        if (!_containers.TryGetContainer(ent.Owner, StationAiHolderComponent.Container, out var container)
         || container.ContainedEntities.Count != 1)
             return null;
 

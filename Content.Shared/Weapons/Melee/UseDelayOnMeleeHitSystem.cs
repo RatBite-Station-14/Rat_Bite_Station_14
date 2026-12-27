@@ -10,7 +10,7 @@ namespace Content.Shared.Weapons.Melee;
 /// <inheritdoc cref="UseDelayOnMeleeHitComponent"/>
 public sealed partial class UseDelayOnMeleeHitSystem : EntitySystem
 {
-    [Dependency] private readonly UseDelaySystem _delay = default!;
+    [Dependency] private UseDelaySystem _delay = default!;
 
     public override void Initialize()
     {

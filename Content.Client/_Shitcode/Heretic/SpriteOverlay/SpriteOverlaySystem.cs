@@ -6,7 +6,7 @@ namespace Content.Client._Shitcode.Heretic.SpriteOverlay;
 
 public abstract partial class SpriteOverlaySystem<T> : EntitySystem where T : BaseSpriteOverlayComponent
 {
-    [Dependency] protected readonly SpriteSystem Sprite = default!;
+    [Dependency] protected SpriteSystem Sprite = default!;
 
     public override void Initialize()
     {

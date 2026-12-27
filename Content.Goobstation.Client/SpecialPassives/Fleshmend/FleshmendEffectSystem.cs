@@ -8,7 +8,7 @@ namespace Content.Goobstation.Client.SpecialPassives.Fleshmend;
 
 public sealed partial class FleshmendEffectSystem : EntitySystem
 {
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     public override void Initialize()
     {

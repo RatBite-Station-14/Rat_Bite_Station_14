@@ -15,7 +15,7 @@ namespace Content.Goobstation.Server.MisandryBox.Appender;
 
 public sealed partial class AccountAppenderSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _protoMan = default!;
+    [Dependency] private IPrototypeManager _protoMan = default!;
 
     FrozenDictionary<string, AccountAppendPrototype> _protoIds = default!;
 

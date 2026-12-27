@@ -16,7 +16,7 @@ namespace Content.Shared._EinsteinEngines.Silicon.Death;
 /// </remarks>
 public abstract partial class SharedSiliconDeathSystem : EntitySystem
 {
-    [Dependency] private readonly SharedBatteryDrinkerSystem _drinker = default!;
+    [Dependency] private SharedBatteryDrinkerSystem _drinker = default!;
 
     public override void Initialize()
     {

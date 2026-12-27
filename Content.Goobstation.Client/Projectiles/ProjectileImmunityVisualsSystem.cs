@@ -6,8 +6,8 @@ namespace Content.Goobstation.Client.Projectiles;
 
 public sealed partial class DodgeEffectVisualsSystem : EntitySystem
 {
-    [Dependency] private readonly IOverlayManager _overlayMan = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private IOverlayManager _overlayMan = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     private DodgeEffectOverlay _overlay = default!;
 

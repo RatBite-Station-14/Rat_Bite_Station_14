@@ -8,7 +8,7 @@ namespace Content.Client._Shitcode.Wizard.Systems;
 
 public sealed partial class BindSoulSystem : SharedBindSoulSystem
 {
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     public override void Initialize()
     {

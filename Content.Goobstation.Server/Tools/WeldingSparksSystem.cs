@@ -13,7 +13,7 @@ namespace Content.Goobstation.Server.Tools;
 
 public sealed partial class WeldingSparksSystem : EntitySystem
 {
-    [Dependency] private readonly ToolSystem _toolSystem = default!;
+    [Dependency] private ToolSystem _toolSystem = default!;
 
     public override void Initialize()
     {

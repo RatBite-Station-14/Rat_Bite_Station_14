@@ -11,8 +11,8 @@ namespace Content.Goobstation.Server.Objectives;
 /// </summary>
 public sealed partial class KillTheDarkLordObjectiveSystem : EntitySystem
 {
-    [Dependency] private readonly SharedMindSystem _mind = default!;
-    [Dependency] private readonly TargetObjectiveSystem _target = default!;
+    [Dependency] private SharedMindSystem _mind = default!;
+    [Dependency] private TargetObjectiveSystem _target = default!;
     public override void Initialize()
     {
         SubscribeLocalEvent<KillTheDarkLordObjectiveComponent, ObjectiveGetProgressEvent>(OnGetDarkLordKillProgress);

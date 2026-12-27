@@ -11,7 +11,7 @@ namespace Content.Goobstation.Server.Disposals;
 /// </summary>
 public sealed partial class DisposalBlockerSystem : EntitySystem
 {
-    [Dependency] private readonly DisposalTubeSystem _disposalSystem = default!;
+    [Dependency] private DisposalTubeSystem _disposalSystem = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

@@ -10,7 +10,7 @@ namespace Content.Shared.MouseRotator;
 /// <see cref="MouseRotatorComponent"/>
 public abstract partial class SharedMouseRotatorSystem : EntitySystem
 {
-    [Dependency] private readonly RotateToFaceSystem _rotate = default!;
+    [Dependency] private RotateToFaceSystem _rotate = default!;
 
     public override void Initialize()
     {

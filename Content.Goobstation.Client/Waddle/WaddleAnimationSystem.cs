@@ -11,7 +11,7 @@ namespace Content.Goobstation.Client.Waddle;
 
 public sealed partial class WaddleAnimationSystem : SharedWaddleAnimationSystem
 {
-    [Dependency] private readonly AnimationPlayerSystem _animation = default!;
+    [Dependency] private AnimationPlayerSystem _animation = default!;
 
     public override void Initialize()
     {

@@ -9,7 +9,7 @@ namespace Content.Goobstation.Server.Slasher.Objectives;
 /// </summary>
 public sealed partial class SlasherObjectiveSystem : EntitySystem
 {
-    [Dependency] private readonly NumberObjectiveSystem _number = default!;
+    [Dependency] private NumberObjectiveSystem _number = default!;
 
     public override void Initialize()
     {

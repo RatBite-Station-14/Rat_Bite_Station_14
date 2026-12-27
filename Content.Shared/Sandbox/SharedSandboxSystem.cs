@@ -7,7 +7,7 @@ namespace Content.Shared.Sandbox
 {
     public abstract partial class SharedSandboxSystem : EntitySystem
     {
-        [Dependency] protected readonly IPrototypeManager PrototypeManager = default!;
+        [Dependency] protected IPrototypeManager PrototypeManager = default!;
 
         [Serializable, NetSerializable]
         protected sealed class MsgSandboxStatus : EntityEventArgs

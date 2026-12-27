@@ -14,10 +14,10 @@ namespace Content.Goobstation.Shared.Wraith.Curses;
 /// </summary>
 public sealed partial class CursedActionSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly INetManager _netManager = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private INetManager _netManager = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     private const int MaxCursesBeforeFinal = 4;
     /// <inheritdoc/>

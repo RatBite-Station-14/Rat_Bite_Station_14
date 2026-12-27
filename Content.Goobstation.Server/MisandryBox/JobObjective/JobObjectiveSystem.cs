@@ -12,9 +12,9 @@ namespace Content.Goobstation.Server.MisandryBox.JobObjective;
 
 public sealed partial class JobObjectiveSystem : EntitySystem
 {
-    [Dependency] private readonly MindSystem _mind = default!;
-    [Dependency] private readonly ObjectivesSystem _obj = default!;
-    [Dependency] private readonly GameTicker _ticker = default!;
+    [Dependency] private MindSystem _mind = default!;
+    [Dependency] private ObjectivesSystem _obj = default!;
+    [Dependency] private GameTicker _ticker = default!;
 
     private const string Rule = "JobObjectiveRule";
 

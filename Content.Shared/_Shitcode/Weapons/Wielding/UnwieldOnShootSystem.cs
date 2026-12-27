@@ -8,7 +8,7 @@ namespace Content.Shared._Goobstation.Weapons.Wielding;
 
 public sealed partial class UnwieldOnShootSystem : EntitySystem
 {
-    [Dependency] private readonly SharedWieldableSystem _wieldable = default!;
+    [Dependency] private SharedWieldableSystem _wieldable = default!;
 
     public override void Initialize()
     {

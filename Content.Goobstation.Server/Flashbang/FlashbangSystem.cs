@@ -13,8 +13,8 @@ namespace Content.Goobstation.Server.Flashbang;
 
 public sealed partial class FlashbangSystem : EntitySystem
 {
-    [Dependency] private readonly StunSystem _stun = default!;
-    [Dependency] private readonly TagSystem _tag = default!;
+    [Dependency] private StunSystem _stun = default!;
+    [Dependency] private TagSystem _tag = default!;
 
     public override void Initialize()
     {

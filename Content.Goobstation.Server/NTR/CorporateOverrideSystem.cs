@@ -7,7 +7,7 @@ namespace Content.Goobstation.Server.NTR;
 
 public sealed partial class CorporateOverrideSystem : EntitySystem
 {
-    [Dependency] private readonly SharedContainerSystem _container = default!;
+    [Dependency] private SharedContainerSystem _container = default!;
 
     public override void Initialize()
     {

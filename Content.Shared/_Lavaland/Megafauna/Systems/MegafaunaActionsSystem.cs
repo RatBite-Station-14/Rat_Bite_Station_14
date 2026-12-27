@@ -12,8 +12,8 @@ namespace Content.Shared._Lavaland.Megafauna.Systems;
 /// </summary>
 public sealed partial class MegafaunaActionsSystem : EntitySystem
 {
-    [Dependency] private readonly SharedTransformSystem _xform = default!;
-    [Dependency] private readonly INetManager _net = default!;
+    [Dependency] private SharedTransformSystem _xform = default!;
+    [Dependency] private INetManager _net = default!;
 
     public override void Initialize()
     {

@@ -6,7 +6,7 @@ namespace Content.Client.Markers;
 
 public sealed partial class MarkerSystem : EntitySystem
 {
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     private bool _markersVisible;
 

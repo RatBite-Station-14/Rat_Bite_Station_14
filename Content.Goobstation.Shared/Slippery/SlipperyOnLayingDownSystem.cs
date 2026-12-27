@@ -14,7 +14,7 @@ namespace Content.Goobstation.Shared.Slippery;
 public sealed partial class SlipperyOnLayingDownSystem : EntitySystem
 {
 
-    [Dependency] private readonly StandingStateSystem _standing = default!;
+    [Dependency] private StandingStateSystem _standing = default!;
     public override void Initialize()
     {
         base.Initialize();

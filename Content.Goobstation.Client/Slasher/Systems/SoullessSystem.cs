@@ -9,7 +9,7 @@ namespace Content.Goobstation.Client.Slasher.Systems;
 /// </summary>
 public sealed partial class SoullessSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _prototype = default!;
+    [Dependency] private IPrototypeManager _prototype = default!;
 
     public override void Initialize()
     {

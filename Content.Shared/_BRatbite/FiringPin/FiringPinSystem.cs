@@ -11,7 +11,7 @@ namespace Content.Shared._BRatbite.FiringPin;
 /// </summary>
 public sealed partial class FiringPinSystem : EntitySystem
 {
-    [Dependency] protected readonly SharedPopupSystem Popup = default!;
+    [Dependency] protected SharedPopupSystem Popup = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

@@ -9,7 +9,7 @@ namespace Content.Client.Audio.Headphones;
 
 public sealed partial class HeadphoneMusicSystem : EntitySystem
 {
-    [Dependency] private readonly UserInterfaceSystem _ui = default!;
+    [Dependency] private UserInterfaceSystem _ui = default!;
 
     public override void Initialize()
     {

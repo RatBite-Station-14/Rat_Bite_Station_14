@@ -10,8 +10,8 @@ namespace Content.Client.Rotation;
 public sealed partial class RotationVisualizerSystem : SharedRotationVisualsSystem
 {
 
-    [Dependency] private readonly AppearanceSystem _appearance = default!;
-    [Dependency] private readonly AnimationPlayerSystem _animation = default!;
+    [Dependency] private AppearanceSystem _appearance = default!;
+    [Dependency] private AnimationPlayerSystem _animation = default!;
 
     public override void Initialize()
     {

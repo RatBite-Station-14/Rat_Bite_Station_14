@@ -5,7 +5,7 @@ namespace Content.Goobstation.Shared.Teleportation.Systems;
 
 public sealed partial class BlockTeleportSystem : EntitySystem
 {
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()
     {

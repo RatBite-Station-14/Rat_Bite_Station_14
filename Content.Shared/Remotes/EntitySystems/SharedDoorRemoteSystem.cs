@@ -16,10 +16,10 @@ namespace Content.Shared.Remotes.EntitySystems;
 // remote too
 public abstract partial class SharedDoorRemoteSystem : EntitySystem
 {
-    [Dependency] private readonly ExamineSystemShared _examine = default!;
-    [Dependency] private readonly SharedPowerReceiverSystem _powerReceiver = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] protected readonly IGameTiming Timing = default!;
+    [Dependency] private ExamineSystemShared _examine = default!;
+    [Dependency] private SharedPowerReceiverSystem _powerReceiver = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] protected IGameTiming Timing = default!;
 
 
     public override void Initialize()

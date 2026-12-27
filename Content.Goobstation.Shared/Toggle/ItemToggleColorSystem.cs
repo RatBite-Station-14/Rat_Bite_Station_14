@@ -7,7 +7,7 @@ namespace Content.Goobstation.Shared.Toggle;
 
 public sealed partial class ItemToggleColorSystem : EntitySystem
 {
-    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
+    [Dependency] private SharedAppearanceSystem _appearance = default!;
 
     public override void Initialize()
     {

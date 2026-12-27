@@ -10,7 +10,7 @@ namespace Content.Goobstation.Shared.Stun;
 /// </summary>
 public sealed partial class SharedGoobStunSystem : EntitySystem
 {
-    [Dependency] private readonly ClothingModifyStunTimeSystem _modifySystem = default!;
+    [Dependency] private ClothingModifyStunTimeSystem _modifySystem = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

@@ -10,7 +10,7 @@ namespace Content.Goobstation.Server.Explosion.EntitySystems;
 
 public sealed partial class ExplodeOnMeleeHitSystem : EntitySystem
 {
-    [Dependency] private readonly ExplosionSystem _explosions = default!;
+    [Dependency] private ExplosionSystem _explosions = default!;
 
     public override void Initialize()
     {

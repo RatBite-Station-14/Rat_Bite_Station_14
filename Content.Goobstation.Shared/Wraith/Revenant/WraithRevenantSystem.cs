@@ -12,7 +12,7 @@ namespace Content.Goobstation.Shared.Wraith.Revenant;
 /// </summary>
 public sealed partial class WraithRevenantSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public override void Initialize()
     {

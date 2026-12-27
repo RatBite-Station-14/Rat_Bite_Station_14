@@ -8,7 +8,7 @@ namespace Content.Shared.Clothing.EntitySystems;
 /// </summary>
 public sealed partial class ToggleClothingPrefixSystem : EntitySystem
 {
-    [Dependency] private readonly ClothingSystem _clothing = default!;
+    [Dependency] private ClothingSystem _clothing = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

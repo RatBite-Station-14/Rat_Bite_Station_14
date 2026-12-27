@@ -13,7 +13,7 @@ namespace Content.Client.Audio.Headphones;
 
 public sealed partial class HeadphoneMusicBoundUserInterface : BoundUserInterface
 {
-    [Dependency] private readonly IPrototypeManager _prototype = default!;
+    [Dependency] private IPrototypeManager _prototype = default!;
 
     private HeadphoneMusicMenu? _menu;
 

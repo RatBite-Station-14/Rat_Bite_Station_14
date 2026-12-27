@@ -9,7 +9,7 @@ namespace Content.Goobstation.Shared.Held;
 
 public sealed partial class GoobHandsSystem : EntitySystem
 {
-    [Dependency] private readonly SharedHandsSystem _hands = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
 
     public override void Initialize()
     {

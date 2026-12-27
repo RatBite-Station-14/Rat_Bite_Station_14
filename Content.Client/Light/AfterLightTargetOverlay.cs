@@ -13,7 +13,7 @@ public sealed partial class AfterLightTargetOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.BeforeLighting;
 
-    [Dependency] private readonly IOverlayManager _overlay = default!;
+    [Dependency] private IOverlayManager _overlay = default!;
 
     public const int ContentZIndex = LightBlurOverlay.ContentZIndex + 1;
 

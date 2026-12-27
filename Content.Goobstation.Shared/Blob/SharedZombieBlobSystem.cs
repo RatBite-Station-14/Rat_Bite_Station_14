@@ -10,7 +10,7 @@ namespace Content.Goobstation.Shared.Blob;
 
 public abstract partial class SharedZombieBlobSystem : EntitySystem
 {
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()
     {

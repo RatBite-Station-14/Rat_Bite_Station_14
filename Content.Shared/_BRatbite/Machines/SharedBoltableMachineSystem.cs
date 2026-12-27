@@ -11,11 +11,11 @@ namespace Content.Shared._BRatbite.Machines;
 
 public abstract partial class SharedBoltableMachineSystem : EntitySystem
 {
-    [Dependency] protected readonly SharedTransformSystem _transform = default!;
-    [Dependency] protected readonly SharedPopupSystem _popup = default!;
-    [Dependency] protected readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly AccessReaderSystem _accessReaderSystem = default!;
-    [Dependency] private readonly ISharedAdminLogManager _adminLog = default!;
+    [Dependency] protected SharedTransformSystem _transform = default!;
+    [Dependency] protected SharedPopupSystem _popup = default!;
+    [Dependency] protected SharedAudioSystem _audio = default!;
+    [Dependency] private AccessReaderSystem _accessReaderSystem = default!;
+    [Dependency] private ISharedAdminLogManager _adminLog = default!;
 
     public override void Initialize()
     {

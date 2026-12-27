@@ -6,8 +6,8 @@ namespace Content.Goobstation.Shared.Surgery.Steps;
 
 public sealed partial class SurgeryDamageUserSystem : EntitySystem
 {
-    [Dependency] private readonly DamageableSystem _damage = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private DamageableSystem _damage = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()
     {

@@ -7,7 +7,7 @@ namespace Content.Goobstation.Shared.RecoilAbsorber;
 
 public sealed partial class RecoilAbsorberSystem : EntitySystem
 {
-    [Dependency] private readonly SharedBodySystem _body = default!;
+    [Dependency] private SharedBodySystem _body = default!;
 
     public override void Initialize()
     {

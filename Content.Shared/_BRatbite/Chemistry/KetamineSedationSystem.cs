@@ -9,7 +9,7 @@ namespace Content.Shared._BRatbite.Chemistry;
 
 public sealed partial class KetamineSedationSystem : EntitySystem
 {
-    [Dependency] private readonly SharedSolutionContainerSystem _solutions = default!;
+    [Dependency] private SharedSolutionContainerSystem _solutions = default!;
 
     public override void Initialize()
     {

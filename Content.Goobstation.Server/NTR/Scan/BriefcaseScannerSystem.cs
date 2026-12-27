@@ -16,11 +16,11 @@ namespace Content.Goobstation.Server.NTR.Scan
 {
     public sealed partial class BriefcaseScannerSystem : EntitySystem
     {
-        [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
-        [Dependency] private readonly StoreSystem _storeSystem = default!;
-        [Dependency] private readonly SharedMindSystem _mind = default!;
-        [Dependency] private readonly SharedPopupSystem _popup = default!;
-        [Dependency] private readonly ChatSystem _chatManager = default!;
+        [Dependency] private SharedDoAfterSystem _doAfterSystem = default!;
+        [Dependency] private StoreSystem _storeSystem = default!;
+        [Dependency] private SharedMindSystem _mind = default!;
+        [Dependency] private SharedPopupSystem _popup = default!;
+        [Dependency] private ChatSystem _chatManager = default!;
 
         public override void Initialize()
         {

@@ -15,8 +15,8 @@ namespace Content.Client._BRatbite.Arcade;
 [GenerateTypedNameReferences]
 public sealed partial class MineSweeperWindow : FancyWindow
 {
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
     public Action<int, int, bool>? OnCellClicked;
     public Action? OnRestartClicked;
     private Dictionary<MineSweeperBlockState, List<Texture>> _cells = new();

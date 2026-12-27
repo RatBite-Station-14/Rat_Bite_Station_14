@@ -17,8 +17,8 @@ namespace Content.Goobstation.Client.SeeOverLayer;
 /// </summary>
 public sealed partial class SeeOverLayerSystem : EntitySystem
 {
-    [Dependency] private readonly IPlayerManager _player = default!;
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private IPlayerManager _player = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     public override void Initialize()
     {

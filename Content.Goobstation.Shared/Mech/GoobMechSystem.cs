@@ -8,7 +8,7 @@ namespace Content.Goobstation.Shared.Mech;
 
 public sealed partial class SharedMechSystem : EntitySystem
 {
-    [Dependency] private readonly NpcFactionSystem _faction = default!;
+    [Dependency] private NpcFactionSystem _faction = default!;
 
     public override void Initialize()
     {

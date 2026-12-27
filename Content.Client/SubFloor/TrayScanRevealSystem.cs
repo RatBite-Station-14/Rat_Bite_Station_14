@@ -8,8 +8,8 @@ namespace Content.Client.SubFloor;
 
 public sealed partial class TrayScanRevealSystem : EntitySystem
 {
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly SharedMapSystem _map = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private SharedMapSystem _map = default!;
 
     public bool IsUnderRevealingEntity(EntityUid uid)
     {

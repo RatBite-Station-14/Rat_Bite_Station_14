@@ -8,8 +8,8 @@ namespace Content.Client._Goobstation.Wizard.Systems;
 
 public sealed partial class CurseOfByondSystem : EntitySystem
 {
-    [Dependency] private readonly ISharedPlayerManager _player = default!;
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
+    [Dependency] private ISharedPlayerManager _player = default!;
+    [Dependency] private IConfigurationManager _cfg = default!;
     public bool InitPredict;
 
     public override void Initialize()

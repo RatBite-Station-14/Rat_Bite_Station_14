@@ -34,9 +34,9 @@ namespace Content.Goobstation.Server.StationEvents.Metric;
 /// </summary>
 public sealed partial class CombatMetricSystem : ChaosMetricSystem<CombatMetricComponent>
 {
-    [Dependency] private readonly SharedRoleSystem _roles = default!;
-    [Dependency] private readonly StationSystem _stationSystem = default!;
-    [Dependency] private readonly InventorySystem _inventory = default!;
+    [Dependency] private SharedRoleSystem _roles = default!;
+    [Dependency] private StationSystem _stationSystem = default!;
+    [Dependency] private InventorySystem _inventory = default!;
 
     private static readonly Gauge HostileEntitiesTotal = Metrics.CreateGauge(
         "game_director_metric_combat_hostile_entities_total",

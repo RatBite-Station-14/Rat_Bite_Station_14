@@ -13,8 +13,8 @@ namespace Content.Shared._Lavaland.Weapons.Ranged;
 
 public abstract partial class SharedGunUpgradesSystem : EntitySystem
 {
-    [Dependency] private readonly DamageableSystem _damage = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private DamageableSystem _damage = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     public override void Initialize()
     {

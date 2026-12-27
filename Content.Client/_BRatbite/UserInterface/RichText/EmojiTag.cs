@@ -14,8 +14,8 @@ namespace Content.Client._BRatbite.UserInterface.RichText;
 [UsedImplicitly]
 public sealed partial class EmojiTag : IMarkupTagHandler
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
-    [Dependency] private readonly IEntityManager _entMan = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
+    [Dependency] private IEntityManager _entMan = default!;
 
     private const int EmojiWidth = 16;
     private const int EmojiHeight = 16;

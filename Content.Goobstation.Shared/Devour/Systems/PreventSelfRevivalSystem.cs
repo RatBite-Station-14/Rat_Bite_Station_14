@@ -6,7 +6,7 @@ namespace Content.Goobstation.Shared.Devour.Systems;
 
 public sealed partial class PreventSelfRevivalSystem : EntitySystem
 {
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()
     {

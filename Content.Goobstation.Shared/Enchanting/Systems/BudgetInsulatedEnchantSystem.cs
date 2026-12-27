@@ -11,8 +11,8 @@ namespace Content.Goobstation.Shared.Enchanting.Systems;
 /// </summary>
 public sealed partial class BudgetInsulatedEnchantSystem : EntitySystem
 {
-    [Dependency] private readonly EnchantingSystem _enchanting = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private EnchantingSystem _enchanting = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
     public override void Initialize()
     {

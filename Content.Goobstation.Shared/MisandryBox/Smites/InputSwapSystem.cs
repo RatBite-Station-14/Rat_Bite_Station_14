@@ -9,7 +9,7 @@ namespace Content.Goobstation.Shared.MisandryBox.Smites;
 
 public sealed partial class InputSwapSystem : ToggleableSmiteSystem<InputSwapComponent>
 {
-    [Dependency] private readonly MovementSpeedModifierSystem _move = default!;
+    [Dependency] private MovementSpeedModifierSystem _move = default!;
 
     public override void Set(EntityUid ent)
     {

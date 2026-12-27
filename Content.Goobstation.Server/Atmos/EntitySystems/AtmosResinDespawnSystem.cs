@@ -14,8 +14,8 @@ namespace Content.Goobstation.Server.Atmos.EntitySystems;
 /// </summary>
 public sealed partial class AtmosResinDespawnSystem : EntitySystem
 {
-    [Dependency] private readonly AtmosphereSystem _atmo = default!;
-    [Dependency] private readonly GasTileOverlaySystem _gasOverlaySystem = default!;
+    [Dependency] private AtmosphereSystem _atmo = default!;
+    [Dependency] private GasTileOverlaySystem _gasOverlaySystem = default!;
     public override void Initialize()
     {
         base.Initialize();

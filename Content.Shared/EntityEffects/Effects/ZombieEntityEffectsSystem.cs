@@ -29,7 +29,7 @@ public sealed partial class CauseZombieInfectionEntityEffectsSystem : EntityEffe
 /// <inheritdoc cref="EntityEffectSystem{T, TEffect}"/>
 public sealed partial class CureZombieInfectionEntityEffectsSystem : EntityEffectSystem<MobStateComponent, CureZombieInfection>
 {
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
     // MobState because you have to die to become a zombie...
     protected override void Effect(Entity<MobStateComponent> entity, ref EntityEffectEvent<CureZombieInfection> args)
     {

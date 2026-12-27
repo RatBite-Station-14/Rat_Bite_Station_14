@@ -6,7 +6,7 @@ namespace Content.Shared._White.Xenomorphs.Plasma;
 
 public abstract partial class SharedPlasmaSystem : EntitySystem
 {
-    [Dependency] private readonly AlertsSystem _alerts = default!;
+    [Dependency] private AlertsSystem _alerts = default!;
 
     public override void Initialize()
     {

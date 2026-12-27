@@ -17,8 +17,8 @@ namespace Content.Goobstation.Shared.Stealth;
 /// </summary>
 public sealed partial class SharedGoobStealthSystem : EntitySystem
 {
-    [Dependency] private readonly SharedStealthSystem _stealth = default!;
-    [Dependency] private readonly SharedNinjaSuitSystem _suit = default!;
+    [Dependency] private SharedStealthSystem _stealth = default!;
+    [Dependency] private SharedNinjaSuitSystem _suit = default!;
 
     public override void Initialize()
     {

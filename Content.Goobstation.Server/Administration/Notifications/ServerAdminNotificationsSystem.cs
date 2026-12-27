@@ -8,7 +8,7 @@ namespace Content.Goobstation.Server.Administration.Notifications;
 
 public sealed partial class ServerAdminNotificationsSystem : SharedAdminNotificationSystem
 {
-    [Dependency] private readonly IAdminManager _admin = default!;
+    [Dependency] private IAdminManager _admin = default!;
 
     /// <inheritdoc/>
     public override void PlayNotification(SoundSpecifier? path)

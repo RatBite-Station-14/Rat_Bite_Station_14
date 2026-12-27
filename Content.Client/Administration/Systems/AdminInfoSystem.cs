@@ -11,8 +11,8 @@ namespace Content.Client.Administration.Systems;
 
 public sealed partial class AdminInfoSystem : EntitySystem
 {
-    [Dependency] private readonly IPlayerManager _u = default!;
-    [Dependency] private readonly IResourceManager _k = default!;
+    [Dependency] private IPlayerManager _u = default!;
+    [Dependency] private IResourceManager _k = default!;
 
     public override void Initialize()
     {

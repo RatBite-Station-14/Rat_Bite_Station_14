@@ -12,7 +12,7 @@ namespace Content.Goobstation.Server.ManifestListings;
 
 public sealed partial class ManifestListingsSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public override void Initialize()
     {

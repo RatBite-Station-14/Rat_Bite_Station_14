@@ -10,7 +10,7 @@ namespace Content.Goobstation.Shared.Silicon.Bots;
 /// </summary>
 public sealed partial class WeldbotSystem : EntitySystem
 {
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
 
     public override void Initialize()
     {

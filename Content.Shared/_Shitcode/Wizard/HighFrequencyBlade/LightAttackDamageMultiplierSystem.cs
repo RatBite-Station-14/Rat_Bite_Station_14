@@ -7,7 +7,7 @@ namespace Content.Shared._Goobstation.Wizard.HighFrequencyBlade;
 
 public sealed partial class LightAttackDamageMultiplierSystem : EntitySystem
 {
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
 
     public override void Initialize()
     {

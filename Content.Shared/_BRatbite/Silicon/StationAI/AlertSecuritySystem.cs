@@ -6,8 +6,8 @@ namespace Content.Shared._BRatbite.Silicon.StationAI;
 
 public sealed partial class AlertSecuritySystem : EntitySystem
 {
-    [Dependency] private readonly SharedTrackingTargetSystem _trackingTargetSystem = default!;
-    [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
+    [Dependency] private SharedTrackingTargetSystem _trackingTargetSystem = default!;
+    [Dependency] private SharedTransformSystem _transformSystem = default!;
     private int _counter = 0;
 
     public override void Initialize()

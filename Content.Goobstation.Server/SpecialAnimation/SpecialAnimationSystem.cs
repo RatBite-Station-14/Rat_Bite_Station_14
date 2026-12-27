@@ -10,7 +10,7 @@ namespace Content.Goobstation.Server.SpecialAnimation;
 
 public sealed partial class SpecialAnimationSystem : SharedSpecialAnimationSystem
 {
-    [Dependency] private readonly IPrototypeManager _protoMan = default!;
+    [Dependency] private IPrototypeManager _protoMan = default!;
 
     /// <summary>
     /// Plays a special attack animation.

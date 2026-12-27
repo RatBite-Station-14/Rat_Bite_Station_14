@@ -12,7 +12,7 @@ namespace Content.Goobstation.Shared.ObraDinn;
 /// </summary>
 public sealed partial class ObraDinnBodySystem : EntitySystem
 {
-    [Dependency] private readonly EntityLookupSystem _lookup = default!;
+    [Dependency] private EntityLookupSystem _lookup = default!;
 
 
     public override void Initialize()

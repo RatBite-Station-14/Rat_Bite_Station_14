@@ -12,8 +12,8 @@ namespace Content.Shared.Decals
 {
     public abstract partial class SharedDecalSystem : EntitySystem
     {
-        [Dependency] protected readonly IPrototypeManager PrototypeManager = default!;
-        [Dependency] protected readonly SharedMapSystem MapSystem = default!;
+        [Dependency] protected IPrototypeManager PrototypeManager = default!;
+        [Dependency] protected SharedMapSystem MapSystem = default!;
 
         protected bool PvsEnabled;
 

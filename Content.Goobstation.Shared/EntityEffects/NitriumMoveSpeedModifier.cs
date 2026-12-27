@@ -39,7 +39,7 @@ public sealed partial class NitriumMovespeedModifier : EntityEffectBase<NitriumM
 /// </summary>
 public sealed partial class NitriumMovespeedModifierEffectSystem : EntityEffectSystem<InputMoverComponent, NitriumMovespeedModifier>
 {
-    [Dependency] private readonly MovementModStatusSystem _movementMod = default!;
+    [Dependency] private MovementModStatusSystem _movementMod = default!;
 
     public static readonly EntProtoId StatusEffect = "NitriumStatusEffect";
 

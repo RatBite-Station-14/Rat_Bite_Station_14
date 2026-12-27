@@ -12,7 +12,7 @@ namespace Content.Client.Viewport
     // ReSharper disable once ClassNeverInstantiated.Global
     public sealed partial class ViewportManager
     {
-        [Dependency] private readonly IConfigurationManager _cfg = default!;
+        [Dependency] private IConfigurationManager _cfg = default!;
 
         private readonly List<MainViewport> _viewports = new();
 

@@ -6,8 +6,8 @@ namespace Content.Goobstation.Shared.Wraith.Collisions;
 
 public abstract partial class SharedStatusEffectOnCollideGhostSystem : EntitySystem
 {
-    [Dependency] private readonly StatusEffectsSystem _statusEffectsSystem = default!;
-    [Dependency] private readonly EntityWhitelistSystem _entityWhitelist = default!;
+    [Dependency] private StatusEffectsSystem _statusEffectsSystem = default!;
+    [Dependency] private EntityWhitelistSystem _entityWhitelist = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

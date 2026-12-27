@@ -10,7 +10,7 @@ namespace Content.Goobstation.UIKit.UserInterface.RichText;
 
 public sealed partial class ButtonTag : IMarkupTagHandler
 {
-    [Dependency] private readonly IEntityManager _entMan = default!;
+    [Dependency] private IEntityManager _entMan = default!;
 
     public string Name => "button";
 

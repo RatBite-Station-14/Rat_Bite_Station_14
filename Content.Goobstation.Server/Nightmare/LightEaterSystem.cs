@@ -20,9 +20,9 @@ namespace Content.Goobstation.Server.Nightmare;
 /// </summary>
 public sealed partial class LightEaterSystem : EntitySystem
 {
-    [Dependency] private readonly PowerCellSystem _powerCellSystem = default!;
-    [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
+    [Dependency] private PowerCellSystem _powerCellSystem = default!;
+    [Dependency] private SharedHandsSystem _handsSystem = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
 
     public override void Initialize()
     {

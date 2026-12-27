@@ -13,9 +13,9 @@ namespace Content.Shared._Lavaland.ItemUpgrades;
 
 public sealed partial class ItemUpgradesSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
-    [Dependency] private readonly ActionContainerSystem _actionContainer = default!;
-    [Dependency] private readonly SharedGunSystem _gun = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private ActionContainerSystem _actionContainer = default!;
+    [Dependency] private SharedGunSystem _gun = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

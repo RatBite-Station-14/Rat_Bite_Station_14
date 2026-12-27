@@ -19,13 +19,13 @@ namespace Content.Shared._BRatbite.Traits;
 
 public sealed partial class PctTrainingSystem : EntitySystem
 {
-    [Dependency] private readonly AlertsSystem _alerts = default!;
-    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
-    [Dependency] private readonly INetManager _net = default!;
-    [Dependency] private readonly SharedStunSystem _stun = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly UnarmedCombatSkillSystem _unarmedCombat = default!;
+    [Dependency] private AlertsSystem _alerts = default!;
+    [Dependency] private SharedAppearanceSystem _appearance = default!;
+    [Dependency] private INetManager _net = default!;
+    [Dependency] private SharedStunSystem _stun = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private UnarmedCombatSkillSystem _unarmedCombat = default!;
 
     private readonly List<PendingPctKnockout> _pendingKnockouts = new();
     private readonly List<PendingPctStars> _pendingStars = new();

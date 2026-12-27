@@ -7,7 +7,7 @@ namespace Content.Client.Chemistry.EntitySystems;
 
 public sealed partial class PillSystem : EntitySystem
 {
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     public override void Initialize()
     {

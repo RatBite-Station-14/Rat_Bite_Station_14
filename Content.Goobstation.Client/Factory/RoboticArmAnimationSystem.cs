@@ -12,7 +12,7 @@ namespace Content.Goobstation.Client.Factory;
 /// </summary>
 public sealed partial class RoboticArmAnimationSystem : EntitySystem
 {
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     public override void FrameUpdate(float frameTime)
     {

@@ -11,8 +11,8 @@ namespace Content.Shared.Eye.Blinding.Systems
 {
     public sealed partial class EyeProtectionSystem : EntitySystem
     {
-        [Dependency] private readonly StatusEffectsSystem _statusEffectsSystem = default!;
-        [Dependency] private readonly BlindableSystem _blindingSystem = default!;
+        [Dependency] private StatusEffectsSystem _statusEffectsSystem = default!;
+        [Dependency] private BlindableSystem _blindingSystem = default!;
 
         public override void Initialize()
         {

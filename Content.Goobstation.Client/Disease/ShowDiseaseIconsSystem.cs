@@ -12,7 +12,7 @@ namespace Content.Goobstation.Client.Disease;
 /// </summary>
 public sealed partial class ShowDiseaseIconsSystem : EquipmentHudSystem<ShowDiseaseIconsComponent>
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     private float? LowThreshold, MediumThreshold, HighThreshold;
 

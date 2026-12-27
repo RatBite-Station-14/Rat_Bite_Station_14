@@ -7,7 +7,7 @@ namespace Content.Shared._Goobstation.Weapons.UseDelay;
 
 public sealed partial class UseDelayBlockShootSystem : EntitySystem
 {
-    [Dependency] private readonly UseDelaySystem _useDelay = default!;
+    [Dependency] private UseDelaySystem _useDelay = default!;
 
     public override void Initialize()
     {

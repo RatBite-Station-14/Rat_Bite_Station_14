@@ -11,7 +11,7 @@ namespace Content.Goobstation.Server.Weapons;
 /// </summary>
 public sealed partial class GibThisGuySystem : EntitySystem
 {
-    [Dependency] private readonly BodySystem _bodySystem = default!;
+    [Dependency] private BodySystem _bodySystem = default!;
 
     public override void Initialize()
     {

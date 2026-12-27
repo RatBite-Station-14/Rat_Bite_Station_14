@@ -8,7 +8,7 @@ namespace Content.Goobstation.Client.Slasher.Systems;
 
 public sealed partial class SpringlockVisualizerSystem : VisualizerSystem<SpringlockClothingComponent>
 {
-    [Dependency] private readonly SharedItemSystem _itemSystem = default!;
+    [Dependency] private SharedItemSystem _itemSystem = default!;
 
     public override void Initialize()
     {

@@ -6,7 +6,7 @@ namespace Content.Goobstation.Client.Wraith.Curses;
 
 public sealed partial class CurseHolderSystem : SharedCurseHolderSystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

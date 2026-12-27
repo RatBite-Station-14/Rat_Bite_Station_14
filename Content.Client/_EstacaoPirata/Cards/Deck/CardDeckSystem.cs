@@ -14,7 +14,7 @@ namespace Content.Client._EstacaoPirata.Cards.Deck;
 public sealed partial class CardDeckSystem : EntitySystem
 {
     private readonly Dictionary<Entity<CardDeckComponent>, int> _notInitialized = [];
-    [Dependency] private readonly CardSpriteSystem _cardSpriteSystem = default!;
+    [Dependency] private CardSpriteSystem _cardSpriteSystem = default!;
 
 
     /// <inheritdoc/>

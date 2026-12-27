@@ -12,7 +12,7 @@ namespace Content.Goobstation.Server.Stacks;
 public sealed partial class GoobStackSystem : GoobSharedStackSystem
 {
 
-    [Dependency] private readonly StackSystem _stackSystem = default!;
+    [Dependency] private StackSystem _stackSystem = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

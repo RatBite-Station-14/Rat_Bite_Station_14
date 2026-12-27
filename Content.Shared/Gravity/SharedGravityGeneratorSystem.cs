@@ -5,7 +5,7 @@ namespace Content.Shared.Gravity;
 
 public abstract partial class SharedGravityGeneratorSystem : EntitySystem
 {
-    [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
+    [Dependency] private SharedPopupSystem _popupSystem = default!;
 
     public override void Initialize()
     {

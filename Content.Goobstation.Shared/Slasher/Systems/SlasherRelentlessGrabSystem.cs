@@ -13,9 +13,9 @@ namespace Content.Goobstation.Shared.Slasher.Systems;
 /// </summary>
 public sealed partial class SlasherRelentlessGrabSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] private readonly PullingSystem _pulling = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private PullingSystem _pulling = default!;
 
     public override void Initialize()
     {

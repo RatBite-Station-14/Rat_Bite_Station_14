@@ -10,7 +10,7 @@ namespace Content.Shared.Revenant.EntitySystems;
 /// </summary>
 public abstract partial class SharedRevenantOverloadedLightsSystem : EntitySystem
 {
-    [Dependency] private readonly SharedBeamSystem _beam = default!; // Goobstation
+    [Dependency] private SharedBeamSystem _beam = default!; // Goobstation
 
     public override void Update(float frameTime)
     {

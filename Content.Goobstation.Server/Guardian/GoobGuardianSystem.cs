@@ -9,7 +9,7 @@ namespace Content.Goobstation.Server.Guardian
 {
     public sealed partial class GoobGuardianSystem : EntitySystem
     {
-        [Dependency] private readonly GuardianSystem _guardian = default!;
+        [Dependency] private GuardianSystem _guardian = default!;
 
         public override void Initialize()
         {

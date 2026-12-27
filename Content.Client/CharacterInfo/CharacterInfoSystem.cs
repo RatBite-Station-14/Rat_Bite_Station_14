@@ -9,7 +9,7 @@ namespace Content.Client.CharacterInfo;
 
 public sealed partial class CharacterInfoSystem : EntitySystem
 {
-    [Dependency] private readonly IPlayerManager _players = default!;
+    [Dependency] private IPlayerManager _players = default!;
 
     public event Action<CharacterData>? OnCharacterUpdate;
 

@@ -7,7 +7,7 @@ namespace Content.Goobstation.Client.Polls;
 [AnyCommand]
 public sealed partial class PollsCommand : LocalizedCommands
 {
-    [Dependency] private readonly IUserInterfaceManager _uiManager = default!;
+    [Dependency] private IUserInterfaceManager _uiManager = default!;
 
     public override string Command => "polls";
     public override string Description => "Opens the community polls window.";

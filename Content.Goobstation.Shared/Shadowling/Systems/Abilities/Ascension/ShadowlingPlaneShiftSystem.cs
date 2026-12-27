@@ -12,7 +12,7 @@ namespace Content.Goobstation.Shared.Shadowling.Systems.Abilities.Ascension;
 /// </summary>
 public sealed partial class ShadowlingPlaneShiftSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

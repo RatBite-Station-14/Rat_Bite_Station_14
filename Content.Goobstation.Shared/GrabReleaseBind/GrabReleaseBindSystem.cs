@@ -14,8 +14,8 @@ namespace Content.Goobstation.Shared.GrabReleaseBind;
 /// </summary>
 public sealed partial class GrabReleaseBindSystem : EntitySystem
 {
-    [Dependency] private readonly PullingSystem _pullingSystem = default!;
-    [Dependency] private readonly ActionBlockerSystem _blocker = default!;
+    [Dependency] private PullingSystem _pullingSystem = default!;
+    [Dependency] private ActionBlockerSystem _blocker = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

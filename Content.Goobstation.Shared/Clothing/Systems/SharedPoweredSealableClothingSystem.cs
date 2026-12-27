@@ -14,8 +14,8 @@ namespace Content.Goobstation.Shared.Clothing.Systems;
 /// </summary>
 public abstract partial class SharedPoweredSealableClothingSystem : CommonPoweredSealableClothingSystem
 {
-    [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
-    [Dependency] private readonly PowerCellSystem _powerCellSystem = default!;
+    [Dependency] private SharedPopupSystem _popupSystem = default!;
+    [Dependency] private PowerCellSystem _powerCellSystem = default!;
 
     public override void Initialize()
     {

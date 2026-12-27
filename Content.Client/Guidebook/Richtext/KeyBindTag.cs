@@ -10,7 +10,7 @@ namespace Content.Client.Guidebook.Richtext;
 [UsedImplicitly]
 public sealed partial class KeyBindTag : IMarkupTagHandler
 {
-    [Dependency] private readonly IInputManager _inputManager = default!;
+    [Dependency] private IInputManager _inputManager = default!;
 
     public string Name => "keybind";
 

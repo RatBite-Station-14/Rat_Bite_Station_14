@@ -11,9 +11,9 @@ namespace Content.Shared._Goobstation.Weapons.FoldingWeapon;
 
 public sealed partial class FoldingWeaponSystem : EntitySystem
 {
-    [Dependency] private readonly SharedWieldableSystem _wieldable = default!;
-    [Dependency] private readonly ClothingSystem _clothing = default!;
-    [Dependency] private readonly SharedItemSystem _item = default!;
+    [Dependency] private SharedWieldableSystem _wieldable = default!;
+    [Dependency] private ClothingSystem _clothing = default!;
+    [Dependency] private SharedItemSystem _item = default!;
 
     public override void Initialize()
     {

@@ -8,8 +8,8 @@ namespace Content.Goobstation.Shared.Clothing.Systems
 {
     public sealed partial class DamageOverTimeSystem : EntitySystem
     {
-        [Dependency] private readonly IGameTiming _timing = default!;
-        [Dependency] private readonly DamageableSystem _damageSys = default!;
+        [Dependency] private IGameTiming _timing = default!;
+        [Dependency] private DamageableSystem _damageSys = default!;
 
         public override void Update(float frameTime)
         {

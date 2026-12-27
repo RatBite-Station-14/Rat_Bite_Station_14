@@ -6,7 +6,7 @@ namespace Content.Shared._BRatbite.Item.ItemToggle;
 
 public sealed partial class AccessItemToggleSystem : EntitySystem
 {
-    [Dependency] private readonly AccessReaderSystem _accessReaderSystem = default!;
+    [Dependency] private AccessReaderSystem _accessReaderSystem = default!;
     public override void Initialize()
     {
         base.Initialize();

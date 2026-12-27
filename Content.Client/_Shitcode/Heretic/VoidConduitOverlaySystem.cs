@@ -5,7 +5,7 @@ namespace Content.Client._Shitcode.Heretic;
 
 public sealed partial class VoidConduitOverlaySystem : EntitySystem
 {
-    [Dependency] private readonly IOverlayManager _overlay = default!;
+    [Dependency] private IOverlayManager _overlay = default!;
 
     public override void Initialize()
     {

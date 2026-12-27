@@ -11,7 +11,7 @@ namespace Content.Goobstation.Server.SecondSkin;
 
 public sealed partial class SecondSkinSystem : SharedSecondSkinSystem
 {
-    [Dependency] private readonly DamageableSystem _dmg = default!;
+    [Dependency] private DamageableSystem _dmg = default!;
 
     public override void Update(float frameTime)
     {

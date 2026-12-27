@@ -33,11 +33,11 @@ namespace Content.Goobstation.Server.PlayerListener;
 /// </remarks>
 public sealed partial class DormNotifier : EntitySystem
 {
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
-    [Dependency] private readonly EntityLookupSystem _lookup = default!;
-    [Dependency] private readonly IAfkManager _afk = default!;
-    [Dependency] private readonly ContainerSystem _container = default!;
-    [Dependency] private readonly ChatSystem _chat = default!;
+    [Dependency] private IConfigurationManager _cfg = default!;
+    [Dependency] private EntityLookupSystem _lookup = default!;
+    [Dependency] private IAfkManager _afk = default!;
+    [Dependency] private ContainerSystem _container = default!;
+    [Dependency] private ChatSystem _chat = default!;
 
     private HashSet<CancellationTokenSource> _tokens = [];
 

@@ -13,7 +13,7 @@ public sealed partial class AuraSystem : EntitySystem
 {
     private static readonly ProtoId<ShaderPrototype> Shader = "Aura";
 
-    [Dependency] private readonly IPrototypeManager _protoMan = default!;
+    [Dependency] private IPrototypeManager _protoMan = default!;
 
     private ShaderInstance _shader = default!;
     /// <inheritdoc/>
