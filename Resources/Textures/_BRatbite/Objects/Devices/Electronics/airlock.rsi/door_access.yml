@@ -1,9 +1,0 @@
-# Syrolusite
-
-- type: entity
-  parent: DoorElectronics
-  id: DoorElectronicsRSO
-  suffix: RedsightOverseer, Locked
-  components:
-  - type: AccessReader
-    access: [["RedsightOverseer"]]
