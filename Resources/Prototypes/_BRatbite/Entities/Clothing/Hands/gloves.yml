@@ -25,7 +25,7 @@
     cooldownAfterUse: 30
 
 - type: entity
-  parent: [CLothingHandsGlovesEnviroglovesBlack, BaseSecurityEngineeringContraband]
+  parent: [ClothingHandsGlovesEnviroglovesBlack, BaseSecurityEngineeringContraband]
   id: ClothingHandsGlovesRSOShockEnvirogloves
   name: redsight "Scumgrip" EMP combat envirogloves
   description: A pair of combat gloves outfitted to deliver a highly localized EMP on contact. This pair has been modified to be safe for Plasmamen to use
