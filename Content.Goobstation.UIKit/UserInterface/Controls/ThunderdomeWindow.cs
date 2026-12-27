@@ -8,7 +8,7 @@ using Robust.Shared.Maths;
 
 namespace Content.Goobstation.UIKit.UserInterface.Controls;
 
-public class ThunderdomeWindow : BaseWindow
+public sealed class ThunderdomeWindow : BaseWindow
 {
     private const float TitleBarHeight = 36;
     private const float BorderWidth = 2;
