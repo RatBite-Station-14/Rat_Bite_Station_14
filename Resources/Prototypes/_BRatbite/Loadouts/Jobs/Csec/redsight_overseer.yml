@@ -79,3 +79,14 @@
   id: RSOGloves
   equipment:
     shoes: ClothingShoesBootsCowboyBlackFilled
+
+# Envirogloves
+
+- type: loadout
+  id: RSOEnvirogloves
+  equipment:
+    gloves: ClothingHandsGlovesRSOShockEnvirogloves
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
