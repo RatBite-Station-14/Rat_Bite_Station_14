@@ -348,7 +348,7 @@
   id: ClownUplinkBananaCreamPie
   productEntity: FoodPieBananaCream
   cost:
-    HonkCredit: 3
+    HonkCredit: 20
   categories:
   - ClownSabotage
   saleBlacklist: true
@@ -520,7 +520,7 @@
   id: ClownUplinkPieCannon
   productEntity: BorgLauncherCreamPie
   cost:
-    HonkCredit: 110
+    HonkCredit: 200
   categories:
   - ClownWeapons
   resetRestockOnPurchase: true
