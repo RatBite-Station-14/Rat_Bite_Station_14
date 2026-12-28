@@ -1,6 +1,6 @@
 - type: stack
   id: AshwalkerSalve
-  name: ashwalker salve
+  name: ashwalkersalve-stack-name
   icon: { sprite: _BRatBites/Objects/Specific/Medical/ashwalker_salve.rsi, state: icon }
   spawn: AshwalkerSalve1
   maxCount: 5

@@ -21,8 +21,6 @@
         Base: dead
       Dead:
         Base: dead
-  - type: NameIdentifier
-    group: Automaton
   - type: LanguageKnowledge
     speaks:
     - TauCetiBasic
