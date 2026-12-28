@@ -553,7 +553,7 @@
   productEntity: MobClownGoblinAlly
   description: clown-uplink-clown-goblin-desc
   cost:
-    HonkCredit: 15
+    HonkCredit: 20
   categories:
   - ClownAllies
   resetRestockOnPurchase: true
