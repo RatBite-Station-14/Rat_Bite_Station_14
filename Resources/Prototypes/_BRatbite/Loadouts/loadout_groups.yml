@@ -111,6 +111,13 @@
   - RSOMessenger
   - ClothingBagPet #Ratbite - for scurrets and other pets species
 
+- type: loadoutGroup
+  id: RedsightOverseerEnvirogloves
+  name: loadout-group-rso-envirogloves
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - RSOEnvirogloves
 #endregion
 
 #region Captain

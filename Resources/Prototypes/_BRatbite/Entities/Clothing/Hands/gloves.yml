@@ -24,6 +24,32 @@
     action: ActionEmpSpawn
     cooldownAfterUse: 30
 
+- type: entity
+  parent: [ClothingHandsGlovesEnviroglovesBlack, BaseSecurityEngineeringContraband]
+  id: ClothingHandsGlovesRSOShockEnvirogloves
+  name: redsight "Scumgrip" EMP combat envirogloves
+  description: A pair of combat gloves outfitted to deliver a highly localized EMP on contact. This pair has been modified to be safe for Plasmamen to use
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Clothing/Hands/Gloves/RSOShockGloves.rsi
+  - type: Clothing
+    sprite: Clothing/Hands/Gloves/combat.rsi
+  - type: Insulated
+  - type: Fiber
+    fiberMaterial: fibers-insulative
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.9
+        Slash: 0.9
+        Piercing: 0.9
+        Shock: 0.75
+        Caustic: 0.95
+  - type: ItemSummoningWearable
+    summonEntity: TouchEmp
+    action: ActionEmpSpawn
+    cooldownAfterUse: 30
+
 # EMP Gloves effect. Bundled here for conveniences sake.
 - type: entity
   id: TouchEmp
