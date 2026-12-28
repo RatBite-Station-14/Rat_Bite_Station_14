@@ -92,6 +92,13 @@
     - 0,0,2,2
 
 - type: entity
+  parent: SoapGold
+  id: SoapGoldClown
+  suffix: Clown uplink
+  components:
+  - type: ClownGoldenSoap
+
+- type: entity
   parent: LubeGrenade
   id: LubeGrenadeClown
   suffix: Clown uplink
@@ -124,7 +131,7 @@
   id: MechHonkerFilledClown
   suffix: Clown uplink
   components:
-  - type: MechAir # normal mechs spawn with an empty tank
+  - type: MechAir
     air:
       volume: 70
       moles:
@@ -152,23 +159,71 @@
   - type: PassiveConsumable
     amount: 15
 
-# allies only have the honk faction so they never start fights themselves
-# rat servant branch is what picks up the pointed target
 - type: htnCompound
   id: ClownAllyCompound
   branches:
   - tasks:
+    - !type:HTNPrimitiveTask
+      operator: !type:UtilityOperator
+        proto: OrderedTargets
     - !type:HTNCompoundTask
-      task: RatServantCombatCompound
+      task: MeleeAttackOrderedTargetCompound
   - tasks:
     - !type:HTNCompoundTask
       task: MeleeCombatCompound
+  - preconditions:
+    - !type:KeyExistsPrecondition
+      key: ClownStayTarget
+    tasks:
+    - !type:HTNCompoundTask
+      task: ClownAllyStayCompound
+  - preconditions:
+    - !type:KeyExistsPrecondition
+      key: FollowTarget
+    tasks:
+    - !type:HTNCompoundTask
+      task: FollowCompound
+  - preconditions:
+    - !type:ActiveHandComponentPrecondition
+      components:
+      - type: MeleeWeapon
+        damage:
+          types:
+            Blunt: 0
+      invert: true
+    tasks:
+    - !type:HTNCompoundTask
+      task: PickupMeleeCompound
   - tasks:
     - !type:HTNCompoundTask
       task: IdleCompound
 
+- type: htnCompound
+  id: ClownAllyStayCompound
+  branches:
+  - tasks:
+    - !type:HTNPrimitiveTask
+      preconditions:
+      - !type:CoordinatesNotInRangePrecondition
+        targetKey: ClownStayTarget
+        rangeKey: MovementRange
+      operator: !type:MoveToOperator
+        pathfindInPlanning: true
+        targetKey: ClownStayTarget
+        rangeKey: MovementRangeClose
+        removeKeyOnFinish: false
+  - tasks:
+    - !type:HTNPrimitiveTask
+      operator: !type:RandomOperator
+        targetKey: IdleTime
+        minKey: MinimumIdleTime
+        maxKey: MaximumIdleTime
+    - !type:HTNPrimitiveTask
+      operator: !type:WaitOperator
+        key: IdleTime
+
 - type: entity
-  parent: [ BaseItem, BaseMinorContraband ]
+  parent: [ BaseItem, BaseHonkraband ]
   id: LollyChopClown
   name: lollychop
   description: Fill your buddies' tummies with this delicious candy, harmlessly!
@@ -198,7 +253,7 @@
     speed: 4.5
   - type: KnockdownOnHit
     duration: 1.5
-  - type: StaminaDamageOnHit # bit under a stun prod
+  - type: StaminaDamageOnHit
     damage: 18
 
 - type: startingGear
@@ -206,6 +261,7 @@
   equipment:
     jumpsuit: ClothingUniformJumpsuitClown
     mask: ClothingMaskClown
+    id: ClownIDCard
 
 - type: entity
   parent: MobMonkey
@@ -218,6 +274,7 @@
       task: ClownAllyCompound
   - type: NPCRetaliation
     attackMemoryLength: 30
+  - type: ClownAlly
   - type: Loadout
     prototypes: [ ClownMonkeyGear ]
   - type: NpcFactionMember
@@ -245,6 +302,12 @@
       task: ClownAllyCompound
   - type: NPCRetaliation
     attackMemoryLength: 30
+  - type: ClownAlly
+  - type: Access
+    tags:
+    - Theatre
+    - Maintenance
+    - Service
   - type: NpcFactionMember
     factions:
     - Honk
@@ -252,6 +315,35 @@
     makeSentient: true
     name: ghost-role-information-honkbot-name
     description: ghost-role-information-honkbot-description
+    rules: ghost-role-information-clown-ally-rules
+    mindRoles:
+    - MindRoleGhostRoleFamiliar
+    raffle:
+      settings: short
+
+- type: entity
+  parent: MobJonkBot
+  id: MobJonkBotAlly
+  suffix: Clown uplink
+  components:
+  - type: HTN
+    rootTask:
+      task: ClownAllyCompound
+  - type: NPCRetaliation
+    attackMemoryLength: 30
+  - type: ClownAlly
+  - type: Access
+    tags:
+    - Theatre
+    - Maintenance
+    - Service
+  - type: NpcFactionMember
+    factions:
+    - Honk
+  - type: GhostRole
+    makeSentient: true
+    name: ghost-role-information-jonkbot-name
+    description: ghost-role-information-jonkbot-description
     rules: ghost-role-information-clown-ally-rules
     mindRoles:
     - MindRoleGhostRoleFamiliar
@@ -268,9 +360,15 @@
       task: ClownAllyCompound
   - type: NPCRetaliation
     attackMemoryLength: 30
+  - type: ClownAlly
   - type: NpcFactionMember
     factions:
     - Honk
+  - type: Access
+    tags:
+    - Theatre
+    - Maintenance
+    - Service
   - type: MeleeWeapon
     altDisarm: false
     angle: 0
@@ -306,6 +404,20 @@
       task: ClownAllyCompound
   - type: NPCRetaliation
     attackMemoryLength: 30
+  - type: ClownAlly
+  - type: Access
+    tags:
+    - Theatre
+    - Maintenance
+    - Service
+  - type: Puller
+    needsHands: false
+  - type: StaminaDamageOnHit
+    damage: 10
+  - type: CombatMode
+    canDisarm: true
+  - type: Shoving
+    staminaDamage: 20
   - type: NpcFactionMember
     factions:
     - Honk
@@ -368,6 +480,15 @@
   saleBlacklist: true
 
 - type: listing
+  id: ClownUplinkCrayonBox
+  productEntity: CrayonBox
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownSabotage
+  saleBlacklist: true
+
+- type: listing
   id: ClownUplinkMousetrapBox
   productEntity: BoxMousetrap
   cost:
@@ -421,7 +542,7 @@
   productEntity: MobClownMonkeyAlly
   icon: { sprite: /Textures/Clothing/Mask/clown.rsi, state: icon }
   cost:
-    HonkCredit: 50
+    HonkCredit: 45
   categories:
   - ClownAllies
   resetRestockOnPurchase: true
@@ -432,7 +553,7 @@
   productEntity: MobClownGoblinAlly
   description: clown-uplink-clown-goblin-desc
   cost:
-    HonkCredit: 30
+    HonkCredit: 20
   categories:
   - ClownAllies
   resetRestockOnPurchase: true
@@ -450,11 +571,22 @@
   restockAfterPurchase: 300
 
 - type: listing
+  id: ClownUplinkJonkbot
+  productEntity: MobJonkBotAlly
+  description: clown-uplink-jonkbot-desc
+  cost:
+    HonkCredit: 35
+  categories:
+  - ClownAllies
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 300
+
+- type: listing
   id: ClownUplinkClownSpider
   productEntity: MobClownSpiderAlly
   description: clown-uplink-clown-spider-desc
   cost:
-    HonkCredit: 90
+    HonkCredit: 75
   categories:
   - ClownAllies
   resetRestockOnPurchase: true
@@ -476,6 +608,15 @@
     HonkCredit: 6
   categories:
   - ClownWeapons
+
+- type: listing
+  id: ClownUplinkCapGunAmmo
+  productEntity: SpeedLoaderCap
+  cost:
+    HonkCredit: 2
+  categories:
+  - ClownWeapons
+  saleBlacklist: true
 
 - type: listing
   id: ClownUplinkDartBox
@@ -543,6 +684,14 @@
   - ClownSpecial
 
 - type: listing
+  id: ClownUplinkBananaPhone
+  productEntity: BananaPhoneInstrument
+  cost:
+    HonkCredit: 15
+  categories:
+  - ClownSpecial
+
+- type: listing
   id: ClownUplinkHyperzineLollipop
   productEntity: FoodSnackLollypopWrappedHyperzineClown
   name: clown-uplink-hyperzine-lollypop-name
@@ -586,7 +735,7 @@
 
 - type: listing
   id: ClownUplinkGoldenSoap
-  productEntity: SoapGold
+  productEntity: SoapGoldClown
   cost:
     HonkCredit: 1000
   categories:
