@@ -401,7 +401,7 @@
         shape:
           !type:PhysShapeCircle
           radius: 0.2
-        density: 2 # Goob edit
+        density: 3 # Goob edit
         mask:
         - SmallMobMask
         layer:
