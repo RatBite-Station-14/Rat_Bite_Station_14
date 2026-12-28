@@ -14,6 +14,7 @@ using Content.Shared.Interaction;
 using Content.Shared.Inventory;
 using Content.Shared.Mind;
 using Content.Shared.Pointing;
+using Content.Shared._BRatbite.Pointing;
 using Content.Shared.Popups;
 using JetBrains.Annotations;
 using Robust.Server.GameObjects;
@@ -303,6 +304,9 @@ namespace Content.Server.Pointing.EntitySystems
 
                 var name = Loc.GetString(tileDef.Name);
                 selfMessage = Loc.GetString("pointing-system-point-at-tile", ("tileName", name));
+
+                var tileEv = new AfterPointedAtTileEvent();
+                RaiseLocalEvent(player, ref tileEv);
 
                 viewerMessage = Loc.GetString("pointing-system-other-point-at-tile", ("otherName", playerName), ("tileName", name));
 
