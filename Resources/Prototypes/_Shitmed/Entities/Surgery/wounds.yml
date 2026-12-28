@@ -6,6 +6,7 @@
   components:
   - type: Wound
     damageType: Blunt
+    selfHealMultiplier: 2.5 # Ratbite
   - type: ContainerContainer
     containers:
       Traumas: !type:Container
