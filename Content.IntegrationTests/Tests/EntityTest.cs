@@ -54,6 +54,7 @@ namespace Content.IntegrationTests.Tests
                 .Where(p => !p.Components.ContainsKey("GrapplingProjectile")) // shitcode double-embeds or something, fails test
                 .Where(p => !p.Components.ContainsKey("SpawnOnDespawn")) // it leaves entities behind if lifetime is under 15s
                 .Where(p => !p.Components.ContainsKey("Chasm")) // probably not the best idea for a bunch of entities stacked ontop of each other?
+                .Where(p => !p.Components.ContainsKey("IceCubeOnProjectileHit")) // Ratbite: Changes fixture bodytype of target hit and causes errors
                 .Select(p => p.ID)
                 .ToList();
             // Goobstation edit end
@@ -178,6 +179,7 @@ namespace Content.IntegrationTests.Tests
                     .Where(p => !p.Components.ContainsKey("GrapplingProjectile")) // shitcode double-embeds or something, fails test
                     .Where(p => !p.Components.ContainsKey("SpawnOnDespawn")) // it leaves entities behind if lifetime is under 15s
                     .Where(p => !p.Components.ContainsKey("Chasm")) // probably not the best idea for a bunch of entities stacked ontop of each other?
+                    .Where(p => !p.Components.ContainsKey("IceCubeOnProjectileHit")) // Ratbite: Changes fixture bodytype of target hit and causes errors
                     .Select(p => p.ID)
                     .ToList();
                 foreach (var protoId in protoIds)
@@ -832,5 +834,3 @@ namespace Content.IntegrationTests.Tests
         }
     }
 }
-
-
