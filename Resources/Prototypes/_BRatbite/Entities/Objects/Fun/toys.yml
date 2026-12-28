@@ -420,19 +420,6 @@
     destroyOnEmpty: true
     useSound:
       path: /Audio/_EinsteinEngines/Voice/Vulpkanin/vulpscream2.ogg
-  - type: Clothing
-    clothingVisuals:
-      head:
-      - state: equipped-HELMET
-        shader: shaded
-        offset: "0, 0.095"
-    quickEquip: false
-    sprite: _BRatBites/Objects/Fun/Plushies/danbongos.rsi
-    slots:
-    - HEAD
-#  - type: FoodSequenceElement
-#    entries:
-#      CottonBurger: ExperimentPlushie
   - type: Tag
     tags:
     - Payload
