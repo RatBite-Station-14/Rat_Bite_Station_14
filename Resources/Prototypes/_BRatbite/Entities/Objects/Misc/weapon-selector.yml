@@ -10,4 +10,5 @@
   - type: SetSelector
     possibleSets:
     - WeaponSelectorRSOSmartgun
+    - WeaponSelectorRSOXZeroZero
     maxSelectedSets: 1
