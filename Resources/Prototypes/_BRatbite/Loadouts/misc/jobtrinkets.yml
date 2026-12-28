@@ -1,0 +1,59 @@
+- type: loadout
+  id: LizardPlushieRedsightOverseer
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobRedsightOverseer
+      time: 72000 # 20hr
+  storage:
+    back:
+    - PlushieLizardJobRedsightOverseer
+
+- type: loadout
+  id: LizardPlushieCargoInsurance
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobCargoInsurance
+      time: 72000 # 20hr
+  storage:
+    back:
+    - PlushieLizardJobCargoInsurance
+
+- type: loadout
+  id: LizardPlushieEngiSentry
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobEngiSentry
+      time: 72000 # 20hr
+  storage:
+    back:
+    - PlushieLizardJobEngiSentry
+
+- type: loadout
+  id: LizardPlushieMedicalOrderly
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobMedOrderly
+      time: 72000 # 20hr
+  storage:
+    back:
+    - PlushieLizardJobMedicalOrderly
+
+- type: loadout
+  id: LizardPlushieScicurityGuard
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobScicurityGuard
+      time: 72000 # 20hr
+  storage:
+    back:
+    - PlushieLizardJobScicurityGuard

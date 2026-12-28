@@ -1,0 +1,26 @@
+{
+    "version": "1.0",
+    "license": "CC0-1.0",
+    "copyright": "RSO and departmental guards made by Le-fishe7777777",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "rso"
+        },
+        {
+            "name": "cargoinsurance"
+        },
+        {
+            "name": "engisentry"
+        },
+        {
+            "name": "medorderly"
+        },
+        {
+            "name": "scicurity"
+        }
+    ]
+}
