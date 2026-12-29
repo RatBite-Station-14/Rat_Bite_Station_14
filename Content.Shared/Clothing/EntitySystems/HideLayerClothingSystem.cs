@@ -11,6 +11,7 @@ public sealed class HideLayerClothingSystem : EntitySystem
 {
     [Dependency] private readonly SharedHumanoidAppearanceSystem _humanoid = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private InventorySystem _inventorySystem = default!;
 
     public override void Initialize()
     {
@@ -18,6 +19,7 @@ public sealed class HideLayerClothingSystem : EntitySystem
         SubscribeLocalEvent<HideLayerClothingComponent, ClothingGotEquippedEvent>(OnHideGotEquipped);
         SubscribeLocalEvent<HideLayerClothingComponent, ItemMaskToggledEvent>(OnHideToggled);
         SubscribeLocalEvent<ClothingComponent, GetVerbsEvent<AlternativeVerb>>(OnClothingVerb);
+        SubscribeLocalEvent<HideLayerClothingComponent, ComponentShutdown>(OnComponentShutdown); // Ratbite
     }
 
     private void OnHideToggled(Entity<HideLayerClothingComponent> ent, ref ItemMaskToggledEvent args)
@@ -143,5 +145,13 @@ public sealed class HideLayerClothingSystem : EntitySystem
             return true;
 
         return !mask.IsToggled;
+    }
+
+
+    // Ratbite: Show layers again if the component is removed
+    private void OnComponentShutdown(Entity<HideLayerClothingComponent> ent, ref ComponentShutdown args)
+    {
+        if (!_inventorySystem.TryGetContainingEntity(ent.Owner, out var wearer) || wearer is not { } w) return;
+        SetLayerVisibility(ent.Owner, w, false);
     }
 }
