@@ -629,6 +629,24 @@
       tags:
       - NukeOpsUplink
 
+# <Ratbite> - readded guerrilla to nukie uplink, I WANT MY FUN BACK!!! (bulldog is still way better here ngl, and is the same price)
+- type: listing
+  id: UplinkClothingHandsGlovesGuerrillaNukeops
+  name: uplink-guerrilla-gloves-name
+  description: uplink-guerrilla-gloves-desc
+  icon: { sprite: /Textures/_Goobstation/Clothing/Hands/Gloves/guerrilla.rsi, state: icon }
+  productEntity: ClothingHandsGlovesGuerrilla
+  cost:
+    Telecrystal: 60 #double the price
+  categories:
+  - UplinkWearables
+  conditions:
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
+# </Ratbite>
+
 # Job specific
 - type: listing
   id: UplinkPieCannon
