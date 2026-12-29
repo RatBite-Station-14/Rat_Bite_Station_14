@@ -115,8 +115,7 @@ public sealed partial class AlertsUI : UIWidget
                     var added = false;
                     foreach (var alertControl in AlertContainer.Children)
                     {
-                        if (alertOrderPrototype.Compare(newAlert, ((AlertControl) alertControl).Alert) >= 0)
-                            continue;
+                        if (alertControl is AlertControl alert && alertOrderPrototype.Compare(newAlert, alert.Alert) >= 0) continue;
 
                         var idx = alertControl.GetPositionInParent();
                         AlertContainer.Children.Add(newAlertControl);
