@@ -37,8 +37,8 @@
   - !type:OverallPlaytimeRequirement
     time: 5h #5 hours
   - !type:DepartmentTimeRequirement
-    department: Engineering
-    time: 15h #15 hrs
+    department: Security
+    time: 5h
 
 - type: antag
   id: MimeGhostAntagonistGoob

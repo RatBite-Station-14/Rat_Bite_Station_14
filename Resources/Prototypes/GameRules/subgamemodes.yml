@@ -32,6 +32,10 @@
         - CommandStaff
       components:
       - type: Pacified
+      - type: PaciFist
+      - type: PacifismAllowedUnarmedCombat
+      - type: PacifismAllowedGrab
+      - type: InstantChokeholdOnStaminaCrit
       - type: Thieving
         stripTimeReduction: 2
         stealthy: true
