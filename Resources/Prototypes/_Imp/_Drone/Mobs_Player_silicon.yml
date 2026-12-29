@@ -98,6 +98,7 @@
     speechVerb: Robotic
     speechSounds: Borg
   # </Goobstation>
+  - type: Eye # Ratbite
 
 - type: entity
   name: drone
