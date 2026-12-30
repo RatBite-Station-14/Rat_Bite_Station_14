@@ -1,0 +1,13 @@
+- type: entity
+  parent: [ BaseShellShotgun, BaseSecurityContraband]
+  id: ShellShotgunBreaching
+  name: shell (12 Gauge breaching)
+  components:
+  - type: Sprite
+    layers:
+      - state: breach
+        map: [ "enum.AmmoVisualLayers.Base" ]
+  - type: CartridgeAmmo
+    proto: PelletShotgunBreaching
+  - type: SpentAmmoVisuals
+    state: "breach"

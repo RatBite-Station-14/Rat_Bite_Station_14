@@ -868,26 +868,6 @@
   - type: SmartLinkBlacklist  # Goobstation
 
 - type: entity
-  id: BulletGrenadeBreach
-  name: breaching grenade
-  parent: BaseBulletTrigger
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Sprite
-    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
-    layers:
-    - state: grenade
-  - type: ExplodeOnTrigger
-  - type: Explosive
-    explosionType: BreachingCharge
-    maxIntensity: 10
-    intensitySlope: 10
-    totalIntensity: 10
-    maxTileBreak: 0
-    cancreateVacuum: false
-  - type: SmartLinkBlacklist  # Goobstation
-
-- type: entity
   id: BulletGrenadeBlast
   name: blast grenade
   parent: BaseBulletTrigger

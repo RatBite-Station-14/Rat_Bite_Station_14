@@ -1,7 +1,7 @@
 {
     "version": 1,
     "license": "CC-BY-SA-3.0",
-    "copyright": "Sprites by SpaceRox1244, sarin by JoeHammad",
+    "copyright": "Sprites by SpaceRox1244, sarin by JoeHammad, breach modified from slug by @restless_samuel (discord)",
     "size": {
         "x": 32,
         "y": 32
@@ -44,12 +44,6 @@
             "name": "beanbag"
         },
         {
-            "name": "breach"
-        },
-        {
-            "name": "icon-breach"
-        },
-        {
             "name": "slug"
         },
         {
@@ -78,6 +72,12 @@
         },
         {
             "name": "icon-sarin"
+        },
+        {
+             "name": "breach"
+        },
+        {
+            "name": "icon-breach"
         }
     ]
 }

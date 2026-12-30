@@ -435,14 +435,6 @@
 
 - type: latheRecipe
   parent: BaseAmmoBoxRecipe
-  id: BoxBreaching
-  result: BoxBreaching
-  materials:
-    Steel: 300
-    Plastic: 150
-
-- type: latheRecipe
-  parent: BaseAmmoBoxRecipe
   id: BoxShotgunSlug
   result: BoxShotgunSlug
   materials:
@@ -519,34 +511,3 @@
     Steel: 150
     Plastic: 100
     Glass: 20
-
-- type: latheRecipe
-  id: GrenadeBaton
-  result: GrenadeBaton
-  categories:
-  - Ammo
-  completetime: 3
-  materials:
-    Steel: 150
-    Plastic: 200
-
-- type: latheRecipe
-  id: GrenadeTeargas
-  result: GrenadeTeargas
-  categories:
-  - Ammo
-  completetime: 3
-  materials:
-    Steel: 150
-    Plastic: 100
-    Plasma: 50
-
-- type: latheRecipe
-  id: GrenadeBreach
-  result: GrenadeBreach
-  categories:
-  - Ammo
-  completetime: 3
-  materials:
-    Steel: 300
-    Plastic: 200
