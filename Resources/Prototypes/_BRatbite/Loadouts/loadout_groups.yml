@@ -234,3 +234,14 @@
   - BlackShoes
   - WinterBoots
 #endregion
+
+
+#region NTR
+
+- type: loadoutGroup
+  id: NanotrasenRepresentativeOuterClothing
+  name: loadout-group-ntr-outerclothing
+  minLimit: 0
+  loadouts:
+  - NanotrasenRepresentativeWindbreaker
+#endregion
