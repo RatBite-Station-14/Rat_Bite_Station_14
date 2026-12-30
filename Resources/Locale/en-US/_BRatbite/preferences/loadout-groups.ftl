@@ -37,3 +37,6 @@ loadout-group-tramdriver-gloves = Tram driver gloves
 
 # Janitor
 loadout-group-janitor-shoes = Janitor shoes
+
+#420
+loadout-group-ntr-outerclothing = Nanotrasen Representative outer clothing
