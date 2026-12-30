@@ -7,5 +7,5 @@ namespace Content.Goobstation.Shared.NPC;
 public sealed partial class ChangeFactionStatusEffectComponent : Component
 {
     [DataField] public ProtoId<NpcFactionPrototype>? NewFaction;
-    [ViewVariables(VVAccess.ReadOnly)] public HashSet<ProtoId<NpcFactionPrototype>> OldFactions;
+    [ViewVariables(VVAccess.ReadOnly)] public HashSet<ProtoId<NpcFactionPrototype>> OldFactions = new();
 }
