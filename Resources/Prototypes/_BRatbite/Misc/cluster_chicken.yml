@@ -14,8 +14,8 @@
     fillPrototype: RubberChicken
     capacity: 10
     delayBeforeTriggerContents: 2
-    distance: 6
-    velocity: 6
+    distance: 2
+    velocity: 5
   - type: LandAtCursor
   - type: DamageOnLand
     damage:
@@ -57,8 +57,8 @@
     fillPrototype: RubberChicken
     capacity: 10
     delayBeforeTriggerContents: 0
-    distance: 6
-    velocity: 6
+    distance: 3
+    velocity: 5
   - type: StepTrigger
     requiredTriggeredSpeed: 0
     stepOn: true
