@@ -1071,6 +1071,8 @@
   name: loadout-group-chief-engineer-shoes
   loadouts:
   - BrownShoes
+  - WhiteShoes # Ratbite
+  - WorkBoots # Ratbite
   - EngineeringWinterBoots
 
 - type: loadoutGroup
