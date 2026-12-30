@@ -11,6 +11,9 @@
       "name": "baton"
     },
     {
+      "name": "breach"
+    },
+    {
       "name": "blast"
     },
     {
@@ -51,6 +54,9 @@
     },
     {
       "name": "baton-spent"
+    },
+    {
+      "name": "breach-spent"
     },
     {
       "name": "emp-spent"

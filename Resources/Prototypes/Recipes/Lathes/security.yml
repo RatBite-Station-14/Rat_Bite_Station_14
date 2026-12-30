@@ -266,6 +266,15 @@
     Plastic: 500
     Gold: 500
 
+- type: latheRecipe
+  parent: BaseWeaponRecipeLong
+  id: WeaponLauncherNonLethal
+  result: WeaponLauncherNonLethal
+  materials:
+    Steel: 2000
+    Glass: 500
+    Plastic: 1000
+
 # Sidearms
 - type: latheRecipe
   parent: BaseWeaponRecipeSidearm

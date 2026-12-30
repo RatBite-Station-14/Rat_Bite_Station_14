@@ -46,6 +46,23 @@
       - Grenade
 
 - type: entity
+  name: 40mm breaching grenade box
+  parent: [BoxCardboard, BaseSecurityContraband]
+  id: BoxGrenadesBreach
+  description: A box containing eight 40mm breaching grenades for efficient breaching.
+  components:
+  - type: StorageFill
+    contents:
+    - id: GrenadeBreach
+      amount: 8
+  - type: Storage
+    grid:
+    - 0,0,3,3
+    whitelist:
+      tags:
+      - Grenade
+
+- type: entity
   name: 40mm flash grenade box
   parent: [BoxCardboard, BaseSecurityContraband]
   id: BoxGrenadesFlash

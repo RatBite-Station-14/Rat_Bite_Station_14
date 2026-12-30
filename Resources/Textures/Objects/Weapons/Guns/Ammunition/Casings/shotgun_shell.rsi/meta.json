@@ -26,6 +26,12 @@
             "name": "blank-spent"
         },
         {
+            "name": "breach"
+        },
+        {
+            "name": "breach-spent"
+        },
+        {
             "name": "flare"
         },
         {

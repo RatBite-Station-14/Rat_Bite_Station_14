@@ -97,6 +97,9 @@
   - GrenadeBlast
   - GrenadeEMP
   - GrenadeFlash
+  - GrenadeBaton
+  - GrenadeTeargas
+  - GrenadeBreach
   - MagazineGrenadeEmpty
 
 # Shared between secfab and emagged protolathe
@@ -104,6 +107,7 @@
   id: SecurityAmmo
   recipes:
   - BoxBeanbag
+  - BoxBreaching
   - BoxShotgunIncendiary
   - BoxShotgunUranium
   - BoxShellTranquilizer
@@ -138,6 +142,7 @@
   - WeaponXrayCannon
   - WeaponTemperatureGun # Goobstation
   - Terminus # Goobstation
+  - WeaponLauncherNonLethal
 
 - type: latheRecipePack
   id: SecurityDisablers

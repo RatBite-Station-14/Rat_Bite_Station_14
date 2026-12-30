@@ -97,6 +97,27 @@
 
 - type: entity
   parent: BaseGrenade
+  id: GrenadeBreach
+  name: breaching grenade (40mm) # Goobstation
+  components:
+  - type: CartridgeAmmo
+    proto: BulletGrenadeBreach
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Ammunition/Explosives/explosives.rsi
+    layers:
+    - state: breach
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+    state: breach
+  - type: Tag
+    tags:
+     - Grenade # Goobstation
+     - NonLethalGrenade # Goobstation
+#    suffix: false - Goobstation
+
+- type: entity
+  parent: BaseGrenade
   id: GrenadeBlast
   name: blast grenade (40mm) # Goobstation
   components:
