@@ -22,13 +22,13 @@ public class XenobiologyMiscSystems : EntitySystem
 {
     public override void Initialize()
     {
-        SubscribeLocalEvent<ReactiveComponent, ExtinguishNearby>(OnExtinguish);
-        SubscribeLocalEvent<ReactiveComponent, OxygenateNearby>(OnOxygenate);
-        SubscribeLocalEvent<ReactiveComponent, IgniteNearbyEffect>(OnIgniteNearby);
-        SubscribeLocalEvent<ReactiveComponent, DoSmokeEntityEffect>(OnSmoke);
+        SubscribeLocalEvent<TransformComponent, ExtinguishNearby>(OnExtinguish);
+        SubscribeLocalEvent<TransformComponent, OxygenateNearby>(OnOxygenate);
+        SubscribeLocalEvent<TransformComponent, IgniteNearbyEffect>(OnIgniteNearby);
+        SubscribeLocalEvent<TransformComponent, DoSmokeEntityEffect>(OnSmoke);
     }
 
-    public void OnExtinguish(EntityUid uid, ReactiveComponent component, ref ExtinguishNearby args)
+    public void OnExtinguish(EntityUid uid, TransformComponent component, ref ExtinguishNearby args)
     {
 
         var lookupSys = EntityManager.System<EntityLookupSystem>();
@@ -41,7 +41,7 @@ public class XenobiologyMiscSystems : EntitySystem
         }
     }
 
-    public void OnOxygenate(EntityUid uid, ReactiveComponent component, ref OxygenateNearby args)
+    public void OnOxygenate(EntityUid uid, TransformComponent component, ref OxygenateNearby args)
     {
         var lookupSys = EntityManager.System<EntityLookupSystem>();
         var respSys = EntityManager.System<RespiratorSystem>();
@@ -53,7 +53,7 @@ public class XenobiologyMiscSystems : EntitySystem
         }
     }
 
-    public void OnIgniteNearby(EntityUid uid, ReactiveComponent component, ref IgniteNearbyEffect args)
+    public void OnIgniteNearby(EntityUid uid, TransformComponent component, ref IgniteNearbyEffect args)
     {
         var lookupSys = EntityManager.System<EntityLookupSystem>();
         var flamSys = EntityManager.System<FlammableSystem>();
@@ -65,7 +65,7 @@ public class XenobiologyMiscSystems : EntitySystem
         }
     }
 
-    public void OnSmoke(EntityUid uid, ReactiveComponent component, ref DoSmokeEntityEffect args)
+    public void OnSmoke(EntityUid uid, TransformComponent component, ref DoSmokeEntityEffect args)
     {
 
         var mapMan = IoCManager.Resolve<IMapManager>();

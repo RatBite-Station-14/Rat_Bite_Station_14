@@ -11,9 +11,9 @@ namespace Content.Goobstation.Shared.EntityEffects;
 ///     Extinguishes nearby entities.
 /// </summary>
 public sealed partial class ExtinguishNearbySystem
-    : EntityEffectSystem<ReactiveComponent, ExtinguishNearby>
+    : EntityEffectSystem<TransformComponent, ExtinguishNearby>
 {
-    protected override void Effect(Entity<ReactiveComponent> entity, ref EntityEffectEvent<ExtinguishNearby> args)
+    protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<ExtinguishNearby> args)
     {
         var ev = new ExtinguishNearby(args.Effect.Range);
         EntityManager.EventBus.RaiseLocalEvent(entity.Owner, ev);

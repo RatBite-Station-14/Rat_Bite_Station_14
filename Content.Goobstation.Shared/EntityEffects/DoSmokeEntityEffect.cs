@@ -13,9 +13,9 @@ namespace Content.Goobstation.Shared.EntityEffects;
 /// </summary>
 
 // i dont even know if this works. if you're reading this, it likely doesn't. Change the Comp.
-public sealed partial class DoSmokeEntityEffectSystem : EntityEffectSystem<ReactiveComponent, DoSmokeEntityEffect>
+public sealed partial class DoSmokeEntityEffectSystem : EntityEffectSystem<TransformComponent, DoSmokeEntityEffect>
 {
-    protected override void Effect(Entity<ReactiveComponent> entity, ref EntityEffectEvent<DoSmokeEntityEffect> args)
+    protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<DoSmokeEntityEffect> args)
     {
         var ev = new DoSmokeEntityEffect(
             args.Effect.Duration,

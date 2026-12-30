@@ -11,9 +11,9 @@ namespace Content.Goobstation.Shared.EntityEffects;
 ///     Ignites mobs nearby.
 /// </summary>
 public sealed partial class IgniteNearbyEffectSystem
-    : EntityEffectSystem<ReactiveComponent, IgniteNearbyEffect>
+    : EntityEffectSystem<TransformComponent, IgniteNearbyEffect>
 {
-    protected override void Effect(Entity<ReactiveComponent> entity, ref EntityEffectEvent<IgniteNearbyEffect> args)
+    protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<IgniteNearbyEffect> args)
     {
         var ev = new IgniteNearbyEffect(args.Effect.Radius, args.Effect.FireStacks);
         EntityManager.EventBus.RaiseLocalEvent(entity.Owner, ev);

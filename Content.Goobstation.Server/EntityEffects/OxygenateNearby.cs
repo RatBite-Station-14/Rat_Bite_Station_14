@@ -10,9 +10,9 @@ namespace Content.Goobstation.Server.EntityEffects;
 /// <summary>
 ///     Saturates the lungs of nearby respirators.
 /// </summary>
-public sealed partial class OxygenateNearbySystem : EntityEffectSystem<RespiratorComponent, OxygenateNearby>
+public sealed partial class OxygenateNearbySystem : EntityEffectSystem<TransformComponent, OxygenateNearby>
 {
-    protected override void Effect(Entity<RespiratorComponent> entity, ref EntityEffectEvent<OxygenateNearby> args)
+    protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<OxygenateNearby> args)
     {
         var ev = new OxygenateNearby(args.Effect.Range, args.Effect.Factor);
         EntityManager.EventBus.RaiseLocalEvent(entity.Owner, ev);
