@@ -7,13 +7,12 @@ using Content.Shared.EntityEffects;
 using Content.Shared.Examine;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Tag;
-using Content.Shared.Chemistry.Reaction;
 using Robust.Shared.Prototypes;
 
 // server cause i swear i saw this break some shit  at some point but i cant be bothered to replicate
 namespace Content.Goobstation.Server.EntityEffects;
 
-public sealed partial class RandomTeleportNearbySystem : EntityEffectSystem<ReactiveComponent, RandomTeleportNearby>
+public sealed partial class RandomTeleportNearbySystem : EntityEffectSystem<TransformComponent, RandomTeleportNearby>
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
@@ -21,7 +20,7 @@ public sealed partial class RandomTeleportNearbySystem : EntityEffectSystem<Reac
     [Dependency] private readonly SharedRandomTeleportSystem _teleport = default!;
     [Dependency] private readonly TagSystem _tag = default!;
 
-    protected override void Effect(Entity<ReactiveComponent> entity, ref EntityEffectEvent<RandomTeleportNearby> args)
+    protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<RandomTeleportNearby> args)
     {
         var uid = entity.Owner;
         var xform = _transform.GetMapCoordinates(uid);
