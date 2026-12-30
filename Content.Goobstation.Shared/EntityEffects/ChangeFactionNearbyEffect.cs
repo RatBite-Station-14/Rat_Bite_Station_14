@@ -6,16 +6,16 @@ using Content.Shared.NPC.Components;
 
 namespace Content.Goobstation.Shared.EntityEffects;
 
-public sealed partial class ChangeFactionNearbyEffectSystem : EntityEffectSystem<NpcFactionMemberComponent, ChangeFactionNearbyEffect>
+public sealed partial class ChangeFactionNearbyEffectSystem : EntityEffectSystem<TransformComponent, ChangeFactionNearbyEffect>
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly ChangeFactionStatusEffectSystem _faction = default!;
 
-    protected override void Effect(Entity<NpcFactionMemberComponent> entity, ref EntityEffectEvent<ChangeFactionNearbyEffect> args)
+    protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<ChangeFactionNearbyEffect> args)
     {
         foreach (var target in _lookup.GetEntitiesInRange(entity.Owner, args.Effect.Radius))
         {
-            if (!HasComp<NpcFactionMemberComponent>(target))
+            if (!HasComp<TransformComponent>(target))
                 continue;
 
             _faction.TryChangeFaction(target, args.Effect.NewFaction, out _, args.Effect.Duration);

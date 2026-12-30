@@ -6,12 +6,12 @@ using Robust.Shared.Prototypes;
 //todo put this back in shared i just cant be bothered atm
 namespace Content.Goobstation.Server.EntityEffects;
 
-public sealed partial class MutateNearbyPlantsEntityEffectSystem : EntityEffectSystem<PlantHolderComponent, MutateNearbyPlantsEntityEffect>
+public sealed partial class MutateNearbyPlantsEntityEffectSystem : EntityEffectSystem<TransformComponent, MutateNearbyPlantsEntityEffect>
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly SharedEntityEffectsSystem _effects = default!;
 
-    protected override void Effect(Entity<PlantHolderComponent> entity, ref EntityEffectEvent<MutateNearbyPlantsEntityEffect> args)
+    protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<MutateNearbyPlantsEntityEffect> args)
     {
         foreach (var target in _lookup.GetEntitiesInRange(entity.Owner, args.Effect.Radius))
         {

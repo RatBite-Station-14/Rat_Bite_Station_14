@@ -7,13 +7,13 @@ using Robust.Shared.Random;
 
 namespace Content.Goobstation.Shared.EntityEffects;
 
-public sealed partial class ForceStealthNearbyEffectSystem : EntityEffectSystem<ReactiveComponent, ForceStealthNearbyEffect>
+public sealed partial class ForceStealthNearbyEffectSystem : EntityEffectSystem<TransformComponent, ForceStealthNearbyEffect>
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly ForcedStealthSystem _stealth = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
 
-    protected override void Effect(Entity<ReactiveComponent> entity, ref EntityEffectEvent<ForceStealthNearbyEffect> args)
+    protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<ForceStealthNearbyEffect> args)
     {
         foreach (var target in _lookup.GetEntitiesInRange(entity.Owner, args.Effect.Radius))
         {
