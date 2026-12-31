@@ -1,6 +1,9 @@
+using Content.Shared.Humanoid.Prototypes;
+using Content.Shared.Whitelist;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 using Robust.Shared.Network;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager.Attributes;
 
 namespace Content.Goobstation.Shared.MisandryBox.Thunderdome;
@@ -59,4 +62,13 @@ public sealed partial class ThunderdomeRuleComponent : Component
 
     [DataField]
     public TimeSpan NextCleanup;
+
+    // Ratbite Begin:
+    [DataField]
+    public bool AllowTraits = false;
+
+    // Defaults to default species if species is on the blacklist
+    [DataField]
+    public HashSet<ProtoId<SpeciesPrototype>> SpeciesBlacklist = [];
+    // Ratbite End
 }

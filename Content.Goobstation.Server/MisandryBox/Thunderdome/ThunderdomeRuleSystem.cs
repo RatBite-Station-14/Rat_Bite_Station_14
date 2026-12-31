@@ -252,8 +252,17 @@ public sealed class ThunderdomeRuleSystem : EntitySystem
             return;
 
         HumanoidCharacterProfile? profile = null;
-        if (mindComp.UserId is { } userId && _prefs.TryGetCachedPreferences(userId, out var prefs))
-            profile = (prefs.SelectedCharacter as HumanoidCharacterProfile)?.WithSpecies(SharedHumanoidAppearanceSystem.DefaultSpecies);
+        if (mindComp.UserId is { } userId && _prefs.TryGetCachedPreferences(userId, out var prefs)) // Ratbite edit: Options for blocking traits and species blacklist
+        {
+            profile = prefs.SelectedCharacter as HumanoidCharacterProfile;
+
+            if (rule.AllowTraits == false)
+                profile = profile?.WithoutAllTraitPreferences();
+
+            if (profile != null && rule.SpeciesBlacklist.Contains(profile.Species))
+                profile = profile.WithSpecies(SharedHumanoidAppearanceSystem.DefaultSpecies);
+        }
+        // Ratbite End
 
         var originalBody = mindComp.OwnedEntity != ghostEntity ? mindComp.OwnedEntity : null;
 
