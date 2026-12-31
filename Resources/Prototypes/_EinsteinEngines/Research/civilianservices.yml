@@ -64,6 +64,7 @@
   - GruntishTranslatorImplanter
   - YowKriolTranslatorImplanter # goob edit - yowie language
   - SignTranslatorImplanter # goob edit
+  - HydraspeakTranslatorImplanter # Ratibe edit - Hydrakin language
   position: -4, 5
   technologyPrerequisites:
   - BasicTranslation
