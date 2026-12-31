@@ -67,5 +67,7 @@
           category: thunderdome-category-snipers
           sprite: WeaponSniperMosin
     - type: LoadMapRule
-      mapPath: /Maps/_Goobstation/Nonstations/dm01-entryway.yml
+      mapPool:
+      - /Maps/_Goobstation/Nonstations/dm01-entryway.yml # Ratbite: New map
+      - /Maps/_Goobstation/Nonstations/dm01-entryway-OLD.yml # Ratbite: New map
     - type: RuleGrids

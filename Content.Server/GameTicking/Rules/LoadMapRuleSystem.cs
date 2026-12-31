@@ -10,6 +10,7 @@ using Robust.Shared.EntitySerialization;
 using Robust.Shared.EntitySerialization.Systems;
 using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Random;
 using Robust.Shared.Utility;
 
 namespace Content.Server.GameTicking.Rules;
@@ -21,6 +22,7 @@ public sealed class LoadMapRuleSystem : StationEventSystem<LoadMapRuleComponent>
     [Dependency] private readonly MapLoaderSystem _mapLoader = default!;
     [Dependency] private readonly TransformSystem _transform = default!;
     [Dependency] private readonly GridPreloaderSystem _gridPreloader = default!;
+    [Dependency] private readonly IRobustRandom _random = default!; // Ratbite
 
     protected override void Added(EntityUid uid, LoadMapRuleComponent comp, GameRuleComponent rule, GameRuleAddedEvent args)
     {
@@ -45,10 +47,16 @@ public sealed class LoadMapRuleSystem : StationEventSystem<LoadMapRuleComponent>
             grids = GameTicker.LoadGameMap(gameMap, out mapId, null);
             Log.Info($"Created map {mapId} for {ToPrettyString(uid):rule}");
         }
-        else if (comp.MapPath is {} path)
+        else if (comp.MapPath is not null || comp.MapPool is { Count: > 0 }) // Ratbite: Map pool
         {
             DebugTools.AssertNull(comp.GridPath);
             DebugTools.AssertNull(comp.PreloadedGrid);
+
+            // Ratbite Begin - Map Pool
+            var path = comp.MapPool is { Count: > 0 } pool
+                ? _random.Pick(pool)
+                : comp.MapPath!.Value;
+            // Ratbite End
 
             var opts = DeserializationOptions.Default with {InitializeMaps = true};
             if (!_mapLoader.TryLoadMap(path, out var map, out var gridSet, opts))
