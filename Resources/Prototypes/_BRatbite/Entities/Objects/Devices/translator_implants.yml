@@ -10,3 +10,16 @@
     - Wawa
     spoken:
     - Wawa
+
+- type: entity
+  parent: BaseSubdermalImplant
+  id: HydraspeakTranslatorImplant
+  name: Hy'drav'tha translator implant
+  description: Provides you the ability to speak Hydraspeak
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TranslatorImplant
+    understood:
+    - Hydraspeak
+    spoken:
+    - Hydraspeak

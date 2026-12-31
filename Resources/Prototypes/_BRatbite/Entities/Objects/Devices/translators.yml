@@ -14,3 +14,20 @@
     requires:
     - TauCetiBasic
     - Wawa
+
+- type: entity
+  id: HydraspeakTranslator
+  parent: [ TranslatorPoweredBase ]
+  name: Hy'drav'tha translator
+  description: Translates speech between Hydraspeak and Basic
+  components:
+  - type: HandheldTranslator
+    spoken:
+    - TauCetiBasic
+    - Hydraspeak
+    understood:
+    - Hydraspeak
+    - TauCetiBasic
+    requires:
+    - TauCetiBasic
+    - Hydraspeak

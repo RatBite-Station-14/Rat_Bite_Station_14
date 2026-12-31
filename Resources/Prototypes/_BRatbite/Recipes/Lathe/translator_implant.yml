@@ -3,3 +3,9 @@
   id: WawaTranslatorImplanter
   subname: lathe-recipe-WawaTranslatorImplanter-subname
   result: WawaTranslatorImplanter
+
+- type: latheRecipe
+  parent: BaseTranslatorImplanter
+  id: HydraspeakTranslatorImplanter
+  subname: lathe-recipe-HydraspeakTranslatorImplanter-subname
+  result: HydraspeakTranslatorImplanter
