@@ -6,3 +6,13 @@
   id: PermaWearables
   name: store-category-perma-wearables
   priority: 0
+
+- type: storeCategory
+  id: PermaEntertainment
+  name: store-category-perma-entertainment
+  priority: 1
+
+- type: storeCategory
+  id: PermaMusic
+  name: store-category-perma-music
+  priority: 1
