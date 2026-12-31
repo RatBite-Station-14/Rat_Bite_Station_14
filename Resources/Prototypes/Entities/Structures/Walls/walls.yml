@@ -721,6 +721,7 @@
   # </Goobstation>
   - type: CosmicCorruptible # DeltaV - Cosmic Cult
     convertTo: WallCosmicCult
+  - type: BlockParticleAccelerator # Ratbite
 
 - type: entity
   parent: WallReinforced

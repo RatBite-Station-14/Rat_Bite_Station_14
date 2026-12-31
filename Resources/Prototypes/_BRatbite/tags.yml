@@ -12,3 +12,6 @@
 
 - type: Tag
   id: PKAWeapon
+
+- type: Tag
+  id: ParticleAcceleratorProjectile
