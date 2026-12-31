@@ -48,6 +48,11 @@
   - type: Body
     prototype: Resomi
     requiredLegs: 2
+  - type: Butcherable #  Ratbite: Yes.
+    butcheringType: Spike
+    spawned:
+      - id: FoodMeatChicken
+        amount: 5
   - type: Speech
     speechVerb: Parrot
     speechSounds: MaleAvali
