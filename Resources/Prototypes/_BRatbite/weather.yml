@@ -1,0 +1,53 @@
+- type: weather
+  id: InteractiveSnowfallLightAtmospheric
+  sprite:
+    sprite: /Textures/Effects/weather.rsi
+    state: snowfall_light
+  sound:
+    path: /Audio/Effects/Weather/snowstorm_weak.ogg
+    params:
+      loop: true
+      volume: -15
+  mixture:
+    volume: 2500
+    temperature: 230.15
+    immutable: True
+    moles:
+      - 21.824879
+      - 82.10312
+
+- type: weather
+  id: InteractiveSnowfallMediumAtmospheric
+  sprite:
+    sprite: /Textures/Effects/weather.rsi
+    state: snowfall_med
+  sound:
+    path: /Audio/Effects/Weather/snowstorm_weak.ogg
+    params:
+      loop: true
+      volume: -10
+  mixture:
+    volume: 2500
+    temperature: 215.15
+    immutable: True
+    moles:
+      - 21.824879
+      - 82.10312
+
+- type: weather
+  id: InteractiveSnowfallHeavyAtmospheric
+  sprite:
+    sprite: /Textures/Effects/weather.rsi
+    state: snowfall_heavy
+  sound:
+    path: /Audio/Effects/Weather/snowstorm.ogg
+    params:
+      loop: true
+      volume: -6
+  mixture:
+    volume: 2500
+    temperature: 185.15
+    immutable: True
+    moles:
+      - 21.824879
+      - 82.10312

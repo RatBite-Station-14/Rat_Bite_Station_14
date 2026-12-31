@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Shared.Atmos;
 using Content.Shared.Damage;
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio;
@@ -37,4 +38,10 @@ public sealed partial class WeatherPrototype : IPrototype
     /// </summary>
     [DataField]
     public EntityWhitelist? DamageBlacklist;
+
+    /// <summary>
+    /// Ratbite: New gas mixture which replaces the default gas mixture of a planet with the MapAtmosphereComponent
+    /// </summary>
+    [DataField]
+    public GasMixture? Mixture;
 }

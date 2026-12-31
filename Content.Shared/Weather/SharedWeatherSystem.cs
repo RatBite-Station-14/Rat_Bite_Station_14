@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Shared._BRatbite.Weather;
 using Content.Shared.Light.Components;
 using Content.Shared.Light.EntitySystems;
 using Content.Shared.Maps;
@@ -215,6 +216,9 @@ public abstract class SharedWeatherSystem : EntitySystem
 
         component.Weather.Add(weather.ID, data);
         Dirty(uid, component);
+
+        var ev = new WeatherChangedEvent(); // Ratbite: Weather events
+        RaiseLocalEvent(uid, ref ev);
     }
 
     protected virtual void EndWeather(EntityUid uid, WeatherComponent component, string proto)
@@ -226,6 +230,9 @@ public abstract class SharedWeatherSystem : EntitySystem
         data.Stream = null;
         component.Weather.Remove(proto);
         Dirty(uid, component);
+
+        var ev = new WeatherChangedEvent(); // Ratbite: Weather events
+        RaiseLocalEvent(uid, ref ev);
     }
 
     protected virtual bool SetState(EntityUid uid, WeatherState state, WeatherComponent component, WeatherData weather, WeatherPrototype weatherProto)
@@ -235,6 +242,10 @@ public abstract class SharedWeatherSystem : EntitySystem
 
         weather.State = state;
         Dirty(uid, component);
+
+        var ev = new WeatherChangedEvent(); // Ratbite: Weather events
+        RaiseLocalEvent(uid, ref ev);
+
         return true;
     }
 
