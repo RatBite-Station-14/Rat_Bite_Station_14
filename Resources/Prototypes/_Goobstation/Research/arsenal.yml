@@ -201,6 +201,8 @@
   recipeUnlocks:
   - WeaponSubMachineSmart
   - MagazineSmart
+  - MagazineSmartIncendiary # Ratbite
+  - MagazineSmartUranium # Ratbite
   technologyPrerequisites:
   - UraniumMunitions
   position: 4,2
