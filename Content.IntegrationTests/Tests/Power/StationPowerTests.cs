@@ -22,14 +22,18 @@ public sealed class StationPowerTests
     private const float MinimumPowerDurationSeconds = 10 * 60;
 
     private static readonly string[] GameMaps =
-    [ // Goobstation only maps in rotation TODO: Add Ratbite maps
+    [ // Goobstation only maps in rotation
         "Atlas",
         "Amber",
         "Bagel",
+        "Box",
         "Elkridge",
+        "Fland",
         "Marathon",
-        "OasisHighPop",
+        "Oasis",
         "Packed",
+        "Plasma",
+        "Relic",
         "Snowball",
         "Exo",
     ];

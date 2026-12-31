@@ -30090,6 +30090,8 @@ entities:
       pos: 62.5,69.5
       parent: 2
     - type: DeviceNetwork
+      configurators:
+      - invalid
       deviceLists:
       - 6109
   - uid: 9359

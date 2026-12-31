@@ -56101,6 +56101,8 @@ entities:
     - type: Transform
       pos: -28.5,-24.5
       parent: 2
+    - type: SiloUtilizer
+      silo: 18819
 - proto: Carpet
   entities:
   - uid: 9002
@@ -124319,6 +124321,8 @@ entities:
     - type: Transform
       pos: -24.5,-28.5
       parent: 2
+    - type: SiloUtilizer
+      silo: 18819
     - type: MaterialStorage
       materialWhiteList:
       - Steel
