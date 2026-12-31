@@ -1,0 +1,88 @@
+
+- type: entity
+  parent: ScatteringGrenadeBase
+  id: ClusterRubberChicken
+  name: ClusterChicken
+  description: Splits into 10 chickens upon detonation.
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Grenades/clusterbang.rsi
+    layers:
+    - state: icon
+      map: ["enum.TriggerVisualLayers.Base"]
+  - type: ScatteringGrenade
+    fillPrototype: RubberChicken
+    capacity: 10
+    delayBeforeTriggerContents: 2
+    distance: 2
+    velocity: 5
+  - type: LandAtCursor
+  - type: DamageOnLand
+    damage:
+      types:
+        Blunt: 10
+  - type: TimerTriggerVisuals
+    primingSound:
+      path: /Audio/Effects/countdown.ogg
+  - type: GenericVisualizer
+    visuals:
+      enum.Trigger.TriggerVisuals.VisualState:
+        enum.ConstructionVisuals.Layer:
+          Primed: { state: primed }
+          Unprimed: { state: icon }
+  - type: EmitSoundOnTrigger
+    sound:
+      path: "/Audio/Machines/door_lock_off.ogg"
+  - type: TimerTrigger
+    initialBeepDelay: 0
+    beepInterval: 2
+    delay: 3.5
+
+- type: entity
+  name: chicken mine
+  parent: BaseLandMine
+  id: LandMineChicken
+  components:
+  - type: ContainerContainer
+    containers:
+      cluster-payload: !type:Container
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 10
+      behaviors:
+      - !type:TriggerBehavior
+  - type: ScatteringGrenade
+    fillPrototype: RubberChicken
+    capacity: 10
+    delayBeforeTriggerContents: 0
+    distance: 3
+    velocity: 5
+  - type: StepTrigger
+    requiredTriggeredSpeed: 0
+    stepOn: true
+    triggerGroups: # Goobstation
+      types:
+      - Landmine
+  - type: TimerTrigger
+    initialBeepDelay: 0
+    beepInterval: 1
+    delay: 0.5
+
+- type: entity
+  name: plushie cleaner
+  parent: TrashBagBlue
+  id: PlushieCleaner
+  components:
+  - type: Storage
+    maxItemSize: Huge
+    grid:
+    - 0,0,25,15
+    quickInsert: true
+    areaInsert: true
+    areaInsertRadius: 5
+    whitelist:
+      tags:
+        - ClothMade
+        - Payload

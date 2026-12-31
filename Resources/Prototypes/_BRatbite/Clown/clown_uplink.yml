@@ -506,6 +506,22 @@
   - ClownSabotage
 
 - type: listing
+  id: ClownUplinkClusterChicken
+  productEntity: ClusterRubberChicken
+  cost:
+    HonkCredit: 10
+  categories:
+  - ClownSabotage
+
+- type: listing
+  id: ClownUplinkLandMineChicken
+  productEntity: LandMineChicken
+  cost:
+    HonkCredit: 10
+  categories:
+  - ClownSabotage
+
+- type: listing
   id: ClownUplinkCrazyLube
   productEntity: CrazyLube
   cost:
