@@ -1,6 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-using Content.Server._BRatbite.Clown;
 using Content.Server.Popups;
 using Content.Shared.Spider;
 using Content.Shared.Maps;
@@ -18,7 +17,6 @@ public sealed class SpiderSystem : SharedSpiderSystem
     [Dependency] private readonly TurfSystem _turf = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;
-    [Dependency] private readonly ClownSystem _clown = default!;
 
     /// <summary>
     ///     A recycled hashset used to check turfs for spiderwebs.
@@ -86,7 +84,7 @@ public sealed class SpiderSystem : SharedSpiderSystem
         // Spawn web in center
         if (!IsTileBlockedByWeb(coords))
         {
-            _clown.ClaimPrank(ent, Spawn(ent.Comp.WebPrototype, coords));
+            Spawn(ent.Comp.WebPrototype, coords);
             result = true;
         }
 
@@ -99,7 +97,7 @@ public sealed class SpiderSystem : SharedSpiderSystem
             if (IsTileBlockedByWeb(outerSpawnCoordinates))
                 continue;
 
-            _clown.ClaimPrank(ent, Spawn(ent.Comp.WebPrototype, outerSpawnCoordinates));
+            Spawn(ent.Comp.WebPrototype, outerSpawnCoordinates);
             result = true;
         }
 
