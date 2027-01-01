@@ -18,6 +18,7 @@ ghost-role-information-clown-monkey-name = Clown monkey
 ghost-role-information-clown-monkey-description = Serve the clown who summoned you. Honk.
 
 clown-uplink-honkbot-desc = A horrifying little robot that honks and slips people.
+clown-uplink-jonkbot-desc = An even more horrifying little robot that honks and slips people.
 clown-uplink-clown-spider-desc = A giant spider dressed as a clown. Now injecting laughter straight to the bloodstream!
 clown-uplink-clown-goblin-desc = An unholy hellspawn, the worst thing ever.
 clown-uplink-banana-peel-desc = The classic.

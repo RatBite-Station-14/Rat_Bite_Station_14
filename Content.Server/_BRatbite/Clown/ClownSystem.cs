@@ -1,16 +1,20 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using System.Diagnostics.CodeAnalysis;
+using System.Linq;
+using System.Numerics;
 using Content.Goobstation.Common.MartialArts;
 using Content.Goobstation.Maths.FixedPoint;
 using Content.Goobstation.Shared.Vehicles.Clowncar;
 using Content.Server._Goobstation.Wizard.Store;
+using Content.Server.Lube;
 using Content.Server.NPC;
 using Content.Server.NPC.Components;
 using Content.Server.NPC.HTN;
 using Content.Server.NPC.Systems;
 using Content.Server.Store.Systems;
 using Content.Shared._BRatbite.Clown;
+using Content.Shared._BRatbite.Pointing;
 using Content.Shared.Access.Systems;
 using Content.Shared.Actions;
 using Content.Shared.Chemistry.EntitySystems;
@@ -20,15 +24,18 @@ using Content.Shared.Damage;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.Fluids.Components;
+using Content.Shared.Glue;
 using Content.Shared.Hands;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Humanoid;
 using Content.Shared.Implants.Components;
 using Content.Shared.Inventory;
 using Content.Shared.Item.ItemToggle;
+using Content.Shared.Lube;
 using Content.Shared.Mind;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
+using Content.Shared.NPC.Components;
 using Content.Shared.NPC.Prototypes;
 using Content.Shared.NPC.Systems;
 using Content.Shared.Nutrition.Components;
@@ -43,6 +50,7 @@ using Content.Shared.Stunnable;
 using Content.Shared.Tag;
 using Content.Shared.Throwing;
 using Robust.Shared.Containers;
+using Robust.Shared.Map;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
@@ -55,6 +63,7 @@ public sealed class ClownSystem : EntitySystem
     private static readonly ProtoId<CurrencyPrototype> HonkCredit = "HonkCredit";
     private static readonly ProtoId<ReagentPrototype> Lube = "SpaceLube";
     private static readonly ProtoId<TagPrototype> ClownMask = "ClownMask";
+    private const string StayTarget = "ClownStayTarget";
 
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedActionsSystem _actions = default!;
@@ -87,16 +96,21 @@ public sealed class ClownSystem : EntitySystem
         SubscribeLocalEvent<ClownComponent, ComboAttackPerformedEvent>(OnAttack);
         SubscribeLocalEvent<ClownComponent, ThrowEvent>(OnPushed);
         SubscribeLocalEvent<ClownComponent, AfterPointedAtEvent>(OnPointedAt);
+        SubscribeLocalEvent<ClownComponent, AfterPointedAtTileEvent>(OnPointedAtTile);
         SubscribeLocalEvent<SlipperyComponent, SlipEvent>(OnSlip);
         SubscribeLocalEvent<PrankOwnerComponent, GotEquippedHandEvent>(OnPickedUp);
         SubscribeLocalEvent<PrankOwnerComponent, ThrowDoHitEvent>(OnThrowHit);
+        SubscribeLocalEvent<PrankOwnerComponent, BeforeGettingEquippedHandEvent>(OnLubedPickup, after: [typeof(LubedSystem)]);
+        SubscribeLocalEvent<ItemPrankedEvent>(OnItemPranked);
         SubscribeLocalEvent<DragInsertContainerComponent, EntInsertedIntoContainerMessage>(OnInserted);
         SubscribeLocalEvent<ClownComponent, EntInsertedIntoContainerMessage>(OnClownInserted);
         SubscribeLocalEvent<ClownComponent, EntRemovedFromContainerMessage>(OnClownRemoved);
         SubscribeLocalEvent<ClownAllyComponent, ItemPurchasedEvent>(OnAllyPurchased);
+        SubscribeLocalEvent<ClownGoldenSoapComponent, ItemPurchasedEvent>(OnGoldenSoapPurchased);
         SubscribeLocalEvent<ClownAllyComponent, DidUnequipHandEvent>(OnAllyLetGo);
         SubscribeLocalEvent<ClownAllyComponent, ComboAttackPerformedEvent>(OnAllyAttack);
         SubscribeLocalEvent<ClownAllyComponent, ThrowEvent>(OnAllyPushed);
+        SubscribeLocalEvent<ClownAllyComponent, DamageChangedEvent>(OnAllyDamaged);
     }
 
     public override void Update(float frameTime)
@@ -112,8 +126,15 @@ public sealed class ClownSystem : EntitySystem
 
             clown.NextPassiveReward = now + clown.PassiveInterval;
 
-            if (_mobState.IsAlive(uid))
-                Pay((uid, clown), clown.PassiveReward);
+            if (!_mobState.IsAlive(uid))
+                continue;
+
+            var reward = clown.PassiveReward;
+            if (_inventory.TryGetSlotEntity(uid, "neck", out var neck) && MetaData(neck.Value).EntityPrototype?.ID == clown.Medal.Id)
+                reward += clown.MedalReward;
+
+            if (reward > 0)
+                Pay((uid, clown), reward);
         }
     }
 
@@ -194,6 +215,14 @@ public sealed class ClownSystem : EntitySystem
         ent.Comp.Clown = args.Buyer;
     }
 
+    private void OnGoldenSoapPurchased(Entity<ClownGoldenSoapComponent> ent, ref ItemPurchasedEvent args)
+    {
+        if (!TryComp<ClownComponent>(args.Buyer, out var clown))
+            return;
+
+        clown.PassiveReward = FixedPoint2.Max(clown.PassiveReward, ent.Comp.PassiveReward);
+    }
+
     private void OnLetGo(Entity<ClownComponent> ent, ref DidUnequipHandEvent args)
     {
         if (IsPrankItem(ent, args.Unequipped))
@@ -218,18 +247,38 @@ public sealed class ClownSystem : EntitySystem
 
     private void OnPickedUp(Entity<PrankOwnerComponent> ent, ref GotEquippedHandEvent args)
     {
-        if (args.User == ent.Comp.Clown)
+        if (IsOwnSide(ent.Comp.Clown, args.User))
             return;
 
-        if (TryComp<ClownAllyComponent>(args.User, out var ally) && ally.Clown == ent.Comp.Clown)
-            return;
+        if (HasComp<GluedComponent>(ent) && TryComp<ClownComponent>(ent.Comp.Clown, out var clown))
+            TryReward((ent.Comp.Clown, clown), args.User, clown.ItemPrankReward);
 
         RemCompDeferred<PrankOwnerComponent>(ent);
     }
 
+    private void OnLubedPickup(Entity<PrankOwnerComponent> ent, ref BeforeGettingEquippedHandEvent args)
+    {
+        if (!args.Cancelled
+            || !HasComp<LubedComponent>(ent)
+            || IsOwnSide(ent.Comp.Clown, args.User)
+            || !TryComp<ClownComponent>(ent.Comp.Clown, out var clown))
+            return;
+
+        TryReward((ent.Comp.Clown, clown), args.User, clown.ItemPrankReward);
+    }
+
+    private bool IsOwnSide(EntityUid clown, EntityUid user)
+    {
+        return user == clown || TryComp<ClownAllyComponent>(user, out var ally) && ally.Clown == clown;
+    }
+
+    private void OnItemPranked(ref ItemPrankedEvent args)
+    {
+        ClaimPrank(args.User, args.Target);
+    }
+
     private void OnSlip(Entity<SlipperyComponent> ent, ref SlipEvent args)
     {
-        // lube keeps reslipping people already on the floor
         if (HasComp<KnockedDownComponent>(args.Slipped))
             return;
 
@@ -332,7 +381,6 @@ public sealed class ClownSystem : EntitySystem
         TryReward(clown, thrown, clown.Comp.PushReward);
     }
 
-    // clown car doesn't track who stuffed someone in
     private void OnInserted(Entity<DragInsertContainerComponent> ent, ref EntInsertedIntoContainerMessage args)
     {
         if (!TryComp<ClowncarComponent>(ent, out var car) || args.Container.ID != car.Container)
@@ -390,13 +438,22 @@ public sealed class ClownSystem : EntitySystem
 
     private void OnDamaged(Entity<ClownComponent> ent, ref DamageChangedEvent args)
     {
-        if (!args.DamageIncreased || args.Origin is not { } attacker || attacker == ent.Owner)
+        if (args.DamageIncreased)
+            Defend(ent, args.Origin, ent.Comp.RetaliationRange);
+    }
+
+    private void OnAllyDamaged(Entity<ClownAllyComponent> ent, ref DamageChangedEvent args)
+    {
+        if (args.DamageIncreased && !HasComp<ClownComponent>(args.Origin))
+            Defend(ent, args.Origin, ent.Comp.RetaliationRange);
+    }
+
+    private void Defend(EntityUid victim, EntityUid? origin, float range)
+    {
+        if (origin is not { } attacker || attacker == victim || _faction.IsMember(attacker, HonkFaction))
             return;
 
-        if (_faction.IsMember(attacker, HonkFaction))
-            return;
-
-        foreach (var ally in GetAllies(ent, ent.Comp.RetaliationRange))
+        foreach (var ally in GetAllies(victim, range))
         {
             if (TryComp<NPCRetaliationComponent>(ally, out var retaliation))
                 _retaliation.TryRetaliate((ally, retaliation), attacker);
@@ -405,7 +462,17 @@ public sealed class ClownSystem : EntitySystem
 
     private void OnPointedAt(Entity<ClownComponent> ent, ref AfterPointedAtEvent args)
     {
-        if (args.Pointed == ent.Owner || !HasComp<MobStateComponent>(args.Pointed))
+        if (args.Pointed == ent.Owner)
+        {
+            foreach (var ally in GetAllies(ent, ent.Comp.CommandRange))
+            {
+                Order(ally, NPCBlackboard.FollowTarget, StayTarget, new EntityCoordinates(ent, Vector2.Zero));
+            }
+
+            return;
+        }
+
+        if (!HasComp<MobStateComponent>(args.Pointed))
             return;
 
         foreach (var ally in GetAllies(ent, ent.Comp.CommandRange))
@@ -420,6 +487,38 @@ public sealed class ClownSystem : EntitySystem
 
             _htn.Replan(ally.Comp);
         }
+    }
+
+    private void OnPointedAtTile(Entity<ClownComponent> ent, ref AfterPointedAtTileEvent args)
+    {
+        foreach (var ally in GetAllies(ent, ent.Comp.CommandRange))
+        {
+            Order(ally, StayTarget, NPCBlackboard.FollowTarget, Transform(ally).Coordinates);
+        }
+    }
+
+    private void Calm(Entity<HTNComponent> ally)
+    {
+        ally.Comp.Blackboard.Remove<EntityUid>(NPCBlackboard.CurrentOrderedTarget);
+
+        if (!TryComp<FactionExceptionComponent>(ally, out var exception))
+            return;
+
+        foreach (var hostile in exception.Hostiles.ToArray())
+        {
+            _faction.DeAggroEntity((ally, exception), hostile);
+        }
+    }
+
+    private void Order(Entity<HTNComponent> ally, string key, string replacedKey, EntityCoordinates target)
+    {
+        Calm(ally);
+        ally.Comp.Blackboard.Remove<EntityCoordinates>(replacedKey);
+        _npc.SetBlackboard(ally, key, target, ally.Comp);
+        if (ally.Comp.Plan != null)
+            _htn.ShutdownPlan(ally.Comp);
+
+        _htn.Replan(ally.Comp);
     }
 
     private IEnumerable<Entity<HTNComponent>> GetAllies(EntityUid clown, float range)
@@ -478,7 +577,6 @@ public sealed class ClownSystem : EntitySystem
         if (_mind.TryGetMind(victim, out var mindId, out _) && _jobs.MindTryGetJobId(mindId, out var job) && job != null)
             multiplier = clown.Comp.JobMultipliers.GetValueOrDefault(job.Value, 1f);
 
-        // acting heads only have the job on their id
         if (_idCard.TryFindIdCard(victim, out var id) && id.Comp.JobPrototype is { } idJob)
             multiplier = MathF.Max(multiplier, clown.Comp.JobMultipliers.GetValueOrDefault(idJob, 1f));
 
