@@ -10,9 +10,9 @@ namespace Content.Goobstation.Server.StationEvents.Metric;
 ///   Subclasses can either calculate chaos in that instant or subscribe to events to track state
 ///   over time in their component.
 /// </summary>
-public abstract class ChaosMetricSystem<T> : EntitySystem where T : Component
+public abstract partial class ChaosMetricSystem<T> : EntitySystem where T : Component
 {
-    [Dependency] private readonly GameTicker _gameTicker = default!;
+    [Dependency] private GameTicker _gameTicker = default!;
     public abstract ChaosMetrics CalculateChaos(EntityUid uid, T component, CalculateChaosEvent args);
 
     public override void Initialize()

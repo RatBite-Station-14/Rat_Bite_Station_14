@@ -7,11 +7,11 @@ using Robust.Shared.Random;
 
 namespace Content.Server._Shitmed.StatusEffects;
 
-public sealed class ExpelGasEffectSystem : EntitySystem
+public sealed partial class ExpelGasEffectSystem : EntitySystem
 {
-    [Dependency] private readonly AtmosphereSystem _atmos = default!;
-    [Dependency] private readonly ChatSystem _chat = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private AtmosphereSystem _atmos = default!;
+    [Dependency] private ChatSystem _chat = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
     public override void Initialize()
     {

@@ -5,9 +5,9 @@ using Content.Shared.Weapons.Melee.Events;
 
 namespace Content.Server._Lavaland.Weapons.Melee;
 
-public sealed class MeleeUpgradesSystem : SharedMeleeUpgradesSystem
+public sealed partial class MeleeUpgradesSystem : SharedMeleeUpgradesSystem
 {
-    [Dependency] private readonly SharedEntityEffectsSystem _entityEffects = default!;
+    [Dependency] private SharedEntityEffectsSystem _entityEffects = default!;
 
     public override void Initialize()
     {

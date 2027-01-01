@@ -7,9 +7,9 @@ using Content.Shared.Inventory;
 
 namespace Content.Shared._BRatbite.Traits;
 
-public sealed class UnarmedCombatSkillSystem : EntitySystem
+public sealed partial class UnarmedCombatSkillSystem : EntitySystem
 {
-    [Dependency] private readonly InventorySystem _inventory = default!;
+    [Dependency] private InventorySystem _inventory = default!;
 
     public bool IsUnarmedCombatSkillBlocked(EntityUid user)
     {

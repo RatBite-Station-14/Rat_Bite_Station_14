@@ -7,10 +7,10 @@ using Content.Shared.Whitelist;
 
 namespace Content.Server._Lavaland.Mobs;
 
-public sealed class SpawnOnDeathSystem : EntitySystem
+public sealed partial class SpawnOnDeathSystem : EntitySystem
 {
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
-    [Dependency] private readonly MobStateSystem _mobState = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private MobStateSystem _mobState = default!;
 
     public override void Initialize()
     {

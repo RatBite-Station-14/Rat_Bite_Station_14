@@ -6,10 +6,10 @@ using Content.Shared._Shitmed.StatusEffects;
 
 namespace Content.Server._Shitmed.StatusEffects;
 
-public sealed class SpawnEntityEffectSystem : EntitySystem
+public sealed partial class SpawnEntityEffectSystem : EntitySystem
 {
-    [Dependency] private readonly SharedTransformSystem _xformSys = default!;
-    [Dependency] private readonly NpcFactionSystem _factionException = default!;
+    [Dependency] private SharedTransformSystem _xformSys = default!;
+    [Dependency] private NpcFactionSystem _factionException = default!;
 
     public override void Initialize()
     {

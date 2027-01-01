@@ -14,12 +14,12 @@ namespace Content.Shared.Remotes.EntitySystems;
 // make it more generic using an event. This is to allow other
 // machines like lathes and vending machines to be affected by the
 // remote too
-public abstract class SharedDoorRemoteSystem : EntitySystem
+public abstract partial class SharedDoorRemoteSystem : EntitySystem
 {
-    [Dependency] private readonly ExamineSystemShared _examine = default!;
-    [Dependency] private readonly SharedPowerReceiverSystem _powerReceiver = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] protected readonly IGameTiming Timing = default!;
+    [Dependency] private ExamineSystemShared _examine = default!;
+    [Dependency] private SharedPowerReceiverSystem _powerReceiver = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] protected IGameTiming Timing = default!;
 
 
     public override void Initialize()

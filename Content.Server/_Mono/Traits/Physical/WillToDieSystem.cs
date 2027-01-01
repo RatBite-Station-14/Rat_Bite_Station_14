@@ -13,9 +13,9 @@ namespace Content.Server._Mono.Traits.Physical;
 /// <summary>
 /// Applies the Will To Die trait effects by decreasing the death health threshold.
 /// </summary>
-public sealed class WillToDieSystem : EntitySystem
+public sealed partial class WillToDieSystem : EntitySystem
 {
-    [Dependency] private readonly MobThresholdSystem _mobThresholds = default!;
+    [Dependency] private MobThresholdSystem _mobThresholds = default!;
 
     public override void Initialize()
     {
@@ -44,4 +44,3 @@ public sealed class WillToDieSystem : EntitySystem
         _mobThresholds.SetMobStateThreshold(uid, newValue, MobState.Dead, thresholdsComp);
     }
 }
-

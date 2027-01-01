@@ -8,9 +8,9 @@ namespace Content.Server._BRatbite.Traits;
 
 public sealed partial class ScaredOfGunsSystem : EntitySystem
 {
-    [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
-    [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private SharedPopupSystem _popupSystem = default!;
+    [Dependency] private SharedHandsSystem _handsSystem = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
 
     public override void Initialize()

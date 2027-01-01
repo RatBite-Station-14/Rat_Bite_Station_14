@@ -13,10 +13,10 @@ namespace Content.Goobstation.Shared.Security.ContrabandIcons;
 /// <summary>
 /// This handles...
 /// </summary>
-public abstract class SharedContrabandIconsSystem : EntitySystem
+public abstract partial class SharedContrabandIconsSystem : EntitySystem
 {
-    [Dependency] private readonly SharedContrabandDetectorSystem _detectorSystem = default!;
-    [Dependency] private readonly IConfigurationManager _configuration = default!;
+    [Dependency] private SharedContrabandDetectorSystem _detectorSystem = default!;
+    [Dependency] private IConfigurationManager _configuration = default!;
     private bool _isEnabled = true;
 
     public override void Initialize()
@@ -27,7 +27,7 @@ public abstract class SharedContrabandIconsSystem : EntitySystem
 
         SubscribeLocalEvent<VisibleContrabandComponent, DidEquipHandEvent>(OnEquipHands);
         SubscribeLocalEvent<VisibleContrabandComponent, DidUnequipHandEvent>(OnUnequipHands);
-        
+
         Subs.CVar(_configuration, GoobCVars.ContrabandIconsEnabled, value => _isEnabled = value);
     }
 
@@ -42,7 +42,7 @@ public abstract class SharedContrabandIconsSystem : EntitySystem
         component.StatusIcon = StatusToIcon(isDetected ? ContrabandStatus.Contraband : ContrabandStatus.None);
         Dirty(inventory, component);
     }
-    
+
     private string StatusToIcon(ContrabandStatus status)
     {
         return status switch

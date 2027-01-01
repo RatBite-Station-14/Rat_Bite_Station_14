@@ -9,9 +9,9 @@ namespace Content.Shared._BRatbite.FiringPin;
 /// <summary>
 /// This handles whether a weapon with a FiringPinComponent should be allowed to fire
 /// </summary>
-public sealed class FiringPinSystem : EntitySystem
+public sealed partial class FiringPinSystem : EntitySystem
 {
-    [Dependency] protected readonly SharedPopupSystem Popup = default!;
+    [Dependency] protected SharedPopupSystem Popup = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

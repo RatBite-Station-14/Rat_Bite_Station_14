@@ -10,11 +10,11 @@ namespace Content.Shared._BRatbite.Access;
 
 public sealed partial class EmergencyAccessSystem : EntitySystem
 {
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly SharedPowerReceiverSystem _power = default!;
-    [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
-    [Dependency] private readonly AccessReaderSystem _accessReaderSystem = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private SharedPowerReceiverSystem _power = default!;
+    [Dependency] private ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private AccessReaderSystem _accessReaderSystem = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()
     {
@@ -51,6 +51,6 @@ public sealed partial class EmergencyAccessSystem : EntitySystem
         SetEmergencyAccess(ent, !ent.Comp.EmergencyAccess, user: args.User, predicted: true);
         _adminLogger.Add(LogType.Action,
                          LogImpact.Medium,
-                         $"{ToPrettyString(args.User):player} used {ToPrettyString(args.Remote)} on {ToPrettyString(ent)} to set emergency access {(ent.Comp.EmergencyAccess ? "on" : "off")}"); 
+                         $"{ToPrettyString(args.User):player} used {ToPrettyString(args.Remote)} on {ToPrettyString(ent)} to set emergency access {(ent.Comp.EmergencyAccess ? "on" : "off")}");
     }
 }

@@ -22,16 +22,16 @@ using Robust.Shared.Random;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed class SpellsGrantSystem : EntitySystem
+public sealed partial class SpellsGrantSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly ActionContainerSystem _actionContainer = default!;
-    [Dependency] private readonly AntagSelectionSystem _antag = default!;
-    [Dependency] private readonly MindSystem _mind = default!;
-    [Dependency] private readonly ObjectivesSystem _objectives = default!;
-    [Dependency] private readonly TargetObjectiveSystem _target = default!;
-    [Dependency] private readonly IPlayerManager _player = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private ActionContainerSystem _actionContainer = default!;
+    [Dependency] private AntagSelectionSystem _antag = default!;
+    [Dependency] private MindSystem _mind = default!;
+    [Dependency] private ObjectivesSystem _objectives = default!;
+    [Dependency] private TargetObjectiveSystem _target = default!;
+    [Dependency] private IPlayerManager _player = default!;
 
     public override void Initialize()
     {
@@ -161,7 +161,7 @@ public sealed class SpellsGrantSystem : EntitySystem
         if (totalWeight <= 0f || !_proto.TryIndex(spells, out var randomActions))
             return (totalWeight, chosenSpells);
 
-        var weights = FilterDictionary(randomActions.Weights, ignoredSpells);
+        var weights = FilterDictionary(randomActions.Weights.ToDictionary(x => x.Key.Id, x => x.Value), ignoredSpells);
 
         while (totalWeight > 0f && weights.Count > 0 && maxAmount is null or > 0)
         {

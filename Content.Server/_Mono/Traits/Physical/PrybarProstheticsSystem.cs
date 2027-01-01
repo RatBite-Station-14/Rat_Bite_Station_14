@@ -18,7 +18,7 @@ namespace Content.Server._Mono.Traits.Physical;
 /// <summary>
 /// Handles replacing arms with JWL arms on spawn for entities with PrybarProstheticsComponent.
 /// </summary>
-public sealed class PrybarProstheticsSystem : EntitySystem
+public sealed partial class PrybarProstheticsSystem : EntitySystem
 {
     private const string LeftArmSlot = "left arm";
     private const string RightArmSlot = "right arm";
@@ -30,9 +30,9 @@ public sealed class PrybarProstheticsSystem : EntitySystem
     private static readonly EntProtoId LeftHandCybernetic = "LeftHandCybernetic";
     private static readonly EntProtoId RightHandCybernetic = "RightHandCybernetic";
 
-    [Dependency] private readonly SharedBodySystem _bodySystem = default!;
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
-    [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
+    [Dependency] private SharedBodySystem _bodySystem = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
+    [Dependency] private SharedContainerSystem _containerSystem = default!;
 
     public override void Initialize()
     {

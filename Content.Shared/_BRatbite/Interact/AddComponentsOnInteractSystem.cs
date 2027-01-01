@@ -9,7 +9,7 @@ namespace Content.Shared._BRatbite.Interact;
 public sealed partial class AddComponentsOnInteractSystem : EntitySystem
 {
     [Dependency] private IEntityManager _entityManager = default!;
-    [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
+    [Dependency] private SharedPopupSystem _popupSystem = default!;
 
     public override void Initialize()
     {

@@ -6,10 +6,10 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Obelisk.Species.Systems;
 
-public sealed class PassiveHeatGenerationSystem : EntitySystem
+public sealed partial class PassiveHeatGenerationSystem : EntitySystem
 {
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly TemperatureSystem _temperature = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private TemperatureSystem _temperature = default!;
 
     private static readonly TimeSpan UpdateInterval = TimeSpan.FromSeconds(1);
 

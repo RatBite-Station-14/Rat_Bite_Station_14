@@ -12,9 +12,9 @@ namespace Content.Client.Store.Ui;
 // goob edit - fuck newstore
 // do not touch unless you want to shoot yourself in the leg
 [UsedImplicitly]
-public sealed class StoreBoundUserInterface : BoundUserInterface
+public sealed partial class StoreBoundUserInterface : BoundUserInterface
 {
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
 
     [ViewVariables]
     private StoreMenu? _menu;

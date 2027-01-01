@@ -5,10 +5,10 @@ namespace Content.Shared._BRatbite.TrackingHud.MarkerMonitor;
 
 public abstract partial class SharedMarkerMonitorSystem : EntitySystem
 {
-    [Dependency] private readonly SharedTrackingTargetSystem _trackingTargetSystem = default!;
-    [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private SharedTrackingTargetSystem _trackingTargetSystem = default!;
+    [Dependency] private SharedTransformSystem _transformSystem = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public override void Initialize()
     {

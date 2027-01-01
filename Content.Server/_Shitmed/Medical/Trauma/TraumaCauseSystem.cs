@@ -10,12 +10,12 @@ using Robust.Shared.Random;
 
 namespace Content.Server._Shitmed.Medical.Trauma;
 
-public sealed class TraumaCauseSystem : EntitySystem
+public sealed partial class TraumaCauseSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _prototype = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly TraumaSystem _trauma = default!;
-    [Dependency] private readonly SharedBodySystem _body = default!;
+    [Dependency] private IPrototypeManager _prototype = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private TraumaSystem _trauma = default!;
+    [Dependency] private SharedBodySystem _body = default!;
 
     private static readonly FixedPoint2 CausedTraumaSeverity = 12;
 

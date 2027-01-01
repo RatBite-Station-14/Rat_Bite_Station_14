@@ -16,7 +16,7 @@ using Content.Shared.Standing;
 
 namespace Content.Server._Mono.Traits.Physical;
 
-public sealed class BionicLegsSystem : EntitySystem
+public sealed partial class BionicLegsSystem : EntitySystem
 {
     private const string LeftLegSlot = "left leg";
     private const string RightLegSlot = "right leg";
@@ -28,10 +28,10 @@ public sealed class BionicLegsSystem : EntitySystem
     private static readonly EntProtoId LeftFootCybernetic = "LeftFootCybernetic";
     private static readonly EntProtoId RightFootCybernetic = "RightFootCybernetic";
 
-    [Dependency] private readonly SharedBodySystem _bodySystem = default!;
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
-    [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
-    [Dependency] private readonly StandingStateSystem _standing = default!;
+    [Dependency] private SharedBodySystem _bodySystem = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
+    [Dependency] private SharedContainerSystem _containerSystem = default!;
+    [Dependency] private StandingStateSystem _standing = default!;
 
     public override void Initialize()
     {

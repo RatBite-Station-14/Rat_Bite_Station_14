@@ -17,16 +17,16 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Traits.Assorted;
 
-public sealed class KleptomaniaSystem : EntitySystem
+public sealed partial class KleptomaniaSystem : EntitySystem
 {
-    [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
-    [Dependency] private readonly SharedHandsSystem _hands = default!;
-    [Dependency] private readonly EntityLookupSystem _lookup = default!;
-    [Dependency] private readonly InventorySystem _inventory = default!;
-    [Dependency] private readonly MobStateSystem _mobState = default!;
-    [Dependency] private readonly SharedInteractionSystem _interaction = default!;
-    [Dependency] private readonly SharedStrippableSystem _strippable = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private ActionBlockerSystem _actionBlocker = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
+    [Dependency] private EntityLookupSystem _lookup = default!;
+    [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private MobStateSystem _mobState = default!;
+    [Dependency] private SharedInteractionSystem _interaction = default!;
+    [Dependency] private SharedStrippableSystem _strippable = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
     private static readonly SlotFlags NormalSlots =
         SlotFlags.HEAD | SlotFlags.EYES | SlotFlags.MASK | SlotFlags.NECK | SlotFlags.GLOVES;

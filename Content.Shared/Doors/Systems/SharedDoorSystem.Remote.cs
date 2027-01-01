@@ -10,7 +10,7 @@ namespace Content.Shared.Doors.Systems;
 
 public abstract partial class SharedDoorSystem
 {
-    [Dependency] private readonly SharedElectrocutionSystem _electrify = default!;
+    [Dependency] private SharedElectrocutionSystem _electrify = default!;
 
     private void InitDoorRemotes()
     {

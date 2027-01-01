@@ -13,9 +13,9 @@ namespace Content.Shared.Silicons.StationAi;
 // Handles airlock radial
 public abstract partial class SharedStationAiSystem
 {
-    [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
-    [Dependency] private readonly EmergencyAccessSystem _emergencyAccessSystem = default!;
-    [Dependency] private readonly SharedBoltableMachineSystem _boltableMachineSystem = default!;
+    [Dependency] private ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private EmergencyAccessSystem _emergencyAccessSystem = default!;
+    [Dependency] private SharedBoltableMachineSystem _boltableMachineSystem = default!;
 
     private void InitializeAirlock()
     {

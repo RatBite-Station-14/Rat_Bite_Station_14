@@ -14,13 +14,13 @@ using Robust.Shared.Player;
 namespace Content.Server._BRatbite.PermaBrig.Commands
 {
     [AnyCommand]
-    public sealed class PermaSentenceCommand : IConsoleCommand
+    public sealed partial class PermaSentenceCommand : IConsoleCommand
     {
-        [Dependency] private readonly PermaBrigManager _permaBrigManager = default!;
-        [Dependency] private readonly IChatManager _chatManager = default!;
-        [Dependency] private readonly IAdminManager _adminManager = default!;
-        [Dependency] private readonly PlayTimeTrackingManager _tracking = default!;
-        [Dependency] private readonly IEntitySystemManager _systems = default!;
+        [Dependency] private PermaBrigManager _permaBrigManager = default!;
+        [Dependency] private IChatManager _chatManager = default!;
+        [Dependency] private IAdminManager _adminManager = default!;
+        [Dependency] private PlayTimeTrackingManager _tracking = default!;
+        [Dependency] private IEntitySystemManager _systems = default!;
         public string Command => "perma:sentence";
         public string Description => "check your/another players Brig Sentence";
 
@@ -118,11 +118,11 @@ namespace Content.Server._BRatbite.PermaBrig.Commands
     }
 
     [AdminCommand(AdminFlags.Ban)]
-    public sealed class PermaSentenceAddCommand : IConsoleCommand
+    public sealed partial class PermaSentenceAddCommand : IConsoleCommand
     {
-        [Dependency] private readonly PermaBrigManager _permaBrigManager = default!;
-        [Dependency] private readonly IChatManager _chatManager = default!;
-        [Dependency] private readonly IEntitySystemManager _systems = default!;
+        [Dependency] private PermaBrigManager _permaBrigManager = default!;
+        [Dependency] private IChatManager _chatManager = default!;
+        [Dependency] private IEntitySystemManager _systems = default!;
 
 
         public string Command => "perma:brig";
@@ -180,11 +180,11 @@ namespace Content.Server._BRatbite.PermaBrig.Commands
     }
 
     [AdminCommand(AdminFlags.Ban)]
-    public sealed class PermaSentenceRemoveCommand : IConsoleCommand
+    public sealed partial class PermaSentenceRemoveCommand : IConsoleCommand
     {
-        [Dependency] private readonly PermaBrigManager _permaBrigManager = default!;
-        [Dependency] private readonly IChatManager _chatManager = default!;
-        [Dependency] private readonly IEntitySystemManager _systems = default!;
+        [Dependency] private PermaBrigManager _permaBrigManager = default!;
+        [Dependency] private IChatManager _chatManager = default!;
+        [Dependency] private IEntitySystemManager _systems = default!;
         public string Command => "perma:pardon";
         public string Description => "Remove time from player's brig sentence";
 
@@ -241,11 +241,11 @@ namespace Content.Server._BRatbite.PermaBrig.Commands
     }
 
     [AdminCommand(AdminFlags.Ban)]
-    public sealed class PermaSentenceSetCommand : IConsoleCommand
+    public sealed partial class PermaSentenceSetCommand : IConsoleCommand
     {
-        [Dependency] private readonly PermaBrigManager _permaBrigManager = default!;
-        [Dependency] private readonly IChatManager _chatManager = default!;
-        [Dependency] private readonly IEntitySystemManager _systems = default!;
+        [Dependency] private PermaBrigManager _permaBrigManager = default!;
+        [Dependency] private IChatManager _chatManager = default!;
+        [Dependency] private IEntitySystemManager _systems = default!;
 
         public string Command => "perma:set";
         public string Description => "Set the time player is serving in brig";
@@ -303,12 +303,12 @@ namespace Content.Server._BRatbite.PermaBrig.Commands
     }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class PermaSentenceInpatientCommand : IConsoleCommand
+public sealed partial class PermaSentenceInpatientCommand : IConsoleCommand
 {
-    [Dependency] private readonly PermaBrigManager _permaBrigManager = default!;
-    [Dependency] private readonly IChatManager _chatManager = default!;
+        [Dependency] private PermaBrigManager _permaBrigManager = default!;
+        [Dependency] private IChatManager _chatManager = default!;
 
-    public string Command => "perma:inpatient";
+        public string Command => "perma:inpatient";
     public string Description => "Set whether a player spawns as an inpatient prisoner (cuffed high security)";
 
     public string Help => "Usage: perma:inpatient <player> <bool>"
@@ -390,11 +390,11 @@ public sealed class PermaSentenceInpatientCommand : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class PermaQueueCommand : IConsoleCommand
+public sealed partial class PermaQueueCommand : IConsoleCommand
 {
-    [Dependency] private readonly IEntitySystemManager _systems = default!;
+        [Dependency] private IEntitySystemManager _systems = default!;
 
-    public string Command => "perma:queue";
+        public string Command => "perma:queue";
     public string Description => "Print the current in-round perma prisoner queue order.";
     public string Help => "Usage: perma:queue";
 

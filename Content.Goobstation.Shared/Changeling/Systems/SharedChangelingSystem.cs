@@ -25,9 +25,9 @@ using Robust.Shared.Timing;
 
 namespace Content.Goobstation.Shared.Changeling.Systems;
 
-public abstract class SharedChangelingSystem : EntitySystem
+public abstract partial class SharedChangelingSystem : EntitySystem
 {
-    [Dependency] protected readonly SharedBodySystem Body = default!;
+    [Dependency] protected SharedBodySystem Body = default!;
 
     public override void Initialize()
     {
@@ -50,13 +50,13 @@ public abstract class SharedChangelingSystem : EntitySystem
 
     protected virtual void UpdateFlashImmunity(EntityUid uid, bool active) { }
 
-    [Dependency] private readonly SharedStunSystem _stun = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] private readonly DamageableSystem _damageable = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
-    [Dependency] private readonly INetManager _net = default!;
+    [Dependency] private SharedStunSystem _stun = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private DamageableSystem _damageable = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private IConfigurationManager _cfg = default!;
+    [Dependency] private INetManager _net = default!;
 
     // If you add more clumsy interactions add them in this section!
     #region Clumsy interaction events

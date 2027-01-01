@@ -6,7 +6,7 @@ namespace Content.Shared._BRatbite.TrackingHud;
 
 public abstract partial class SharedTrackingTargetSystem : EntitySystem
 {
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
     private int _counter = 0;
     private Dictionary<string, TrackingTarget> _activeTargets = new();
 

@@ -6,9 +6,9 @@ using Content.Shared.GameTicking;
 
 namespace Content.Shared.Clock;
 
-public abstract class SharedClockSystem : EntitySystem
+public abstract partial class SharedClockSystem : EntitySystem
 {
-    [Dependency] private readonly SharedGameTicker _ticker = default!;
+    [Dependency] private SharedGameTicker _ticker = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

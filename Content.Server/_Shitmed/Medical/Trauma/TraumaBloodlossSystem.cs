@@ -7,10 +7,10 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Shitmed.Medical.Trauma;
 
-public sealed class TraumaBloodlossSystem : EntitySystem
+public sealed partial class TraumaBloodlossSystem : EntitySystem
 {
-    [Dependency] private readonly BloodstreamSystem _blood = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private BloodstreamSystem _blood = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     private static readonly TimeSpan UpdateInterval = TimeSpan.FromSeconds(1);
     private TimeSpan _nextUpdate;

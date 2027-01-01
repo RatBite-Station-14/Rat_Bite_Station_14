@@ -12,11 +12,11 @@ namespace Content.Client._BRatbite.TrackingHud;
 
 public sealed partial class TrackingTargetOverlay : Overlay
 {
-    [Dependency] private readonly IPlayerManager _playerManager = default!;
-    [Dependency] private readonly IEntityManager _entity = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly IEyeManager _eyeManager = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPlayerManager _playerManager = default!;
+    [Dependency] private IEntityManager _entity = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private IEyeManager _eyeManager = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
     public override OverlaySpace Space => OverlaySpace.WorldSpace;
     private readonly ShaderInstance _baseShader;
     private readonly Dictionary<Color, ShaderInstance> _shaders = new ();

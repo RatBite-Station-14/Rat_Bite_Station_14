@@ -11,10 +11,10 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._Shitcode.Heretic.UI;
 
-public sealed class CarvingKnifeMenu : RadialMenu
+public sealed partial class CarvingKnifeMenu : RadialMenu
 {
-    [Dependency] private readonly EntityManager _ent = default!;
-    [Dependency] private readonly IPrototypeManager _prot = default!;
+    [Dependency] private EntityManager _ent = default!;
+    [Dependency] private IPrototypeManager _prot = default!;
 
     private SpriteSystem _sprites;
 

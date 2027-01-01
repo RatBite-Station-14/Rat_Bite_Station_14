@@ -194518,7 +194518,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: 35.5,-41.5
       parent: 2
-    - type: Timer
   - uid: 26620
     components:
     - type: Transform
@@ -194732,7 +194731,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 26650
     components:
     - type: Transform
@@ -195347,7 +195345,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 26735
     components:
     - type: Transform
@@ -195843,7 +195840,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 26802
     components:
     - type: Transform
@@ -196404,7 +196400,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 26878
     components:
     - type: Transform
@@ -197277,7 +197272,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 27002
     components:
     - type: Transform
@@ -197932,7 +197926,6 @@ entities:
       parent: 2
     - type: ApcPowerReceiver
       powerLoad: 0
-    - type: Timer
   - uid: 27089
     components:
     - type: Transform

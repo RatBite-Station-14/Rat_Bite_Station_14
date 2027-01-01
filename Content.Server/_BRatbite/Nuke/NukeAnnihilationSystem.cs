@@ -16,14 +16,13 @@ namespace Content.Server._BRatbite.Nuke;
 /// Handles <see cref="NukeAnnihilationComponent"/>, an expanding bubble spawned when a nuke detonates that
 /// instantly deletes everything caught inside its (growing) radius, ahead of the normal explosion.
 /// </summary>
-public sealed class NukeAnnihilationSystem : EntitySystem
+public sealed partial class NukeAnnihilationSystem : EntitySystem
 {
-    [Dependency] private readonly IAdminLogManager _adminLogger = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly IMapManager _mapMan = default!;
-    [Dependency] private readonly EntityLookupSystem _lookup = default!;
-    [Dependency] private readonly SharedMapSystem _mapSystem = default!;
-    [Dependency] private readonly SharedTransformSystem _xform = default!;
+    [Dependency] private IAdminLogManager _adminLogger = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private EntityLookupSystem _lookup = default!;
+    [Dependency] private SharedMapSystem _mapSystem = default!;
+    [Dependency] private SharedTransformSystem _xform = default!;
 
     private const float BubbleMaxRadius = 20f;
     private const float BubbleExpansionRate = 6f;
@@ -48,10 +47,7 @@ public sealed class NukeAnnihilationSystem : EntitySystem
 
     private void OnNukeExploded(NukeExplodedEvent ev)
     {
-        if (!TryComp<TransformComponent>(ev.Nuke, out var xform))
-            return;
-
-        SpawnBubble(_xform.GetMapCoordinates(ev.Nuke, xform), BubbleMaxRadius, BubbleExpansionRate);
+        SpawnBubble(_xform.GetMapCoordinates(ev.Nuke), BubbleMaxRadius, BubbleExpansionRate);
     }
 
     /// <summary>
@@ -118,7 +114,7 @@ public sealed class NukeAnnihilationSystem : EntitySystem
     {
         var box = Box2.CenteredAround(mapPos.Position, new Vector2(radius * 2, radius * 2));
         var grids = new List<Entity<MapGridComponent>>();
-        _mapMan.FindGridsIntersecting(mapPos.MapId, box, ref grids);
+        _mapSystem.FindGridsIntersecting(mapPos.MapId, box, ref grids);
 
         var circle = new Circle(mapPos.Position, radius);
         foreach (var grid in grids)
@@ -130,7 +126,7 @@ public sealed class NukeAnnihilationSystem : EntitySystem
                     continue;
 
                 var blocked = false;
-                foreach (var anchored in grid.Comp.GetAnchoredEntities(tile.GridIndices))
+                foreach (var anchored in _mapSystem.GetAnchoredEntities(grid, tile.GridIndices))
                 {
                     if (IsImmune(anchored, bubble))
                     {

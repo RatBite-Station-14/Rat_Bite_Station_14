@@ -11,10 +11,10 @@ using Content.Shared.Temperature.Components;
 
 namespace Content.Shared._Goobstation.Heretic.Systems;
 
-public abstract class SharedVoidCurseSystem : EntitySystem
+public abstract partial class SharedVoidCurseSystem : EntitySystem
 {
-    [Dependency] private readonly MovementSpeedModifierSystem _modifier = default!;
-    [Dependency] private readonly SharedHereticSystem _heretic = default!;
+    [Dependency] private MovementSpeedModifierSystem _modifier = default!;
+    [Dependency] private SharedHereticSystem _heretic = default!;
 
     public override void Initialize()
     {

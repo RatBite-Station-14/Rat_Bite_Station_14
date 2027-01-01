@@ -7,11 +7,11 @@ using Robust.Shared.Console;
 namespace Content.Server._BRatbite.Cybercredits;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class CybercreditsCommand : LocalizedEntityCommands
+public sealed partial class CybercreditsCommand : LocalizedEntityCommands
 {
-    [Dependency] private readonly IPlayerLocator _playerLocator = default!;
-    [Dependency] private readonly IPlayerManager _players = default!;
-    [Dependency] private readonly CybercreditSystem _cybercredits = default!;
+    [Dependency] private IPlayerLocator _playerLocator = default!;
+    [Dependency] private IPlayerManager _players = default!;
+    [Dependency] private CybercreditSystem _cybercredits = default!;
 
     public override string Command => "cybercredits";
 

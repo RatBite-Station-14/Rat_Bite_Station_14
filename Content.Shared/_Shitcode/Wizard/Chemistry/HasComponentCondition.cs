@@ -10,8 +10,8 @@ namespace Content.Shared._Shitcode.Wizard.Chemistry;
 
 public sealed partial class HasComponentConditionSystem : EntityConditionSystem<MetaDataComponent, HasComponentCondition>
 {
-    [Dependency] private readonly SharedMindSystem _mind = default!;
-    [Dependency] private readonly EntityManager _ent = default!;
+    [Dependency] private SharedMindSystem _mind = default!;
+    [Dependency] private EntityManager _ent = default!;
 
     protected override void Condition(Entity<MetaDataComponent> ent, ref EntityConditionEvent<HasComponentCondition> args)
     {

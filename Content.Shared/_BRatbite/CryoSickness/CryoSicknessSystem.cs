@@ -13,18 +13,18 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._BRatbite.CryoSickness;
 
-public abstract class SharedCryoSicknessSystem : EntitySystem
+public abstract partial class SharedCryoSicknessSystem : EntitySystem
 {
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] private readonly TagSystem _tagSystem = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private TagSystem _tagSystem = default!;
 
     // Tag to mark entities who have had cryo sickness at some point.
     // Entities with this tag cannot be attacked by people who are
     // pacified by cryosickness.
     private readonly ProtoId<TagPrototype> _cryoSicknessTag = "CryoSickness";
-    [Dependency] private readonly ISharedAdminLogManager _adminLog = default!; // Ratbite: add logs when drawing implants
+    [Dependency] private ISharedAdminLogManager _adminLog = default!; // Ratbite: add logs when drawing implants
     public override void Initialize()
     {
         base.Initialize();

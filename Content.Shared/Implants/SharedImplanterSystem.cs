@@ -28,20 +28,20 @@ using Content.Shared.Database;
 
 namespace Content.Shared.Implants;
 
-public abstract class SharedImplanterSystem : EntitySystem
+public abstract partial class SharedImplanterSystem : EntitySystem
 {
-    [Dependency] private readonly SharedContainerSystem _container = default!;
-    [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;
-    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
-    [Dependency] private readonly DamageableSystem _damageableSystem = default!;
-    [Dependency] private readonly SharedUserInterfaceSystem _uiSystem = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
-    [Dependency] private readonly INetManager _netMan = default!; // Goobstation - Labeled implants
-    [Dependency] private readonly LabelSystem _label = default!; // Goobstation - Labeled implants
-    [Dependency] private readonly ISharedAdminLogManager _adminLog = default!; // Ratbite: add logs when drawing implants
-    [Dependency] private readonly SharedSolutionContainerSystem _solution = default!; // Funky
+    [Dependency] private SharedContainerSystem _container = default!;
+    [Dependency] private ItemSlotsSystem _itemSlots = default!;
+    [Dependency] private SharedAppearanceSystem _appearance = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private EntityWhitelistSystem _whitelistSystem = default!;
+    [Dependency] private DamageableSystem _damageableSystem = default!;
+    [Dependency] private SharedUserInterfaceSystem _uiSystem = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
+    [Dependency] private INetManager _netMan = default!; // Goobstation - Labeled implants
+    [Dependency] private LabelSystem _label = default!; // Goobstation - Labeled implants
+    [Dependency] private ISharedAdminLogManager _adminLog = default!; // Ratbite: add logs when drawing implants
+    [Dependency] private SharedSolutionContainerSystem _solution = default!; // Funky
 
     public override void Initialize()
     {
@@ -379,7 +379,7 @@ public abstract class SharedImplanterSystem : EntitySystem
 
         Dirty(uid, component);
     }
-    
+
     // Funky edit - For reagent implanters
     private void TransferImplantSolution(EntityUid implanter, EntityUid implant)
     {

@@ -16,13 +16,13 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Chemistry.Visualizers;
 
-public sealed class SolutionContainerVisualsSystem : VisualizerSystem<SolutionContainerVisualsComponent>
+public sealed partial class SolutionContainerVisualsSystem : VisualizerSystem<SolutionContainerVisualsComponent>
 {
-    [Dependency] private readonly IPrototypeManager _prototype = default!;
-    [Dependency] private readonly ItemSystem _itemSystem = default!;
-    [Dependency] private readonly SpriteSystem _sprite = default!;
-    [Dependency] private readonly AppearanceSystem _appearance = default!; // Goobstation
-    [Dependency] private readonly SharedSolutionContainerSystem _solutionContainers = default!; // Goobstation
+    [Dependency] private IPrototypeManager _prototype = default!;
+    [Dependency] private ItemSystem _itemSystem = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
+    [Dependency] private AppearanceSystem _appearance = default!; // Goobstation
+    [Dependency] private SharedSolutionContainerSystem _solutionContainers = default!; // Goobstation
 
     public override void Initialize()
     {
@@ -183,7 +183,7 @@ public sealed class SolutionContainerVisualsSystem : VisualizerSystem<SolutionCo
         if (itemSlotsComponent == null) return false;
 
         var slot = itemSlotsComponent.Slots[insertedItemSlotID];
-        var insertedUid = slot.Item;  //Uid of item (beaker for example) inserted into machine 
+        var insertedUid = slot.Item;  //Uid of item (beaker for example) inserted into machine
 
         if (insertedUid == null ||
             // Ratbite edit: No need to assume that it's a beaker

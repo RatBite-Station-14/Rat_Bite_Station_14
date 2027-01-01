@@ -9,23 +9,23 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.UserInterface.Systems.Chat.Widgets;
 
-public sealed class ResizableChatBox : ChatBox
+public sealed partial class ResizableChatBox : ChatBox
 {
         public ResizableChatBox()
         {
             IoCManager.InjectDependencies(this);
         }
-// TODO: Revisit the resizing stuff after https://github.com/space-wizards/RobustToolbox/issues/1392 is done,
-        // Probably not "supposed" to inject IClyde, but I give up.
-        // I can't find any other way to allow this control to properly resize when the
-        // window is resized. Resized() isn't reliably called when resizing the window,
-        // and layoutcontainer anchor / margin don't seem to adjust how we need
-        // them to when the window is resized. We need it to be able to resize
-        // within some bounds so that it doesn't overlap other UI elements, while still
-        // being freely resizable within those bounds.
-        [Dependency] private readonly IClyde _clyde = default!;
+    // TODO: Revisit the resizing stuff after https://github.com/space-wizards/RobustToolbox/issues/1392 is done,
+    // Probably not "supposed" to inject IClyde, but I give up.
+    // I can't find any other way to allow this control to properly resize when the
+    // window is resized. Resized() isn't reliably called when resizing the window,
+    // and layoutcontainer anchor / margin don't seem to adjust how we need
+    // them to when the window is resized. We need it to be able to resize
+    // within some bounds so that it doesn't overlap other UI elements, while still
+    // being freely resizable within those bounds.
+    [Dependency] private IClyde _clyde = default!;
 
-        private const int DragMarginSize = 7;
+    private const int DragMarginSize = 7;
         private const int MinDistanceFromBottom = 255;
         private const int MinLeft = 500;
         private DragMode _currentDrag = DragMode.None;

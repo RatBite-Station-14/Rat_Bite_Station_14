@@ -11,14 +11,14 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._Goobstation.Wizard.TeslaBlast;
 
-public abstract class SharedTeslaBlastSystem : EntitySystem
+public abstract partial class SharedTeslaBlastSystem : EntitySystem
 {
-    [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] private readonly INetManager _net = default!;
+    [Dependency] private SharedDoAfterSystem _doAfter = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private INetManager _net = default!;
 
     public override void Initialize()
     {
@@ -136,31 +136,43 @@ public abstract class SharedTeslaBlastSystem : EntitySystem
 }
 
 [Serializable, NetSerializable]
-public sealed partial class TeslaBlastDoAfterEvent(
-    TimeSpan delay,
-    float range,
-    int boltCount,
-    int arcDepth,
-    Vector2 damage,
-    Vector2 stunTime,
-    string lightningPrototype,
-    NetEntity action) : DoAfterEvent
+public sealed partial class TeslaBlastDoAfterEvent : DoAfterEvent
 {
-    public TimeSpan Delay = delay;
+    public TimeSpan Delay;
 
-    public float Range = range;
+    public float Range;
 
-    public int BoltCount = boltCount;
+    public int BoltCount;
 
-    public int ArcDepth = arcDepth;
+    public int ArcDepth;
 
-    public Vector2 MinMaxDamage = damage;
+    public Vector2 MinMaxDamage;
 
-    public Vector2 MinMaxStunTime = stunTime;
+    public Vector2 MinMaxStunTime;
 
-    public string LightningPrototype = lightningPrototype;
+    public string LightningPrototype;
 
-    public NetEntity Action = action;
+    public NetEntity Action;
+
+    public TeslaBlastDoAfterEvent(
+        TimeSpan delay,
+        float range,
+        int boltCount,
+        int arcDepth,
+        Vector2 damage,
+        Vector2 stunTime,
+        string lightningPrototype,
+        NetEntity action)
+    {
+        Delay = delay;
+        Range = range;
+        BoltCount = boltCount;
+        ArcDepth = arcDepth;
+        MinMaxDamage = damage;
+        MinMaxStunTime = stunTime;
+        LightningPrototype = lightningPrototype;
+        Action = action;
+    }
 
     public TeslaBlastDoAfterEvent() : this(TimeSpan.FromSeconds(10),
         7f,

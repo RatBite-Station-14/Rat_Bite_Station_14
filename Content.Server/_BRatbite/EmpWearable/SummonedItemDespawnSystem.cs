@@ -8,9 +8,9 @@ namespace Content.Server._BRatbite.EmpWearable;
 /// This handles despawning a summoned item after it has been used.
 /// Also manages starting the action cooldown after item usage.
 /// </summary>
-public sealed class SummonedItemDespawnSystem : EntitySystem
+public sealed partial class SummonedItemDespawnSystem : EntitySystem
 {
-    [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
+    [Dependency] private SharedActionsSystem _actionsSystem = default!;
     /// <inheritdoc/>
     public override void Initialize()
     {

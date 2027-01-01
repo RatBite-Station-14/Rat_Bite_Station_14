@@ -15,8 +15,8 @@ namespace Content.Client._BRatbite.TrackingHud.MarkerMonitor;
 [GenerateTypedNameReferences]
 public sealed partial class MarkerMonitorWindow : FancyWindow
 {
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
     private readonly SpriteSystem _spriteSystem;
     private readonly SharedTransformSystem _transformSystem;
     private EntityUid? _mapUid;

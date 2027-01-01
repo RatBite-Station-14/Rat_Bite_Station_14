@@ -30,11 +30,11 @@ public sealed partial class SuppressPain : EntityEffectBase<SuppressPain>
         => Loc.GetString("reagent-effect-guidebook-suppress-pain");
 }
 
-public sealed class SuppressPainEffectSystem : EntityEffectSystem<BodyComponent, SuppressPain>
+public sealed partial class SuppressPainEffectSystem : EntityEffectSystem<BodyComponent, SuppressPain>
 {
-    [Dependency] private readonly ConsciousnessSystem _consciousness = default!;
-    [Dependency] private readonly PainSystem _pain = default!;
-    [Dependency] private readonly SharedBodySystem _body = default!;
+    [Dependency] private ConsciousnessSystem _consciousness = default!;
+    [Dependency] private PainSystem _pain = default!;
+    [Dependency] private SharedBodySystem _body = default!;
 
     protected override void Effect(Entity<BodyComponent> ent, ref EntityEffectEvent<SuppressPain> args)
     {

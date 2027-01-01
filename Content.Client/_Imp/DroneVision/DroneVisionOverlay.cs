@@ -12,10 +12,10 @@ using Robust.Shared.Map;
 
 namespace Content.Client._Imp.DroneVision;
 
-public sealed class DroneVisionOverlay : Overlay
+public sealed partial class DroneVisionOverlay : Overlay
 {
-    [Dependency] private readonly IEntityManager _entity = default!;
-    [Dependency] private readonly IPlayerManager _player = default!;
+    [Dependency] private IEntityManager _entity = default!;
+    [Dependency] private IPlayerManager _player = default!;
 
     private readonly TransformSystem _transform;
     private readonly StealthSystem _stealth;

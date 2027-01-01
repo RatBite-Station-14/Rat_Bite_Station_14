@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._BRatbite.GameTicking.Rules;
 
-public sealed class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
+public sealed partial class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
 {
     private sealed record MidroundOption(
         string Rule,
@@ -26,12 +26,12 @@ public sealed class SusRatThreatSystem : GameRuleSystem<SusRatThreatComponent>
         bool ChaplainNeeded = false,
         bool PreserveTeamSize = false);
 
-    [Dependency] private readonly AntagSelectionSystem _antag = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly JobSystem _jobs = default!;
-    [Dependency] private readonly MindSystem _mind = default!;
-    [Dependency] private readonly IPlayerManager _players = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private AntagSelectionSystem _antag = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private JobSystem _jobs = default!;
+    [Dependency] private MindSystem _mind = default!;
+    [Dependency] private IPlayerManager _players = default!;
+    [Dependency] private IRobustRandom _random = default!;
 
     private static readonly MidroundOption[] MidroundOptions =
     [

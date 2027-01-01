@@ -10,8 +10,8 @@ namespace Content.Client._BRatbite.Cybercredits.UI;
 [GenerateTypedNameReferences]
 public sealed partial class CybercreditTerminalWindow : FancyWindow
 {
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private IConfigurationManager _cfg = default!;
 
     private readonly CybercreditSystem _cybercredits;
 

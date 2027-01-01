@@ -86,34 +86,34 @@ using Content.Shared.Power.Components;
 
 namespace Content.Server._Goobstation.Wizard.Systems; //todo refactor wiz
 
-public sealed class SpellsSystem : SharedSpellsSystem
+public sealed partial class SpellsSystem : SharedSpellsSystem
 {
-    [Dependency] private readonly IChatManager _chatManager = default!;
-    [Dependency] private readonly EmpSystem _emp = default!;
-    [Dependency] private readonly SmokeSystem _smoke = default!;
-    [Dependency] private readonly SpreaderSystem _spreader = default!;
-    [Dependency] private readonly GravityWellSystem _gravityWell = default!;
-    [Dependency] private readonly ExplosionSystem _explosion = default!;
-    [Dependency] private readonly ChatSystem _chat = default!;
-    [Dependency] private readonly ServerInventorySystem _inventory = default!;
-    [Dependency] private readonly AntagSelectionSystem _antag = default!;
-    [Dependency] private readonly PolymorphSystem _polymorph = default!;
-    [Dependency] private readonly GunSystem _gun = default!;
-    [Dependency] private readonly BloodstreamSystem _bloodstream = default!;
-    [Dependency] private readonly IdentitySystem _identity = default!;
-    [Dependency] private readonly BatterySystem _battery = default!;
-    [Dependency] private readonly SharedRandomTeleportSystem _teleport = default!;
-    [Dependency] private readonly NpcFactionSystem _faction = default!;
-    [Dependency] private readonly IPlayerManager _player = default!;
-    [Dependency] private readonly TurfSystem _turf = default!;
-    [Dependency] private readonly SharedItemSystem _item = default!;
-    [Dependency] private readonly TileFrictionController _tileFriction = default!;
-    [Dependency] private readonly MobStateSystem _mobState = default!;
-    [Dependency] private readonly WoundSystem _wounds = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] private readonly PuddleSystem _puddle = default!;
-    [Dependency] private readonly SharedSolutionContainerSystem _solutionContainer = default!;
-    [Dependency] private readonly DivineInterventionSystem _divineIntervention = default!;
+    [Dependency] private IChatManager _chatManager = default!;
+    [Dependency] private EmpSystem _emp = default!;
+    [Dependency] private SmokeSystem _smoke = default!;
+    [Dependency] private SpreaderSystem _spreader = default!;
+    [Dependency] private GravityWellSystem _gravityWell = default!;
+    [Dependency] private ExplosionSystem _explosion = default!;
+    [Dependency] private ChatSystem _chat = default!;
+    [Dependency] private ServerInventorySystem _inventory = default!;
+    [Dependency] private AntagSelectionSystem _antag = default!;
+    [Dependency] private PolymorphSystem _polymorph = default!;
+    [Dependency] private GunSystem _gun = default!;
+    [Dependency] private BloodstreamSystem _bloodstream = default!;
+    [Dependency] private IdentitySystem _identity = default!;
+    [Dependency] private BatterySystem _battery = default!;
+    [Dependency] private SharedRandomTeleportSystem _teleport = default!;
+    [Dependency] private NpcFactionSystem _faction = default!;
+    [Dependency] private IPlayerManager _player = default!;
+    [Dependency] private TurfSystem _turf = default!;
+    [Dependency] private SharedItemSystem _item = default!;
+    [Dependency] private TileFrictionController _tileFriction = default!;
+    [Dependency] private MobStateSystem _mobState = default!;
+    [Dependency] private WoundSystem _wounds = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private PuddleSystem _puddle = default!;
+    [Dependency] private SharedSolutionContainerSystem _solutionContainer = default!;
+    [Dependency] private DivineInterventionSystem _divineIntervention = default!;
 
     public override void Initialize()
     {
@@ -208,7 +208,7 @@ public sealed class SpellsSystem : SharedSpellsSystem
         var xform = Transform(ev.Performer);
         var mapCoords = TransformSystem.GetMapCoordinates(ev.Performer, xform);
 
-        if (!MapManager.TryFindGridAt(mapCoords, out var gridUid, out var grid) ||
+        if (!Map.TryFindGridAt(mapCoords, out var gridUid, out var grid) ||
             !Map.TryGetTileRef(gridUid, grid, xform.Coordinates, out var tileRef) ||
             tileRef.Tile.IsEmpty)
             return;

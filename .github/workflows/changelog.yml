@@ -19,7 +19,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout Master
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.BOT_TOKEN }}
           ref: "${{ vars.CHANGELOG_BRANCH }}"
@@ -31,9 +31,9 @@ jobs:
         shell: bash
 
       - name: Setup Node
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
-          node-version: 18.x
+          node-version: 24.x
 
       - name: Install Dependencies
         run: |
@@ -42,17 +42,29 @@ jobs:
         shell: bash
         continue-on-error: true
 
-      - name: Generate Changelog
+      - name: Generate and Commit Changelog
         run: |
-          cd "Tools/changelog"
-          node changelog.js
-        shell: bash
-        continue-on-error: true
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            git fetch origin "${{ vars.CHANGELOG_BRANCH }}"
+            git reset --hard "origin/${{ vars.CHANGELOG_BRANCH }}"
 
-      - name: Commit Changelog
-        run: |
-          git add *.yml
-          git commit -m "${{ vars.CHANGELOG_MESSAGE }} (#${{ env.PR_NUMBER }})"
-          git push
-        shell: bash
-        continue-on-error: true
+            (cd "Tools/changelog" && node changelog.js)
+
+            if git diff --quiet -- "$CHANGELOG_DIR"; then
+              echo "No changelog changes to commit"
+              exit 0
+            fi
+
+            git add "$CHANGELOG_DIR"
+            git commit -m "${{ vars.CHANGELOG_MESSAGE }} (#${{ env.PR_NUMBER }})"
+
+            if git push origin "HEAD:${{ vars.CHANGELOG_BRANCH }}"; then
+              exit 0
+            fi
+
+            echo "Push failed (attempt $attempt), retrying"
+            sleep $((RANDOM % 10 + attempt * 3))
+          done
+
+          echo "Failed to push changelog after 10 attempts"
+          exit 1

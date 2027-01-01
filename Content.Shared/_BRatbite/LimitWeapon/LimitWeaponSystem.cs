@@ -9,7 +9,7 @@ namespace Content.Shared._BRatbite.LimitWeapon;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed class LimitWeaponSystem : EntitySystem
+public sealed partial class LimitWeaponSystem : EntitySystem
 {
     [Dependency] private EntityWhitelistSystem _entityWhitelistSystem = default!;
     [Dependency] private SharedPopupSystem _popupSystem = default!;

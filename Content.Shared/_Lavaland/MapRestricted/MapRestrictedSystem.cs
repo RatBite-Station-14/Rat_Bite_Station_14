@@ -7,10 +7,10 @@ using Content.Shared.Whitelist;
 
 namespace Content.Shared._Lavaland.MapRestricted;
 
-public sealed class MapRestrictedSystem : EntitySystem
+public sealed partial class MapRestrictedSystem : EntitySystem
 {
-    [Dependency] private readonly EmagSystem _emag = default!;
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private EmagSystem _emag = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
 
     /// <inheritdoc/>
     public override void Initialize()

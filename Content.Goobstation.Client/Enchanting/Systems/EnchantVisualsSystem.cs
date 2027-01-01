@@ -14,9 +14,9 @@ namespace Content.Goobstation.Client.Enchanting.Systems;
 /// <summary>
 /// Gives enchanted items a cool shader
 /// </summary>
-public sealed class EnchantVisualsSystem : EntitySystem
+public sealed partial class EnchantVisualsSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public readonly ProtoId<ShaderPrototype> Shader = "Enchant";
 
@@ -24,14 +24,25 @@ public sealed class EnchantVisualsSystem : EntitySystem
     {
         base.Initialize();
 
+        SubscribeLocalEvent<EnchantedComponent, ComponentStartup>(OnStartup);
         SubscribeLocalEvent<EnchantedComponent, AfterAutoHandleStateEvent>(OnHandleState);
         SubscribeLocalEvent<EnchantedComponent, HeldVisualsUpdatedEvent>(OnHeldVisualsUpdated);
         SubscribeLocalEvent<EnchantedComponent, EquipmentVisualsUpdatedEvent>(OnEquipmentVisualsUpdated);
     }
 
+    private void OnStartup(Entity<EnchantedComponent> ent, ref ComponentStartup args)
+    {
+        ApplyShader(ent);
+    }
+
     private void OnHandleState(Entity<EnchantedComponent> ent, ref AfterAutoHandleStateEvent args)
     {
-        if (!TryComp<SpriteComponent>(ent, out var sprite))
+        ApplyShader(ent);
+    }
+
+    private void ApplyShader(EntityUid uid)
+    {
+        if (!TryComp<SpriteComponent>(uid, out var sprite) || !sprite.Initialized)
             return;
 
         sprite.PostShader = _proto.Index(Shader).InstanceUnique();

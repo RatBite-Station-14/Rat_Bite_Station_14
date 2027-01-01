@@ -6,8 +6,8 @@ namespace Content.Server._BRatbite.Tesla;
 
 public sealed partial class TeslaRandomSystem : EntitySystem
 {
-    [Dependency] private readonly ChasingWalkSystem _chasingWalkSystem = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
+    [Dependency] private ChasingWalkSystem _chasingWalkSystem = default!;
+    [Dependency] private IRobustRandom _random = default!;
     public override void Initialize()
     {
         base.Initialize();

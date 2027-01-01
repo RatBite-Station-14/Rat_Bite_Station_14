@@ -6,8 +6,8 @@ namespace Content.Server._BRatbite.Lathe;
 
 public sealed partial class LatheRadioAlertSystem : EntitySystem
 {
-    [Dependency] private readonly RadioSystem _radioSystem = default!;
-    [Dependency] private readonly SharedLatheSystem _latheSystem = default!;
+    [Dependency] private RadioSystem _radioSystem = default!;
+    [Dependency] private SharedLatheSystem _latheSystem = default!;
 
     public override void Initialize()
     {

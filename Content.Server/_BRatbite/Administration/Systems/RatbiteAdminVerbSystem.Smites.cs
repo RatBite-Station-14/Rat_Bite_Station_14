@@ -79,8 +79,8 @@ namespace Content.Server._BRatbite.Administration.Systems;
 
 public sealed partial class RatbiteAdminVerbSystem
 {
-    [Dependency] private readonly IAdminManager _adminManager = default!;
-    [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
+    [Dependency] private IAdminManager _adminManager = default!;
+    [Dependency] private SharedTransformSystem _transformSystem = default!;
 
     private void AddSmiteVerbs(GetVerbsEvent<Verb> args)
     {

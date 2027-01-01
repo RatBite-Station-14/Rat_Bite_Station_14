@@ -13,10 +13,10 @@ using Content.Server.Administration;
 namespace Content.Server._Shitmed.Medical.Trauma;
 
 [AdminCommand(AdminFlags.Debug)]
-public sealed class AddTraumaCommand : IConsoleCommand
+public sealed partial class AddTraumaCommand : IConsoleCommand
 {
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     public string Command => "addtrauma";
     public string Description => "Inflicts a trauma on a body, on a specific part type if given.";

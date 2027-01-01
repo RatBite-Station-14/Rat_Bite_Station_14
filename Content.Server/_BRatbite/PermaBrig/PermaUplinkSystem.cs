@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._BRatbite.PermaBrig;
 
-public sealed class PermaUplinkSystem : EntitySystem
+public sealed partial class PermaUplinkSystem : EntitySystem
 {
     private static readonly ProtoId<CurrencyPrototype> PermaPoint = "PermaPoint";
 
@@ -22,8 +22,8 @@ public sealed class PermaUplinkSystem : EntitySystem
         "PermaWearables",
     ];
 
-    [Dependency] private readonly SharedActionsSystem _actions = default!;
-    [Dependency] private readonly StoreSystem _store = default!;
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private StoreSystem _store = default!;
 
     public override void Initialize()
     {

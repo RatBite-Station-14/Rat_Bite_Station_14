@@ -10,44 +10,34 @@ jobs:
     if: github.event.pull_request.draft == false
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4.2.2
-    - name: Get changed text files
-      id: changed-files
-      uses: tj-actions/changed-files@v46.0.5
+    - uses: actions/checkout@v7
       with:
-        files: |
-          **.cs
-          **.yml
-          **.swsl
-          **.json
-          **.py
+        fetch-depth: 2
+
     - name: Check for trailing whitespace and EOF newline
-      env:
-        ALL_CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
       run: |
-        has_trailing_whitespace=0
-        has_missing_eof_newline=0
+        has_issues=0
+        file_list="$RUNNER_TEMP/changed-files"
 
-        for file in ${ALL_CHANGED_FILES}; do
-          echo "Checking $file"
+        # HEAD is the PR merge commit, so HEAD^1 is the base branch
+        git diff -z --name-only --diff-filter=ACMR HEAD^1 HEAD -- \
+          '*.cs' '*.yml' '*.swsl' '*.json' '*.py' > "$file_list"
 
-          # Check for trailing whitespace
+        while IFS= read -r -d '' file; do
+          [ -f "$file" ] || continue
+
           if grep -qP '[ \t]+$' "$file"; then
-            echo "::error file=$file::Trailing whitespace found"
-            has_trailing_whitespace=1
+            echo "::error file=$file::Trailing whitespace found in $file"
+            has_issues=1
           fi
 
-          # Check for missing EOF newline
-          if [ -f "$file" ] && [ -s "$file" ]; then
-            last_char=$(tail -c 1 "$file")
-            if [ "$last_char" != "" ] && [ "$last_char" != $'\n' ]; then
-              echo "::error file=$file::Missing newline at end of file"
-              has_missing_eof_newline=1
-            fi
+          if [ -s "$file" ] && [ -n "$(tail -c 1 "$file")" ]; then
+            echo "::error file=$file::Missing newline at end of file: $file"
+            has_issues=1
           fi
-        done
+        done < "$file_list"
 
-        if [ "$has_trailing_whitespace" -eq 1 ] || [ "$has_missing_eof_newline" -eq 1 ]; then
+        if [ "$has_issues" -eq 1 ]; then
           echo "Issues found: trailing whitespace or missing EOF newline."
           echo "We recommend using an IDE to prevent this from happening."
           exit 1

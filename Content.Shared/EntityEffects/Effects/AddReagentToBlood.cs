@@ -5,7 +5,6 @@ using Content.Shared.Body.Systems;
 using Content.Goobstation.Maths.FixedPoint;
 using Content.Shared.Body.Components;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.EntityEffects;
@@ -15,7 +14,7 @@ namespace Content.Shared.EntityEffects.Effects;
 
 public sealed partial class AddReagentToBloodSystem : EntityEffectSystem<BloodstreamComponent, AddReagentToBlood> // TODO Goobstation move this to goobmod
 {
-    [Dependency] private readonly SharedBloodstreamSystem _bloodstream = default!;
+    [Dependency] private SharedBloodstreamSystem _bloodstream = default!;
 
     protected override void Effect(Entity<BloodstreamComponent> entity, ref EntityEffectEvent<AddReagentToBlood> args)
     {
@@ -31,8 +30,8 @@ public sealed partial class AddReagentToBloodSystem : EntityEffectSystem<Bloodst
 
 public sealed partial class AddReagentToBlood : EntityEffectBase<AddReagentToBlood> // TODO Goobstation move this to goobmod
 {
-    [DataField(customTypeSerializer: typeof(PrototypeIdSerializer<ReagentPrototype>))]
-    public string? Reagent = null;
+    [DataField]
+    public ProtoId<ReagentPrototype>? Reagent = null;
 
     [DataField]
     public FixedPoint2 Amount = default!;

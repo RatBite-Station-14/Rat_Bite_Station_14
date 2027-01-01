@@ -9,8 +9,8 @@ namespace Content.Server._BRatbite.Ghost;
 
 public sealed partial class AltServerPopCountManager
 {
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private IConfigurationManager _cfg = default!;
+    [Dependency] private IGameTiming _timing = default!;
     private readonly HttpClient client = new HttpClient();
 
     private int _playerPop = 0;
@@ -56,4 +56,3 @@ public sealed partial class AltServerPopCountManager
             PopUpdated?.Invoke(_playerPop);
     }
 }
-

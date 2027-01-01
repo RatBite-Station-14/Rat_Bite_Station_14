@@ -8,10 +8,10 @@ using Robust.Server.Player;
 
 namespace Content.Server.Traits.Assorted;
 
-public sealed class EnhancedHearingSystem : EntitySystem
+public sealed partial class EnhancedHearingSystem : EntitySystem
 {
-    [Dependency] private readonly ExamineSystemShared _examine = default!;
-    [Dependency] private readonly IPlayerManager _players = default!;
+    [Dependency] private ExamineSystemShared _examine = default!;
+    [Dependency] private IPlayerManager _players = default!;
 
     public override void Initialize()
     {

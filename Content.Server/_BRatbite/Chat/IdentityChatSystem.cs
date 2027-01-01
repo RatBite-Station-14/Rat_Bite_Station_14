@@ -10,9 +10,9 @@ using Robust.Shared.Player;
 
 namespace Content.Server._BRatbite.Chat;
 
-public sealed class IdentityChatSystem : EntitySystem
+public sealed partial class IdentityChatSystem : EntitySystem
 {
-    [Dependency] private readonly ChatSystem _chat = default!;
+    [Dependency] private ChatSystem _chat = default!;
 
     public void TrySendInGameICMessageAsIdentity(
         EntityUid source,

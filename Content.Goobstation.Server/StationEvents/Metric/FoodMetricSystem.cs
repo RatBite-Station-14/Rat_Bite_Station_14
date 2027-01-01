@@ -16,9 +16,9 @@ namespace Content.Goobstation.Server.StationEvents.Metric;
 ///   Measure crew's hunger and thirst
 ///
 /// </summary>
-public sealed class FoodMetricSystem : ChaosMetricSystem<FoodMetricComponent>
+public sealed partial class FoodMetricSystem : ChaosMetricSystem<FoodMetricComponent>
 {
-    [Dependency] private readonly SharedRoleSystem _roles = default!;
+    [Dependency] private SharedRoleSystem _roles = default!;
 
     private static readonly Gauge HungerThresholdCount = Metrics.CreateGauge(
         "game_director_metric_food_hunger_threshold_count",

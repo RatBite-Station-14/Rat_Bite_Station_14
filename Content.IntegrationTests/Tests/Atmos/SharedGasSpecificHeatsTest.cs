@@ -13,6 +13,8 @@ namespace Content.IntegrationTests.Tests.Atmos;
 /// Tests for asserting that various gas specific heat operations agree with each other and do not deviate
 /// across client and server.
 /// </summary>
+[TestFixture] // Ratbite
+[FixtureLifeCycle(LifeCycle.InstancePerTestCase)] // Ratbite
 [TestOf(nameof(SharedAtmosphereSystem))]
 public sealed class SharedGasSpecificHeatsTest
 {
@@ -44,6 +46,13 @@ public sealed class SharedGasSpecificHeatsTest
 
         _sAtmos = _sEntMan.System<Content.Server.Atmos.EntitySystems.AtmosphereSystem>();
         _cAtmos = _cEntMan.System<AtmosphereSystem>();
+    }
+
+    // Goobstation
+    [TearDown]
+    public async Task TearDown()
+    {
+        await _pair.CleanReturnAsync();
     }
 
     /// <summary>

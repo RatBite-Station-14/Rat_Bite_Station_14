@@ -28,21 +28,21 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Imp.Drone
 {
-    public sealed class DroneSystem : SharedDroneSystem
+    public sealed partial class DroneSystem : SharedDroneSystem
     {
-        [Dependency] private readonly AlertsSystem _alerts = default!;
-        [Dependency] private readonly BodySystem _bodySystem = default!;
-        [Dependency] private readonly EntityLookupSystem _lookup = default!;
-        [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
-        [Dependency] private readonly IGameTiming _gameTiming = default!;
-        [Dependency] private readonly InnateToolSystem _innateToolSystem = default!;
-        [Dependency] private readonly MobStateSystem _mobStateSystem = default!;
-        [Dependency] private readonly PopupSystem _popupSystem = default!;
-        [Dependency] private readonly PowerCellSystem _powerCell = default!;
-        [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
-        [Dependency] private readonly BatterySystem _battery = default!;
-        [Dependency] private readonly SharedTransformSystem _transform = default!;
-        [Dependency] private readonly UserInterfaceSystem _ui = default!;
+        [Dependency] private AlertsSystem _alerts = default!;
+        [Dependency] private BodySystem _bodySystem = default!;
+        [Dependency] private EntityLookupSystem _lookup = default!;
+        [Dependency] private EntityWhitelistSystem _whitelist = default!;
+        [Dependency] private IGameTiming _gameTiming = default!;
+        [Dependency] private InnateToolSystem _innateToolSystem = default!;
+        [Dependency] private MobStateSystem _mobStateSystem = default!;
+        [Dependency] private PopupSystem _popupSystem = default!;
+        [Dependency] private PowerCellSystem _powerCell = default!;
+        [Dependency] private SharedAppearanceSystem _appearance = default!;
+        [Dependency] private BatterySystem _battery = default!;
+        [Dependency] private SharedTransformSystem _transform = default!;
+        [Dependency] private UserInterfaceSystem _ui = default!;
 
         public override void Initialize()
         {

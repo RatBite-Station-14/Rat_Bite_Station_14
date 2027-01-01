@@ -4,12 +4,12 @@ using Content.Shared.Damage.Events;
 
 namespace Content.Shared.Damage.Systems;
 
-public abstract class SharedDamageOtherOnHitSystem : EntitySystem
+public abstract partial class SharedDamageOtherOnHitSystem : EntitySystem
 {
     private const int PacifiedMaxThrowDamage = 5;
 
-    [Dependency] private readonly DamageableSystem _damageable = default!;
-    [Dependency] private readonly DamageExamineSystem _damageExamine = default!;
+    [Dependency] private DamageableSystem _damageable = default!;
+    [Dependency] private DamageExamineSystem _damageExamine = default!;
 
     public override void Initialize()
     {

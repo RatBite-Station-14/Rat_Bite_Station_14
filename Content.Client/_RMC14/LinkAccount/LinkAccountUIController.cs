@@ -18,13 +18,13 @@ using static Robust.Client.UserInterface.Controls.TabContainer;
 
 namespace Content.Client._RMC14.LinkAccount;
 
-public sealed class LinkAccountUIController : UIController, IOnSystemChanged<LinkAccountSystem>
+public sealed partial class LinkAccountUIController : UIController, IOnSystemChanged<LinkAccountSystem>
 {
-    [Dependency] private readonly IEntityManager _entityManager = default!; // Goob - ghost cosmetics
-    [Dependency] private readonly IEntityNetworkManager _entityNet = default!; // Goob - ghost cosmetics
-    [Dependency] private readonly LinkAccountManager _linkAccount = default!;
-    [Dependency] private readonly INetManager _net = default!;
-    [Dependency] private readonly IPrototypeManager _prototype = default!; // Goob - ghost cosmetics
+    [Dependency] private IEntityManager _entityManager = default!; // Goob - ghost cosmetics
+    [Dependency] private IEntityNetworkManager _entityNet = default!; // Goob - ghost cosmetics
+    [Dependency] private LinkAccountManager _linkAccount = default!;
+    [Dependency] private INetManager _net = default!;
+    [Dependency] private IPrototypeManager _prototype = default!; // Goob - ghost cosmetics
 
     private PatronPerksWindow? _patronPerksWindow;
     private EntityUid? _cosmeticsPreviewGhost; // Goob - ghost cosmetics

@@ -18,11 +18,11 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Server._BRatbite.Traits;
 
-public sealed class SmallTraitSystem : EntitySystem
+public sealed partial class SmallTraitSystem : EntitySystem
 {
-    [Dependency] private readonly AppearanceSystem _appearance = default!;
-    [Dependency] private readonly MobThresholdSystem _mobThresholds = default!;
-    [Dependency] private readonly SharedPhysicsSystem _physics = default!;
+    [Dependency] private AppearanceSystem _appearance = default!;
+    [Dependency] private MobThresholdSystem _mobThresholds = default!;
+    [Dependency] private SharedPhysicsSystem _physics = default!;
 
     public override void Initialize()
     {

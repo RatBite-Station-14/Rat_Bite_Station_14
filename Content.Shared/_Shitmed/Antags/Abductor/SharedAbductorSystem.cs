@@ -7,11 +7,11 @@ using Content.Shared._Shitmed.Body.Organ;
 
 namespace Content.Shared._Shitmed.Antags.Abductor;
 
-public abstract class SharedAbductorSystem : EntitySystem
+public abstract partial class SharedAbductorSystem : EntitySystem
 {
-    [Dependency] private readonly EntityLookupSystem _entityLookup = default!;
-    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
-    [Dependency] protected readonly IGameTiming Timing = default!;
+    [Dependency] private EntityLookupSystem _entityLookup = default!;
+    [Dependency] private SharedAppearanceSystem _appearance = default!;
+    [Dependency] protected IGameTiming Timing = default!;
     public override void Initialize()
     {
         SubscribeLocalEvent<AbductorExperimentatorComponent, EntInsertedIntoContainerMessage>(OnInsertedContainer);

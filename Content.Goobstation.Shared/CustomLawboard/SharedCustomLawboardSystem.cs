@@ -7,10 +7,10 @@ using System.Linq;
 
 namespace Content.Goobstation.Shared.CustomLawboard;
 
-public abstract class SharedCustomLawboardSystem : EntitySystem
+public abstract partial class SharedCustomLawboardSystem : EntitySystem
 {
-    [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public static readonly int MaxLaws = 15;
     public static readonly int MaxLawLength = 512; // These 2 are random arbitrary numbers (These don't seem like they're worth making cvars for)
@@ -24,9 +24,9 @@ public abstract class SharedCustomLawboardSystem : EntitySystem
     public static List<SiliconLaw> SanitizeLaws(List<SiliconLaw> listToSanitize)
     {
         var sanitizedLaws = new List<SiliconLaw>();
-        foreach (SiliconLaw law in listToSanitize.Take(MaxLaws)) // clamp to maxlaws  
+        foreach (SiliconLaw law in listToSanitize.Take(MaxLaws)) // clamp to maxlaws
         {
-            var sanitizedLaw = law.LawString.Replace("\n", " "); // Remove newlines cause they mess chat up when the law is stated  
+            var sanitizedLaw = law.LawString.Replace("\n", " "); // Remove newlines cause they mess chat up when the law is stated
 
             // clamp max law length
             if (sanitizedLaw.Length > MaxLawLength)

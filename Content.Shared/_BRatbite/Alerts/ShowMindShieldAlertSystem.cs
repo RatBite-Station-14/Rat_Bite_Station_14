@@ -7,9 +7,9 @@ using Content.Shared.Mindshield.Components;
 
 namespace Content.Shared._BRatbite.Alerts;
 
-public sealed class ShowMindShieldAlertSystem : EntitySystem {
-    [Dependency] private readonly AlertsSystem _alerts = default!;
-	public override void Initialize()
+public sealed partial class ShowMindShieldAlertSystem : EntitySystem {
+    [Dependency] private AlertsSystem _alerts = default!;
+    public override void Initialize()
 	{
 	    base.Initialize();
 

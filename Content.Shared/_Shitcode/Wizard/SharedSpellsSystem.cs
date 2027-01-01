@@ -90,52 +90,51 @@ using Content.Shared.Charges.Systems;
 
 namespace Content.Shared._Goobstation.Wizard;
 
-public abstract class SharedSpellsSystem : EntitySystem
+public abstract partial class SharedSpellsSystem : EntitySystem
 {
     #region Dependencies
 
-    [Dependency] protected readonly IGameTiming Timing = default!;
-    [Dependency] protected readonly IRobustRandom Random = default!;
-    [Dependency] protected readonly IMapManager MapManager = default!;
-    [Dependency] protected readonly IPrototypeManager ProtoMan = default!;
-    [Dependency] protected readonly SharedTransformSystem TransformSystem = default!;
-    [Dependency] protected readonly EntityLookupSystem Lookup = default!;
-    [Dependency] protected readonly SharedMapSystem Map = default!;
-    [Dependency] protected readonly SharedStunSystem Stun = default!;
-    [Dependency] protected readonly SharedPhysicsSystem Physics = default!;
-    [Dependency] protected readonly SharedMindSystem Mind = default!;
-    [Dependency] protected readonly SharedContainerSystem Container = default!;
-    [Dependency] protected readonly SharedHandsSystem Hands = default!;
-    [Dependency] protected readonly MetaDataSystem Meta = default!;
-    [Dependency] protected readonly SharedBodySystem Body = default!;
-    [Dependency] protected readonly NpcFactionSystem Faction = default!;
-    [Dependency] protected readonly SharedRoleSystem Role = default!;
-    [Dependency] protected readonly DamageableSystem Damageable = default!;
-    [Dependency] protected readonly GrammarSystem Grammar = default!;
-    [Dependency] protected readonly SharedAudioSystem Audio = default!;
-    [Dependency] protected readonly ActionContainerSystem ActionContainer = default!;
-    [Dependency] protected readonly TagSystem Tag = default!;
-    [Dependency] protected readonly SharedActionsSystem Actions = default!;
-    [Dependency] private   readonly INetManager _net = default!;
-    [Dependency] private   readonly StatusEffectsSystem _statusEffects = default!;
-    [Dependency] private   readonly InventorySystem _inventory = default!;
-    [Dependency] private   readonly SharedJitteringSystem _jitter = default!;
-    [Dependency] private   readonly SharedStutteringSystem _stutter = default!;
-    [Dependency] private   readonly SharedMagicSystem _magic = default!;
-    [Dependency] private   readonly SharedPopupSystem _popup = default!;
-    [Dependency] private   readonly SharedGunSystem _gunSystem = default!;
-    [Dependency] private   readonly MobStateSystem _mobState = default!;
-    [Dependency] private   readonly EntityWhitelistSystem _whitelist = default!;
-    [Dependency] private   readonly SharedBindSoulSystem _bindSoul = default!;
-    [Dependency] private   readonly SharedTeslaBlastSystem _teslaBlast = default!;
-    [Dependency] private   readonly ExamineSystemShared _examine = default!;
-    [Dependency] private   readonly ConfirmableActionSystem _confirmableAction = default!;
-    [Dependency] private   readonly SharedWizardTeleportSystem _teleport = default!;
-    [Dependency] private   readonly PullingSystem _pulling = default!;
-    [Dependency] private   readonly MobThresholdSystem _threshold = default!;
-    [Dependency] private   readonly TurfSystem _turf = default!;
-    [Dependency] private   readonly SharedProjectileSystem _projectile = default!;
-    [Dependency] private   readonly SharedChargesSystem _charges = default!;
+    [Dependency] protected IGameTiming Timing = default!;
+    [Dependency] protected IRobustRandom Random = default!;
+    [Dependency] protected IPrototypeManager ProtoMan = default!;
+    [Dependency] protected SharedTransformSystem TransformSystem = default!;
+    [Dependency] protected EntityLookupSystem Lookup = default!;
+    [Dependency] protected SharedMapSystem Map = default!;
+    [Dependency] protected SharedStunSystem Stun = default!;
+    [Dependency] protected SharedPhysicsSystem Physics = default!;
+    [Dependency] protected SharedMindSystem Mind = default!;
+    [Dependency] protected SharedContainerSystem Container = default!;
+    [Dependency] protected SharedHandsSystem Hands = default!;
+    [Dependency] protected MetaDataSystem Meta = default!;
+    [Dependency] protected SharedBodySystem Body = default!;
+    [Dependency] protected NpcFactionSystem Faction = default!;
+    [Dependency] protected SharedRoleSystem Role = default!;
+    [Dependency] protected DamageableSystem Damageable = default!;
+    [Dependency] protected GrammarSystem Grammar = default!;
+    [Dependency] protected SharedAudioSystem Audio = default!;
+    [Dependency] protected ActionContainerSystem ActionContainer = default!;
+    [Dependency] protected TagSystem Tag = default!;
+    [Dependency] protected SharedActionsSystem Actions = default!;
+    [Dependency] private INetManager _net = default!;
+    [Dependency] private StatusEffectsSystem _statusEffects = default!;
+    [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private SharedJitteringSystem _jitter = default!;
+    [Dependency] private SharedStutteringSystem _stutter = default!;
+    [Dependency] private SharedMagicSystem _magic = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private SharedGunSystem _gunSystem = default!;
+    [Dependency] private MobStateSystem _mobState = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private SharedBindSoulSystem _bindSoul = default!;
+    [Dependency] private SharedTeslaBlastSystem _teslaBlast = default!;
+    [Dependency] private ExamineSystemShared _examine = default!;
+    [Dependency] private ConfirmableActionSystem _confirmableAction = default!;
+    [Dependency] private SharedWizardTeleportSystem _teleport = default!;
+    [Dependency] private PullingSystem _pulling = default!;
+    [Dependency] private MobThresholdSystem _threshold = default!;
+    [Dependency] private TurfSystem _turf = default!;
+    [Dependency] private SharedProjectileSystem _projectile = default!;
+    [Dependency] private SharedChargesSystem _charges = default!;
 
     #endregion
 
@@ -868,7 +867,7 @@ public abstract class SharedSpellsSystem : EntitySystem
         var box = Box2.CenteredAround(mapPos.Position, new Vector2(range, range));
         var circle = new Circle(mapPos.Position, range);
         var grids = new List<Entity<MapGridComponent>>();
-        MapManager.FindGridsIntersecting(mapPos.MapId, box, ref grids);
+        Map.FindGridsIntersecting(mapPos.MapId, box, ref grids);
 
         bool IsTileValid((EntityCoordinates, TileRef) data)
         {
@@ -1444,7 +1443,7 @@ public abstract class SharedSpellsSystem : EntitySystem
         var mapCoords = TransformSystem.ToMapCoordinates(coords);
 
         // If applicable, this ensures the projectile is parented to grid on spawn, instead of the map.
-        var spawnCoords = MapManager.TryFindGridAt(mapCoords, out var gridUid, out _)
+        var spawnCoords = Map.TryFindGridAt(mapCoords, out var gridUid, out _)
             ? TransformSystem.WithEntityId(coords, gridUid)
             : new(Map.GetMapOrInvalid(mapCoords.MapId), mapCoords.Position);
 

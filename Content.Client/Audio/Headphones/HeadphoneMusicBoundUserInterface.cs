@@ -11,9 +11,9 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Audio.Headphones;
 
-public sealed class HeadphoneMusicBoundUserInterface : BoundUserInterface
+public sealed partial class HeadphoneMusicBoundUserInterface : BoundUserInterface
 {
-    [Dependency] private readonly IPrototypeManager _prototype = default!;
+    [Dependency] private IPrototypeManager _prototype = default!;
 
     private HeadphoneMusicMenu? _menu;
 

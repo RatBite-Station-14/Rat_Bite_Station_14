@@ -5,10 +5,10 @@ using Content.Shared.Whitelist;
 
 namespace Content.Shared._Goobstation.Wizard.Projectiles;
 
-public sealed class SwapOnProjectileHitSystem : EntitySystem
+public sealed partial class SwapOnProjectileHitSystem : EntitySystem
 {
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
-    [Dependency] private readonly SharedSpellsSystem _spells = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private SharedSpellsSystem _spells = default!;
 
     public override void Initialize()
     {

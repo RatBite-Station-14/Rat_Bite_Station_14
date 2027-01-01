@@ -15,13 +15,13 @@ namespace Content.Server._BRatbite.VendingMachines;
 
 public sealed partial class VendingMachineTippingSystem : EntitySystem
 {
-    [Dependency] private readonly AnchorableSystem _anchorableSystem = default!;
-    [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
-    [Dependency] private readonly SharedStunSystem _stunSystem = default!;
-    [Dependency] private readonly DamageableSystem _damageableSystem = default!;
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
-    [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
-    [Dependency] private readonly SharedVendingMachineSystem _vendingMachineSystem = default!;
+    [Dependency] private AnchorableSystem _anchorableSystem = default!;
+    [Dependency] private SharedTransformSystem _transformSystem = default!;
+    [Dependency] private SharedStunSystem _stunSystem = default!;
+    [Dependency] private DamageableSystem _damageableSystem = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
+    [Dependency] private SharedDoAfterSystem _doAfter = default!;
+    [Dependency] private SharedVendingMachineSystem _vendingMachineSystem = default!;
 
     public override void Initialize()
     {
@@ -78,4 +78,3 @@ public sealed partial class VendingMachineTippingSystem : EntitySystem
         _vendingMachineSystem.TryUpdateVisualState((ent.Owner, ent.Comp));
     }
 }
-

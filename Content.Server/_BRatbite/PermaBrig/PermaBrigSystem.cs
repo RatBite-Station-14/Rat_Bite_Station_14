@@ -48,32 +48,32 @@ namespace Content.Server._BRatbite.PermaBrig;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed class PermaBrigSystem : GameRuleSystem<PermaBrigComponent>
+public sealed partial class PermaBrigSystem : GameRuleSystem<PermaBrigComponent>
 {
     private static readonly TimeSpan PrisonerQueueTickInterval = TimeSpan.FromSeconds(10);
 
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
-    [Dependency] private readonly IPlayerManager _player = default!;
-    [Dependency] private readonly IChatManager _chat = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly GameTicker _ticker = default!;
-    [Dependency] private readonly SharedMindSystem _mind = default!;
-    [Dependency] private readonly PlayTimeTrackingSystem _playTimeTrackings = default!;
-    [Dependency] private readonly StationSpawningSystem _stationSpawning = default!;
-    [Dependency] private readonly StationRecordsSystem _stationRecords = default!;
-    [Dependency] private readonly AdminSystem _admin = default!;
-    [Dependency] private readonly SharedJobSystem _jobs = default!;
-    [Dependency] private readonly SharedRoleSystem _roles = default!;
-    [Dependency] private readonly PermaBrigManager _permaBrigManager = default!;
-    [Dependency] private readonly AudioSystem _audio = default!;
-    [Dependency] private readonly SharedIdCardSystem _idCard = default!;
-    [Dependency] private readonly EntityManager _ent = default!;
-    [Dependency] private readonly InventorySystem _inventory = default!;
-    [Dependency] private readonly TraitSystem _trait = default!;
-    [Dependency] private readonly CryoSicknessSystem _cryoSicknessSystem = default!;
-    [Dependency] private readonly SharedCuffableSystem _cuffableSystem = default!;
-    [Dependency] private readonly SharedHandsSystem _hands = default!;
-    [Dependency] private readonly SharedSolutionContainerSystem _solutionContainerSystem = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
+    [Dependency] private IPlayerManager _player = default!;
+    [Dependency] private IChatManager _chat = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private GameTicker _ticker = default!;
+    [Dependency] private SharedMindSystem _mind = default!;
+    [Dependency] private PlayTimeTrackingSystem _playTimeTrackings = default!;
+    [Dependency] private StationSpawningSystem _stationSpawning = default!;
+    [Dependency] private StationRecordsSystem _stationRecords = default!;
+    [Dependency] private AdminSystem _admin = default!;
+    [Dependency] private SharedJobSystem _jobs = default!;
+    [Dependency] private SharedRoleSystem _roles = default!;
+    [Dependency] private PermaBrigManager _permaBrigManager = default!;
+    [Dependency] private AudioSystem _audio = default!;
+    [Dependency] private SharedIdCardSystem _idCard = default!;
+    [Dependency] private EntityManager _ent = default!;
+    [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private TraitSystem _trait = default!;
+    [Dependency] private CryoSicknessSystem _cryoSicknessSystem = default!;
+    [Dependency] private SharedCuffableSystem _cuffableSystem = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
+    [Dependency] private SharedSolutionContainerSystem _solutionContainerSystem = default!;
     private readonly ProtoId<ReagentPrototype> _ketamine = "Ketamine";
     private static readonly TimeSpan _sedationDuration = TimeSpan.FromMinutes(10);
     private static readonly FixedPoint2 _amountToInject = _sedationDuration.TotalMinutes / 5f;

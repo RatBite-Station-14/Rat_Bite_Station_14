@@ -7,9 +7,9 @@ using Content.Shared.Administration.Systems;
 
 namespace Content.Server._Lavaland.Megafauna.Systems;
 
-public sealed class MegafaunaRejuvenateSystem : EntitySystem
+public sealed partial class MegafaunaRejuvenateSystem : EntitySystem
 {
-    [Dependency] private readonly RejuvenateSystem _rejuvenate = default!;
+    [Dependency] private RejuvenateSystem _rejuvenate = default!;
 
     public override void Initialize()
     {

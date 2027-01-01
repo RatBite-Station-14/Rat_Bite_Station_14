@@ -7,8 +7,8 @@ namespace Content.Client._BRatbite.TrackingHud;
 
 public sealed partial class TrackingTargetSystem : SharedTrackingTargetSystem
 {
-    [Dependency] private readonly IOverlayManager _overlayManager = default!;
-    [Dependency] private readonly IPlayerManager _player = default!;
+    [Dependency] private IOverlayManager _overlayManager = default!;
+    [Dependency] private IPlayerManager _player = default!;
     private TrackingTargetOverlay _overlay = new();
 
     public override void Initialize()

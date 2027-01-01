@@ -4,9 +4,9 @@ using Content.Shared.Atmos;
 
 namespace Content.Server._Lavaland.Atmos;
 
-public sealed class LavalandAtmosphereSystem : SharedLavalandAtmosphereSystem
+public sealed partial class LavalandAtmosphereSystem : SharedLavalandAtmosphereSystem
 {
-    [Dependency] private readonly AtmosphereSystem _atmos = default!;
+    [Dependency] private AtmosphereSystem _atmos = default!;
 
     public override GasMixture? GetTileMixture(Entity<TransformComponent?> ent)
     {

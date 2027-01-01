@@ -9,11 +9,11 @@ using System.Linq;
 
 namespace Content.Shared._BRatbite.Body;
 
-public sealed class HealBoneSystem : EntitySystem
+public sealed partial class HealBoneSystem : EntitySystem
 {
-    [Dependency] private readonly TraumaSystem _traumaSystem = default!;
-    [Dependency] private readonly WoundSystem _woundSystem = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private TraumaSystem _traumaSystem = default!;
+    [Dependency] private WoundSystem _woundSystem = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     public override void Initialize()
     {
