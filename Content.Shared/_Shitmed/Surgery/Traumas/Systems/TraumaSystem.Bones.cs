@@ -79,10 +79,6 @@ public partial class TraumaSystem
             if (TryGetWoundableTrauma(bone.Comp.BoneWoundable.Value, out var traumas, BoneDamage))
                 foreach (var trauma in traumas.Where(trauma => trauma.Comp.TraumaTarget == bone))
                     RemoveTrauma(trauma);
-
-            // Ratbite: Clear the pain added in OnApplyTrauma
-            if (_consciousness.TryGetNerveSystem(bodyComp.Body.Value, out var nerveSys))
-                _pain.TryRemovePainModifier(nerveSys.Value, bone.Comp.BoneWoundable.Value, "BoneDamage");
         }
 
         switch (bodyComp.PartType)
