@@ -213,8 +213,9 @@
     - id: SyringePumpUp
       prob: 0.15
     # Trans pill!
-    - id: Pillaiogah
-      prob: 0.10
+    # removed because its just straight up only used to forcefem/forcemasc people i hate you einfach this comment is dedicated to YOU and YOU ONLY
+    # - id: Pillaiogah
+    #   prob: 0.10
 
 - type: entity
   id: ClosetMaintenanceFilledRandom
