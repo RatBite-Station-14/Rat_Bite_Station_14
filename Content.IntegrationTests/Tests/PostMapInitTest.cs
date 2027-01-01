@@ -114,60 +114,55 @@ namespace Content.IntegrationTests.Tests
             // Goobstation edit:
             // order this list alphabetically, mark dev maps
             // if upstreaming take ours here and edit manually.
-            "Amber",
+            //"Amber", kill
             "Atlas",
             "Bagel",
             "Barratry",
-            // "Box",         // Ratbite: Nuked
+            "Box",            // Not in pool
             "CentComm",       // CentComm
-            //"Chloris",      // Ratbite: Nuked
+            "Chloris",        // Not in pool
             "Cluster",
             "Cog",            // Not in pool
             "Core",
             "Delta",          // Not in pool
             "Dev",            // Dev map
             "dm01-entryway",  // Deathmatch
-            "Elkridge",
-            //"Europa",       // Ratbite: Killed
-            "Exo",            // okay fine fuck it.
-            //"Fland",        // Ratbite: Killed
-            //"FlandHighPop", // Ratbite: Killed
-            "Indus",
-            "Kestrel",
+            "Europa",         // Not in pool.
+            "Exo",          // okay fine fuck it.
+            "Fland",
+            "FlandHighPop",
             "Kettle",
-            //"Lambda",       // Ratbite: Killed
+            "Lambda",         // Not in pool
             "Lavatest",       // Dev map
             "Leonid",         // Not in pool
             "Loop",
             "Marathon",
-            //"Meta",         // Ratbite: Killed
+            "Meta",           // Not in pool
             "MeteorArena",    // Deathmatch
-            // "Oasis",       // Ratbite: Replaced with OasisHighPop
+            "Oasis",
             "OasisHighPop",
             "Omega",
-            "Opticon",        // Ratbite original work
-            //"Origin",       // Ratbite: Nuked
-            //"OriginHighPop",// Ratbite: Nuked
+            "Opticon", // Ratbite original work
+            "Origin",         // Not in pool
+            "OriginHighPop",  // Not in pool
             "Packed",
-            //"Prison",       // Ratbite: Nuked
+            "Prison",         // Not in pool
             "Reach",
             "Saltern",
-            //"Serpentcrest", // Ratbite: Killed
+            "Serpentcrest",
             "Snowball",
-            "Tram2",
             "TestTeg",        // Dev map
-            "Terrapin",
-            "Train",           // Not in pool
+            "Train"           // Not in pool
             // Goob end
         };
         // Goobstation edit start, yeah i know, but this is easier and less load than loading protoman or something.
         private static readonly string[] GameMapsInCurrentPool = // plus dev
         {
             // order this list alphabetically, mark dev maps
-              "Amber",
+              //"Amber", kill
               "Atlas",
               "Bagel",
-              "Barratry",
+             //  "Barratry", kill memory concerns
             //"Box",            // Not in pool
               "CentComm",      // CentComm
             //"Chloris",
@@ -177,13 +172,10 @@ namespace Content.IntegrationTests.Tests
             //"Delta",
               "Dev",            // Dev map
             //"dm01-entryway",  // Deathmatch
-              "Elkridge",
             //"Europa",         // Not in pool.
               "Exo",
-            //"Fland",        // Ratbite: Removed
-            //"FlandHighPop",   // Ratbite: Removed
-              "Indus",
-              "Kestrel",
+            //  "Fland",        // kill due to mem
+              "FlandHighPop",
               "Kettle",
             //"Lambda",         // Not in pool
               "Lavatest",       // Dev map
@@ -192,7 +184,7 @@ namespace Content.IntegrationTests.Tests
               "Marathon",
             //"Meta",           // Not in pool
             //"MeteorArena",    // Deathmatch
-            //"Oasis",
+            //  "Oasis",        // kill due to memory
               "OasisHighPop",
               "Omega",
               "Opticon",
@@ -204,11 +196,8 @@ namespace Content.IntegrationTests.Tests
             //"Prison",         // Not in pool
               "Reach",
               "Saltern",
-            //"Serpentcrest",   // Ratbite: Killed
-              "Snowball",
-              "Terrapin",
-              "Tram2",
-              "Train",
+              "Serpentcrest",
+             // "Snowball", // fuck off not in pool
         };
         // Goobstation edit end
 
@@ -646,7 +635,7 @@ namespace Content.IntegrationTests.Tests
             await pair.CleanReturnAsync();
         }
 
-        [Test, Explicit] // Ratbite: Made explicit
+        [Test]
         public async Task NonGameMapsLoadableTest()
         {
             await using var pair = await PoolManager.GetServerClient();

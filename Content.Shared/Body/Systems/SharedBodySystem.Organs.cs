@@ -255,7 +255,7 @@ public partial class SharedBodySystem
         [NotNullWhen(true)] out List<Entity<T, OrganComponent>>? comps)
         where T : IComponent
     {
-        if (!Resolve(entity.Owner, ref entity.Comp, false)) // Ratbite: don't log missing
+        if (!Resolve(entity.Owner, ref entity.Comp))
         {
             comps = null;
             return false;

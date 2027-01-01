@@ -253,6 +253,6 @@ public sealed partial class RootableSystem : EntitySystem
     private void OnRefreshMovementSpeed(Entity<RootableComponent> ent, ref RefreshMovementSpeedModifiersEvent args)
     {
         if (ent.Comp.Rooted)
-            args.ModifySpeed(ent.Comp.SpeedModifier, true); // Ratbite: Don't bypass slowdown immunity
+            args.ModifySpeed(ent.Comp.SpeedModifier);
     }
 }

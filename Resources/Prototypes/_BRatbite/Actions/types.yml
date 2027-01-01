@@ -30,8 +30,8 @@
 - type: entity
   parent: BaseAction
   id: ActionMald
-  name: Mald
-  description: Succumb to Lord Perstronzio's Rage.
+  name: action-name-mald
+  description: action-description-mald
   components:
   - type: Action
     checkCanInteract: false
@@ -60,3 +60,4 @@
     popup: cryosickness-popup
   - type: InstantAction
     event: !type:ShakeAwakeEvent
+  

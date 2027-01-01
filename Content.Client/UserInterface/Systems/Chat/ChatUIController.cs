@@ -905,7 +905,7 @@ public sealed partial class ChatUIController : UIController
 
         // RB EDIT BEGIN
         // Emojis...
-        if (msg.Channel == ChatChannel.OOC || msg.Channel == ChatChannel.AdminChat)
+        if (msg.Channel == ChatChannel.OOC)
         {
             msg.WrappedMessage = Regex.Replace(msg.WrappedMessage, ":([a-z0-9_+-]{1,32}):", "[emoji=\"$1\"]");
         }

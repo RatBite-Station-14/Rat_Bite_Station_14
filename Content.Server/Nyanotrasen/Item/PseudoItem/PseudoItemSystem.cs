@@ -77,7 +77,7 @@ public sealed partial class PseudoItemSystem : SharedPseudoItemSystem
     private void OnTrySleeping(EntityUid uid, PseudoItemComponent component, TryingToSleepEvent args)
     {
         var parent = Transform(uid).ParentUid;
-        if (!HasComp<SleepingComponent>(uid) && parent is { Valid: true } && HasComp<StorageComponent>(parent)) // Remove Comp check, not required.
+        if (!HasComp<SleepingComponent>(uid) && parent is { Valid: true } && HasComp<AllowsSleepInsideComponent>(parent))
             _popup.PopupEntity(Loc.GetString("popup-sleep-in-bag", ("entity", uid)), uid);
     }
 }
