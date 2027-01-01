@@ -44243,8 +44243,6 @@ entities:
       pos: -5.5,-47.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 54
       - 6261
@@ -56086,8 +56084,6 @@ entities:
       pos: 21.5,-30.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 27
       - 6246
@@ -57884,8 +57880,6 @@ entities:
       pos: 21.5,-11.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 30
     - type: AtmosPipeColor
