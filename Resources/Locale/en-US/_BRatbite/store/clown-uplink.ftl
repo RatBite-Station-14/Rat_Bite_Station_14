@@ -9,6 +9,7 @@ store-category-clown-special = Special
 store-category-clown-wearables = Wearables
 
 clown-honk-credits-earned = +{ $amount } HC
+clown-honk-credits-capped = They're wise to your tricks, find someone else for now.
 
 ghost-role-information-clown-ally-rules = You are a [color={role-type-familiar-color}][bold]{role-type-familiar-name}[/bold][/color] of the clown who bought you. Follow their orders, help them prank the crew and protect them. Don't seriously hurt anyone unless the clown is in danger.
 ghost-role-information-clown-spider-name = Clown spider
