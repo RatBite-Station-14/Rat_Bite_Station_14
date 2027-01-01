@@ -594,5 +594,5 @@
     - id: WeaponRevolverDeckard
     - id: JetpackBlue
     - id: SpaceCash1000
-    - id: Multitool
+    - id: Multitool  # Ratbite
     - id: CaptainIDCard # Ratbite convenience/balance
