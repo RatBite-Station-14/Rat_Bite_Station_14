@@ -1,0 +1,13 @@
+- type: entity
+  parent: [ BaseItem, BaseSetSelector, BaseSecurityContraband ]
+  id: UndeterminedGlovesWarden
+  name: warden gloves selector
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Clothing/Hands/Gloves/kravgloves.rsi
+    state: icon
+  - type: SetSelector
+    possibleSets:
+    - KravMagGloves
+    - KravMagaEnvirogloves
+    maxSelectedSets: 1

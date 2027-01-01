@@ -1613,7 +1613,7 @@
   - EmergencyOxygenSecurity
   - EmergencyPlasmaSecurity
   - LoadoutSpeciesVoxNitrogen
-  - LoadoutSpeciesPlasma # Goobstation
+  - LoadoutSpeciesPlasmaSecurity # Goobstation
   - EmergencyWaterVaporSecurity # Delta-V
   - EmergencySilicon
 

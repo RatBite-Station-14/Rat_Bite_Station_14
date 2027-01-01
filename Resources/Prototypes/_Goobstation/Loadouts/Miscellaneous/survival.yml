@@ -71,6 +71,14 @@
     suitstorage: DoubleEmergencyPlasmaTankFilled
 
 - type: loadout
+  id: LoadoutSpeciesPlasmaSecurity
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: PlasmaBreather
+  equipment:
+    pocket2: DoubleEmergencyPlasmaTankFilled
+
+- type: loadout
   id: EmergencySilicon
   effects:
   - !type:GroupLoadoutEffect
