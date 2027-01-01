@@ -1,0 +1,78 @@
+# Syrolusite
+
+- type: gameMap
+  id: Bound
+  mapName: 'Bound'
+  mapPath: /Maps/_BRatbite/Ratbite_original/bound.yml
+  minPlayers: 35
+  maxPlayers: 60
+  stations:
+    Bound:
+      stationProto: StandardNanotrasenStation
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: '{0} Bound {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: 'SR'
+        - type: StationEmergencyShuttle
+          emergencyShuttlePath: /Maps/Shuttles/emergency_bound.yml
+        - type: StationCargoShuttle
+          path: /Maps/Shuttles/tinycargoshuttle.yml
+        - type: StationJobs
+          availableJobs:
+            #service
+            StationAi: [ 1, 1 ]
+            Captain: [ 1, 1 ]
+            NanotrasenRepresentative: [ 1, 1 ]
+            BlueshieldOfficer: [ 1, 1 ]
+            HeadOfPersonnel: [ 1, 1 ]
+            Bartender: [ 2, 2 ]
+            Botanist: [ 2, 2 ]
+            Chef: [ 1, 1 ]
+            Janitor: [ 2, 2 ]
+            Chaplain: [ 1, 1 ]
+            Librarian: [ 1, 1 ]
+            ServiceWorker: [ 1, 1 ]
+            #engineering
+            ChiefEngineer: [ 1, 1 ]
+            EngiSentry: [ 1, 1 ] #ratbite
+            AtmosphericTechnician: [ 3, 3 ]
+            StationEngineer: [ 5, 5 ]
+            TechnicalAssistant: [ 1, 3 ]
+            #medical
+            ChiefMedicalOfficer: [ 1, 1 ]
+            Chemist: [ 3, 3 ]
+            MedOrderly: [ 1, 1 ] #ratbite
+            Paramedic: [ 2, 2 ]
+            MedicalDoctor: [ 5, 5 ]
+            MedicalIntern: [ 1, 3 ]
+            #science
+            ResearchDirector: [ 1, 1 ]
+            ScicurityGuard: [ 1, 1 ] #ratbite
+            Scientist: [ 4, 4 ]
+            ResearchAssistant: [ 1, 3 ]
+            Borg: [ 3, 3 ]
+            Roboticist: [ 1, 1 ]
+            #security
+            HeadOfSecurity: [ 1, 1 ]
+            RedsightOverseer: [ 1, 1 ] #Ratbite
+            Warden: [ 2, 2 ] #Ratbite de protaganist-ify him!!!
+            Detective: [ 2, 2 ] #Ratbite disco elysium/sherlock larp
+            SecurityOfficer: [ 7, 7 ]
+            SecurityCadet: [ 1, 3 ]
+            Brigmedic: [ 1, 1 ]
+            #supply
+            Quartermaster: [ 1, 1 ]
+            CargoInsurance: [ 1, 1 ] #ratbite
+            SalvageSpecialist: [ 4, 4 ]
+            CargoTechnician: [ 6, 6 ]
+            #civillian
+            Passenger: [ -1, -1 ]
+            RadioHost: [ 1, 1 ]
+            Clown: [ 1, 1 ]
+            Mime: [ 1, 1 ]
+            Musician: [ 1, 1 ]
+            Lawyer: [ 1, 1 ]
+            Reporter: [ 1, 1 ]
+            Prisoner: [ -1, -1 ] #Ratbite
