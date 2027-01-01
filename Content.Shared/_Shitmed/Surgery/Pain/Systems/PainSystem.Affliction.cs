@@ -56,21 +56,22 @@ public partial class PainSystem
         if (!TryAddPainModifier(nerveSys.Value, args.Component.HoldingWoundable, PainModifierIdentifier, woundPain))
             TryChangePainModifier(nerveSys.Value, args.Component.HoldingWoundable, PainModifierIdentifier, woundPain);
 
-        if (traumaticPain > 0)
+        if (traumaticPain <= 0) // Ratbite: Remove pain if no pain is added
         {
-            if (!TryAddPainModifier(
+            TryRemovePainModifier(nerveSys.Value, args.Component.HoldingWoundable, PainTraumaticModifierIdentifier);
+        }
+        else if (!TryAddPainModifier(
                     nerveSys.Value,
                     args.Component.HoldingWoundable,
                     PainTraumaticModifierIdentifier,
                     traumaticPain,
                     PainDamageTypes.TraumaticPain))
-            {
-                TryChangePainModifier(
-                    nerveSys.Value,
-                    args.Component.HoldingWoundable,
-                    PainTraumaticModifierIdentifier,
-                    traumaticPain);
-            }
+        {
+            TryChangePainModifier(
+                nerveSys.Value,
+                args.Component.HoldingWoundable,
+                PainTraumaticModifierIdentifier,
+                traumaticPain);
         }
     }
 
