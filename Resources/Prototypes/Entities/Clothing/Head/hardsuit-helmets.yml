@@ -1127,8 +1127,8 @@
 - type: entity
   parent: ClothingHeadHelmetHardsuitSecurity
   id: ClothingHeadHelmetHardsuitClown
-  name: clown voidsuit helmet
-  description: A clown voidsuit helmet.
+  name: clown hardsuit helmet # Goob edit
+  description: A clown hardsuit helmet. # Goob edit
   components:
   - type: BreathMask
   - type: Sprite

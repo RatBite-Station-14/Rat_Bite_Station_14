@@ -44,7 +44,6 @@
     whitelist:
      components:
       - Clumsy
-      - ClownAlly
   - type: ProjectileThrowOnHit
     distance: 20
     speed: 50

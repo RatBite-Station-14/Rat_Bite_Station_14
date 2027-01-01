@@ -7,7 +7,4 @@ public sealed partial class ClownAllyComponent : Component
 {
     [ViewVariables]
     public EntityUid? Clown;
-
-    [DataField]
-    public float RetaliationRange = 10f;
 }

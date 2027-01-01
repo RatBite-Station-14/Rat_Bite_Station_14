@@ -28,13 +28,12 @@ public sealed partial class ClownComponent : Component
     public FixedPoint2 PushReward = 1;
 
     [DataField]
-    public FixedPoint2 ItemPrankReward = 1;
-
-    [DataField]
     public EntProtoId PushHorn = "PushHorn";
 
     [DataField]
     public float PushStaminaDamage = 25f;
+
+    // prevent farming your friends, or atleast making it more annoying to do
 
     [DataField]
     public FixedPoint2 VictimCap = 10;
@@ -46,16 +45,10 @@ public sealed partial class ClownComponent : Component
     public TimeSpan StamcritCooldown = TimeSpan.FromSeconds(20);
 
     [DataField]
-    public FixedPoint2 PassiveReward;
+    public FixedPoint2 PassiveReward = 3;
 
     [DataField]
     public TimeSpan PassiveInterval = TimeSpan.FromMinutes(1);
-
-    [DataField]
-    public FixedPoint2 MedalReward = 3;
-
-    [DataField]
-    public EntProtoId Medal = "ClothingNeckClownmedal";
 
     [DataField]
     public TimeSpan SlipHitCooldown = TimeSpan.FromSeconds(10);
@@ -110,7 +103,6 @@ public sealed partial class ClownComponent : Component
         "FoamCutlass",
         "CardSword",
         "LollyChopClown",
-        "MobClownGoblinAlly",
     };
 
     [DataField]
@@ -127,7 +119,7 @@ public sealed partial class ClownComponent : Component
     public float RetaliationRange = 10f;
 
     [DataField]
-    public float CommandRange = 30f;
+    public float CommandRange = 15f;
 
     [DataField]
     public EntProtoId UplinkAction = "ActionOpenClownUplink";
