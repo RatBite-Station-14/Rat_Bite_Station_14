@@ -24,7 +24,7 @@
   - type: Sprite
     state: bso
   - type: SpawnItemsOnUse
-    items: 
+    items:
     - id: UniqueLockerBlueshieldOfficerFilled
 
 - type: entity
@@ -48,7 +48,7 @@
   - type: Sprite
     state: ntr
   - type: SpawnItemsOnUse
-    items: 
+    items:
     - id: UniqueLockerNanorepFilled
 
 - type: entity
@@ -61,4 +61,33 @@
     markerName: NanorepLocker
   - type: UniqueEntityMarker
     markerName: NanorepLocker
+    stationOnly: false
+
+# Ratbite Specific
+
+- type: entity
+  parent: BaseLockerTeleporter
+  id: RedsightOverseerLockerTeleporter
+  name: redsight overseer locker teleporter
+  description: Device that allows you to request delivery of Redsight Overseer locker.
+  components:
+  - type: Sprite
+    sprite: _BRatbite/Objects/Devices/unique_teleporters.rsi
+    state: rso
+  - type: Item
+    sprite: _BRatbite/Objects/Devices/unique_teleporters.rsi
+  - type: SpawnItemsOnUse
+    items:
+    - id: UniqueLockerRedsightOverseerFilled
+
+- type: entity
+  parent: RedsightOverseerLockerTeleporter
+  id: UniqueRedsightOverseerLockerTeleporter
+  suffix: Unique
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: UniqueEntityChecker
+    markerName: RedsightLocker
+  - type: UniqueEntityMarker
+    markerName: RedsightLocker
     stationOnly: false

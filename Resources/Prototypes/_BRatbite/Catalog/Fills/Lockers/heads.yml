@@ -1,0 +1,26 @@
+# Syrolusite
+
+- type: entityTable
+  id: LockerFillRedsightOverseer
+  table: !type:AllSelector
+    children:
+    - id: TurboItemRechargerCircuitboard
+    - id: ClothingOuterStraightjacket
+    - id: BoxHandcuff
+    - id: WeaponDisablerAdvanced
+    - id: BookSpaceLaw
+    - id: BookSpaceLaw
+    - id: BookSpaceLaw
+    - id: CoinFlipperFlatPack
+    - id: ForensicScanner
+    - id: MedkitCombat
+
+- type: entity
+  id: LockerRedsightOverseerFilled
+  suffix: Filled
+  parent: LockerRedsightOverseer
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: LockerFillRedsightOverseer

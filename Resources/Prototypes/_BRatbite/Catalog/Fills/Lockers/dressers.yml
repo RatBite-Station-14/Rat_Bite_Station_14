@@ -1,0 +1,16 @@
+# Syrolusite
+
+- type: entity
+  id: DresserRedsightOverseerFilled
+  parent: Dresser
+  suffix: Filled, Redsight Overseer
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:NestedSelector
+        tableId: DresserRedsightOverseerFilled
+
+- type: entityTable
+  id: DresserRedsightOverseerFilled
+  table: !type:AllSelector
+    children: []

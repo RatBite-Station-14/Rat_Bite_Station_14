@@ -1,0 +1,12 @@
+# Syrolusite
+
+# RSO locked
+
+- type: entity
+  parent: AirlockCentralCommand
+  id: AirlockRedsightOverseerCommandLocked
+  suffix: RedsightOverseer, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsRSO ]
