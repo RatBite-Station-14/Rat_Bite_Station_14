@@ -124,7 +124,6 @@
         Structural: 15
       armorPenetration: 0.10 # Ratbite - Did you know? Slug pen armor plate yes? Woooow. -Ducks
 
-
 - type: entity
   id: PelletShotgunBeanbag
   name: beanbag (.50)

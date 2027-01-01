@@ -220,7 +220,7 @@
       unwieldOnUse: false
     - type: GunWieldBonus
       minAngle: -19
-      maxAngle: -16
+      maxAngle: -20
     - type: Gun
       minAngle: 21
       maxAngle: 32
@@ -291,14 +291,17 @@
   - type: Gun # Goobstation - I am the one who nerfs the WT.
     minAngle: 2
     maxAngle: 10 # C-20 parity
-    fireRate: 5
-    burstFireRate: 8
+    fireRate: 5.5
+    burstFireRate: 12
     angleIncrease: 3
     angleDecay: 16
     selectedMode: FullAuto
     availableModes:
     - FullAuto
     - SemiAuto
+    - Burst
+    shotsPerBurst: 3
+    burstCooldown: 0.475
   - type: ItemSlots
     slots:
       gun_magazine:

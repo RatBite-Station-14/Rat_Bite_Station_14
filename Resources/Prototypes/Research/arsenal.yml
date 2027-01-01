@@ -79,6 +79,7 @@
   - MagazineShotgunBeanbag
   - BoxShellTranquilizer
   - BoxBeanbag
+  - BoxBreaching
   - MagazineBoxShotgunBeanbagHighCaliber # Goobstation
   - WeaponDisabler
   - WeaponMechCombatDisabler # Goobstation
@@ -130,6 +131,11 @@
   - HoloprojectorSecurity
   - WeaponDisablerSMG
   - Terminus #Goobstation
+  - WeaponLauncherNonLethal
+  - GrenadeFlash
+  - GrenadeBaton
+  - GrenadeTeargas
+  - GrenadeBreach
   # Goobstation R&D Console rework start
   position: 3,3
   technologyPrerequisites:
@@ -235,7 +241,6 @@
   - PowerCageSmall
   - PowerCageMedium
   - MagazineGrenadeEmpty
-  - GrenadeFlash
   - GrenadeBlast
   - ShuttleGunSvalinnMachineGunCircuitboard
   - ShuttleGunPerforatorCircuitboard

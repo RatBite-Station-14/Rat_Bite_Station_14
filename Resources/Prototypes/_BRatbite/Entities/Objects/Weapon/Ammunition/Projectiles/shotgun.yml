@@ -1,0 +1,14 @@
+- type: entity
+  id: PelletShotgunBreaching
+  name: breaching pellet (.50)
+  categories: [ HideSpawnMenu ]
+  parent: BaseBullet
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: breach
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 15
+        Structural: 175
