@@ -131,8 +131,7 @@ This greatly reduces chance of merge conflicts, which greatly reduces the chance
     # </Ratbite>
 ```
 
-<!-- commented out since the PR for engine update isn't merged so we don't technically have partials yet:tm:
-TODO: uncomment it out when it gets merged
+
 ## Partials
 
 Partials are a semi-new Robust Toolbox feature that lets you modify prototypes without touching the files where they are defined.
@@ -145,7 +144,7 @@ You should use them like 95% of the time[^3]. The pain will be worth it.
 
 Example of a Partial Prototype:
 
-<!-- no your honor i did not steal this from trauma's CONTRIBUTING.md --> <!-- i hate HTML comments always being multiline
+<!-- no your honor i did not steal this from trauma's CONTRIBUTING.md -->
 
 ```YAML
 - type: entity # modifying an EntityPrototype
@@ -166,9 +165,8 @@ Example of a Partial Prototype:
 ```
 See the xlmdoc of `IPrototypeManager.PartialDirectory` for documentation
 
--->
 
 
 [^1]: This includes porting vibecode from other servers, ex. Funky's MalfAI. (see [README.md](./master/README.md#ai-generated-contributions-disclaimer) for more information)
 [^2]: If what you're porting has a ton of new shit in upstream locations, consider seperating it to the fork you're porting from's module. Not needed tho.
-<!-- TODO: uncomment out when engine update  [^3]: Partials are pretty shitcoded, they might not let you do some things.   -->
+[^3]: Partials are pretty shitcoded, they might not let you do some things.
