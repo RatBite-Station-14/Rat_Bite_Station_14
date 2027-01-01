@@ -47,4 +47,10 @@ public sealed partial class RatbiteCVars
 
     public static readonly CVarDef<float> CybercreditsDepositFee =
         CVarDef.Create("cybercredits.deposit_fee", 0.9f, CVar.SERVER | CVar.REPLICATED);
+
+    /// <summary>
+    ///     Autofill criminal records based on player DB. Disable for tests.
+    /// </summary>
+    public static readonly CVarDef<bool> CriminalRecordEnabled =
+        CVarDef.Create("criminal_record.enabled", true, CVar.SERVERONLY);
 }

@@ -13,6 +13,7 @@ using Content.Shared.Tag;
 using Content.Shared.Verbs;
 using Robust.Shared.Containers;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Timing;
 
 namespace Content.Shared.Nyanotrasen.Item.PseudoItem;
 
@@ -24,6 +25,7 @@ public abstract partial class SharedPseudoItemSystem : EntitySystem
     [Dependency] private TagSystem _tag = default!;
     [Dependency] private SharedPopupSystem _popupSystem = default!;
     [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private IGameTiming _timing = default!; // Ratbite
     [Dependency] private SharedTransformSystem _transform = default!; // Ratbite
 
     private static readonly ProtoId<TagPrototype> PreventTag = "PreventLabel";
@@ -80,6 +82,9 @@ public abstract partial class SharedPseudoItemSystem : EntitySystem
         if (!CheckItemFits((toInsert, component), (storageUid, storage)))
             return false;
 
+        if (component.Active || HasComp<ItemComponent>(toInsert)) // Ratbite: Prevents double entering/itemcomp existing already
+            return false;
+
         var itemComp = new ItemComponent
         { Size = component.Size, Shape = component.Shape, StoredOffset = component.StoredOffset };
         AddComp(toInsert, itemComp);
@@ -99,12 +104,13 @@ public abstract partial class SharedPseudoItemSystem : EntitySystem
             _actions.AddAction(toInsert, ref component.SleepAction, SleepActionId, toInsert);
 
         component.Active = true;
+        Dirty(toInsert, component); // Ratbite: Adds Networking
         return true;
     }
 
     private void OnEntRemoved(EntityUid uid, PseudoItemComponent component, EntGotRemovedFromContainerMessage args)
     {
-        if (!component.Active)
+        if (_timing.ApplyingState || !component.Active) // Ratbite: ApplyingState to fix mispredicts
             return;
 
         RemComp<ItemComponent>(uid);
@@ -119,7 +125,7 @@ public abstract partial class SharedPseudoItemSystem : EntitySystem
         if (args.User == args.Item)
             return;
 
-        Transform(uid).AttachToGridOrMap();
+        _transform.AttachToGridOrMap(uid);
         args.Cancel();
     }
 

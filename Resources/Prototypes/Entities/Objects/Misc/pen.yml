@@ -2,7 +2,7 @@
 
 - type: entity
   name: pen
-  parent: BaseItem
+  parent: [BaseItem, StorePresetUplink] # Goob - Pen ooplinkz
   id: Pen
   description: A dark ink pen.
   components:

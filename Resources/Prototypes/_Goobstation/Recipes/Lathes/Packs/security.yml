@@ -56,7 +56,7 @@
   - WeaponLaserCellSMG
   - WeaponLaserCellSniper
   - ClothingBackpackLMGBattery
-  - ClothingEyesGlassesSecurityContraDetect
+# - ClothingEyesGlassesSecurityContraDetect # Removed
 
 - type: latheRecipePack
   id: SecurityAmmoGoob
