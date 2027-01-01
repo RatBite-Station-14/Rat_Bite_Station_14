@@ -7695,8 +7695,6 @@ entities:
       pos: -1.5,-11.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
       - 6248
@@ -7707,8 +7705,6 @@ entities:
       pos: -8.5,-18.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
       - 6248
@@ -7831,8 +7827,6 @@ entities:
       pos: 23.5,-14.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 58
       - 6254
@@ -9874,8 +9868,6 @@ entities:
       pos: -34.5,26.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
   - uid: 609
     components:
     - type: Transform
@@ -33759,16 +33751,12 @@ entities:
       rot: 3.141592653589793 rad
       pos: -9.5,6.5
       parent: 2
-    - type: BodyScanner
-      operatingTable: 8982
   - uid: 5175
     components:
     - type: Transform
       rot: 3.141592653589793 rad
       pos: -7.5,6.5
       parent: 2
-    - type: BodyScanner
-      operatingTable: 8983
 - proto: ComputerCargoBounty
   entities:
   - uid: 5176
@@ -39679,11 +39667,6 @@ entities:
     - type: Transform
       pos: 25.5,25.5
       parent: 2
-    - type: UserInterface
-      actors:
-        enum.StorageUiKey.Key:
-        - invalid
-    - type: ActiveUserInterface
 - proto: DrinkBeerBottleFull
   entities:
   - uid: 6157
@@ -41123,8 +41106,6 @@ entities:
       pos: 21.5,-32.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 27
   - uid: 6289
@@ -41134,8 +41115,6 @@ entities:
       pos: -6.5,-17.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
       - 6248
@@ -41146,8 +41125,6 @@ entities:
       pos: -6.5,-18.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
       - 6248
@@ -41185,8 +41162,6 @@ entities:
       pos: 20.5,-32.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 27
 - proto: FirelockGlass
@@ -41207,8 +41182,6 @@ entities:
       pos: -9.5,-20.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
       - 6248
@@ -41218,8 +41191,6 @@ entities:
       pos: -10.5,-19.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
       - 20
@@ -41231,8 +41202,6 @@ entities:
       pos: -3.5,-4.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
       - 6248
@@ -41242,8 +41211,6 @@ entities:
       pos: 1.5,-5.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
       - 6248
@@ -41698,8 +41665,6 @@ entities:
       pos: 22.5,-9.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 30
       - 6253
@@ -41712,8 +41677,6 @@ entities:
       pos: 22.5,-8.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 30
       - 6253
@@ -41726,8 +41689,6 @@ entities:
       pos: 22.5,-7.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 30
       - 6253
@@ -41782,8 +41743,6 @@ entities:
       pos: 22.5,-15.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 58
       - 6254
@@ -41794,8 +41753,6 @@ entities:
       pos: 23.5,-1.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 58
       - 6254
@@ -54379,8 +54336,6 @@ entities:
       pos: -5.5,-17.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
     - type: AtmosPipeColor
@@ -54391,8 +54346,6 @@ entities:
       pos: -8.5,-17.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
     - type: AtmosPipeColor
@@ -54708,8 +54661,6 @@ entities:
       pos: 23.5,-8.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 58
       - 6254
@@ -55323,8 +55274,6 @@ entities:
       pos: -5.5,-16.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
     - type: AtmosPipeColor
@@ -55386,8 +55335,6 @@ entities:
       pos: -8.5,-16.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 21
     - type: AtmosPipeColor
@@ -55731,8 +55678,6 @@ entities:
       pos: 23.5,-7.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 58
       - 6254
@@ -61048,10 +60993,6 @@ entities:
     - type: Configuration
       config:
         tag: Cargo
-    - type: UserInterface
-      actors:
-        enum.MailingUnitUiKey.Key:
-        - invalid
     - type: ActiveUserInterface
   - uid: 8863
     components:
@@ -71587,8 +71528,6 @@ entities:
       pos: 25.5,-33.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
   - uid: 10531
     components:
     - type: Transform
@@ -71891,8 +71830,6 @@ entities:
       pos: 29.5,-35.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
     - type: DeviceLinkSource
       linkedPorts:
         10530:
@@ -91212,8 +91149,6 @@ entities:
       pos: -30.5,26.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13683
   - uid: 13674
@@ -91222,8 +91157,6 @@ entities:
       pos: -34.5,26.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13683
   - uid: 13675
@@ -91232,8 +91165,6 @@ entities:
       pos: -42.5,32.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13682
   - uid: 13676
@@ -91242,8 +91173,6 @@ entities:
       pos: -32.5,27.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13683
   - uid: 13677
@@ -91252,8 +91181,6 @@ entities:
       pos: -34.5,31.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13683
   - uid: 13678
@@ -91262,8 +91189,6 @@ entities:
       pos: -28.5,31.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13683
   - uid: 13679
@@ -91276,8 +91201,6 @@ entities:
       - - StationAi
       - - ResearchDirector
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13682
   - uid: 13680
@@ -91286,8 +91209,6 @@ entities:
       pos: -39.5,35.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13682
   - uid: 13681
@@ -91296,8 +91217,6 @@ entities:
       pos: -24.5,34.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13682
 - proto: WeaponEnergyTurretAIControlPanel
@@ -91335,8 +91254,6 @@ entities:
       pos: 6.5,34.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 13685
 - proto: WeaponEnergyTurretCommandControlPanel

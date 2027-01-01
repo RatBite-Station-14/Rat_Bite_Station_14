@@ -1019,3 +1019,17 @@ Gauze10Lingering: Gauze
 
 #2026-08-28 Ratbite: Combat Training removal
 BookCombatTraining: null
+
+#2026-12-16 Ratbite: BloodredCassette got renamed. CE cloak and mantle hell I hate it.
+BloodredCasette: BloodredCassette
+ClothingNeckCloakCe: ClothingNeckCloakWhiteCe
+ClothingNeckMantleCE: ClothingNeckMantleWhiteCE
+SpawnPointShaftMiner: SpawnPointSalvageSpecialist
+DVSmartFridge: SmartFridge
+MailCosplayMaid: null
+MailCosplayTacticalMaid: null
+SpawnMobXenoEasy: SpawnMobXenoDrone
+SpawnMobXenoHard: SpawnMobXenoPraetorian
+PlushieOrange: null
+PlushieChudjak: null
+PlushieTroll: null

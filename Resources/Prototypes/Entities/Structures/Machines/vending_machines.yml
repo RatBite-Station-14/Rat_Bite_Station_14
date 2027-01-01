@@ -2804,6 +2804,12 @@
   - type: Sprite
     sprite: Structures/Machines/VendingMachines/tankdispenser.rsi #TODO add visualiser for remaining tanks as layers
     state: dispenser
+    layers:
+    - state: electrified_ai
+      sprite: Interface/Misc/ai_hud.rsi
+      shader: unshaded
+      visible: false
+      map: ["enum.ElectrifiedLayers.HUD"]
 
 - type: entity
   parent: VendingMachine
@@ -2819,6 +2825,12 @@
     layers:
     - state: dispenser
     - state: dispensereng
+    - state: electrified_ai
+      sprite: Interface/Misc/ai_hud.rsi
+      shader: unshaded
+      visible: false
+      map: ["enum.ElectrifiedLayers.HUD"]
+
 
 - type: entity
   parent: VendingMachine
