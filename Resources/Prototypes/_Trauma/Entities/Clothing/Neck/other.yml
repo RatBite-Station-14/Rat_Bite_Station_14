@@ -14,13 +14,29 @@
     equipDelay: 5
   - type: SelfUnremovableClothing
   - type: ExplodeOnTrigger
+    keysIn:
+    - timer
   - type: Explosive
     explosionType: Minibomb
     maxIntensity: 50
     intensitySlope: 20
     totalIntensity: 100
     canCreateVacuum: false
+  - type: TimerTrigger
+    keysIn:
+    - trigger
+    KeysOut:
+    - timer
+    delay: 4.5
+    beepSound:
+      path: /Audio/Effects/Grenades/SelfDestruct/SDS_Charge2.ogg
+      params:
+        volume: 30
+    initialBeepDelay: 0
+    beepInterval: 16
   - type: TriggerOnSignal
+    keysOut:
+    - trigger
   - type: DeviceLinkSink
     ports:
     - Trigger
