@@ -14,3 +14,4 @@ lathe-recipe-MedkitRadiation-name = radiation treatment kit (empty)
 lathe-recipe-MedkitCombat-name = combat medical kit (empty)
 
 lathe-recipe-WawaTranslatorImplanter-subname = scurret translator implant
+lathe-recipe-HydraspeakTranslatorImplanter-subname = hydraspeak translator implant

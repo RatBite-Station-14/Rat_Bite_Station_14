@@ -21,6 +21,7 @@
   - GruntishTranslator
   - YowKriolTranslator # goob edit - yowie language
   - ScurretTranslator # Ratbite edit - Scurret language
+  - HydraspeakTranslator # Ratbite edit - Hydrakin language
 
 - type: latheRecipePack
   id: TranslatorImplanters
