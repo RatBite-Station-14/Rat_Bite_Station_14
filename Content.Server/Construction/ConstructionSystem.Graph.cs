@@ -370,7 +370,7 @@ namespace Content.Server.Construction
 
             // Prefer anchoring directly. If anchoring fails, attach to the grid or map only as a fallback.
             // This avoids doing AttachToGridOrMap followed by TryAnchor, which can raise two transform updates.
-            if (!transform.Anchored || !TransformSystem.AnchorEntity((newUid, newTransform, null)))
+            if (!transform.Anchored || !TransformSystem.AnchorEntity(newUid, newTransform))
                 TransformSystem.AttachToGridOrMap(newUid, newTransform);
 
             // Container transferring.
