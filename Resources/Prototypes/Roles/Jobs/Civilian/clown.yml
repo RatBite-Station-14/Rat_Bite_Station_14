@@ -12,7 +12,6 @@
   access:
   - Theatre
   - Maintenance
-  - Service
   special:
   - !type:AddComponentSpecial
     components:
@@ -28,7 +27,7 @@
     - type: SleepEmitSound
       snore: /Audio/Voice/Misc/silly_snore.ogg
       interval: 10
-    - type: Clown
+    - type: Clown # see clown uplink pr
   - !type:AddImplantSpecial
     implants: [ SadTromboneImplant, ClownUplinkImplant ]
 
