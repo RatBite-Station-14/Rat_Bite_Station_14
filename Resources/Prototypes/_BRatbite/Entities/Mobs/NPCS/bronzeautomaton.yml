@@ -1,0 +1,84 @@
+- type: entity
+  name: bronze automaton
+  id: MobBronzeAutomaton
+  parent:
+  - BaseMob
+  - MobCombat
+  description: Forged from ancient bronze and powered by an unknown crystal, this heap of metal knows how to bust a move.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    sprite: _BRatBites/Mobs/bronzeautomaton.rsi
+    noRot: true
+    layers:
+    - state: alive
+      map: [ "enum.DamageStateVisualLayers.Base" ]
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: LanguageKnowledge
+    speaks:
+    - TauCetiBasic
+    understands:
+    - TauCetiBasic
+  - type: SentienceTarget
+    flavorKind: station-event-random-sentience-flavor-mechanical
+  - type: GhostRole
+    prob: 1
+    makeSentient: true
+    name: ghost-bronze-automaton-name
+    description: ghost-bronze-automaton-description
+    rules: ghost-bronze-automaton-rules
+    mindRoles:
+    - MindRoleGhostRoleFreeAgent
+  - type: GhostTakeoverAvailable
+  - type: Hands
+    hands:
+      hand_right:
+        location: Right
+      hand_left:
+        location: Left
+    sortedHands:
+    - hand_right
+    - hand_left
+  - type: ComplexInteraction
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: MobState
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      150: Dead
+  - type: TypingIndicator
+    proto: robot
+  - type: Speech
+    speechVerb: Robotic
+    speechSounds: Borg
+    allowedEmotes:
+    - Laugh
+    - Sigh
+    - Crying
+    - Whistle
+  - type: Vocal
+    sounds:
+      Unsexed: UnisexSilicon
+    wilhelmProbability: 0
+  - type: Emoting
+  - type: Tag
+    tags:
+    - SiliconEmotes
+  - type: NpcFactionMember
+    factions:
+    - Passive
+  - type: HTN
+    rootTask:
+      task: IdleCompound
+  - type: PointLight
+    color: "#40e0d0ff"
+    energy: 0.1

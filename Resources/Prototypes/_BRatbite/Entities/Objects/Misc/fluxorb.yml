@@ -1,0 +1,18 @@
+- type: entity
+  parent: BaseItem
+  id: FluxOrb
+  name: flux orb
+  description: A chunk of fluxuating crystal carved into an orb by unknown means.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Misc/fluxorb.rsi
+    layers:
+    - state: icon
+      map: ["enum.DamageStateVisualLayers.Base"]
+  - type: Item
+    size: Small
+  - type: PointLight
+    radius: 1.5
+    energy: 1.2
+    color: "#38b6ff"
+  - type: RandomWalk

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Custom",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon_a"
+    },
+    {
+      "name": "icon_b"
+    },
+    {
+      "name": "icon_c"
+    },
+    {
+      "name": "icon_d"
+    },
+    {
+      "name": "icon_e"
+    },
+    {
+      "name": "icon_f"
+    },
+    {
+      "name": "icon_g"
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    }
+  ]
+}

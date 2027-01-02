@@ -1,0 +1,25 @@
+- type: entity
+  parent: BaseItem
+  id: BuriedObject
+  name: buried object
+  description: A small object that might contain ancient secrets. Use it at an extractinator.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Misc/BuriedObject.rsi
+    layers:
+    - state: icon_a
+      map: ["enum.DamageStateVisualLayers.Base"]
+  - type: Item
+    size: Normal
+  - type: RandomSprite
+    available:
+      - enum.DamageStateVisualLayers.Base:
+          icon_a: ""
+          icon_b: ""
+          icon_c: ""
+          icon_d: ""
+          icon_e: ""
+          icon_f: ""
+          icon_g: ""
+  - type: StaticPrice
+    price: 500

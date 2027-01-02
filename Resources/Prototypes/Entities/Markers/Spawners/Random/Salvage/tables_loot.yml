@@ -15,6 +15,8 @@
     - id: ScrapFirelock3
     - id: ScrapIntercom
     - id: ScrapMedkit
+    - id: BuriedObject
+      weight: 0.25
     - !type:GroupSelector
       children:
       - id: ScrapPAI
@@ -45,6 +47,8 @@
       weight: 2
     - id: ScrapGlass
       weight: 2
+    - id: BuriedObject
+      weight: 0.5
     # - id: ScrapPlastic TODO: high-value plastic scrap.
     #  weight: 2
     - id: SheetSteel10
@@ -78,6 +82,8 @@
       weight: 0.5
     - id: ScrapMopBucket
       weight: 0.5
+    - id: BuriedObject
+      weight: 0.75
     - !type:GroupSelector
       weight: 2
       children:
@@ -100,6 +106,8 @@
     - id: ResearchDisk
     - id: DrinkGoldenCup
     - id: TreasureSampleTube
+    - id: BuriedObject
+      weight: 0.25
     - !type:NestedSelector
       tableId: TreasureCoinPile
       rolls: !type:RangeNumberSelector
@@ -114,6 +122,8 @@
     - id: IngotSilver1
       amount: !type:RangeNumberSelector
         range: 1, 5
+    - id: BuriedObject
+      weight: 0.5
     - id: IngotGold1
       amount: !type:RangeNumberSelector
         range: 3, 5
@@ -141,6 +151,8 @@
     - id: TreasureCPUSupercharged
     - id: TechnologyDiskRare
       weight: 0.5
+    - id: BuriedObject
+      weight: 1.25
     - id: ResearchDisk10000
       weight: 0.5
     - id: ArabianLamp

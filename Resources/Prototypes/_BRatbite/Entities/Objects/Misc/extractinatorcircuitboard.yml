@@ -1,0 +1,12 @@
+- type: entity
+  parent: BaseMachineCircuitboard
+  id: ExtractinatorCircuitboard
+  name: extractinator circuit board
+  description: A machine printed circuit board for the extractinator.
+  components:
+  - type: Sprite
+    state: science
+  - type: MachineBoard
+    prototype: Extractinator
+    stackRequirements:
+      Manipulator: 4
