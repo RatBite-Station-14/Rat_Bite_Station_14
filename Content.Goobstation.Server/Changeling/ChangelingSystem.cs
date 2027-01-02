@@ -4,6 +4,7 @@ using Content.Goobstation.Common.Actions;
 using Content.Goobstation.Common.Conversion;
 using Content.Goobstation.Common.Body;
 using AbsorbedComponent = Content.Goobstation.Common.Changeling.AbsorbedComponent;
+using Content.Goobstation.Common.Gibbing;
 using Content.Goobstation.Common.Magic;
 using Content.Goobstation.Common.Medical;
 using Content.Goobstation.Common.Mind;
@@ -180,7 +181,12 @@ public sealed partial class ChangelingSystem : SharedChangelingSystem
 
     // we really should get rid of it.
     private void OnPolymorphedTakeTwo(Entity<ChangelingComponent> ent, ref PolymorphedEvent args)
-        => _polymorph.CopyPolymorphComponent<ChangelingComponent>(ent, args.NewEntity);
+    {
+        _polymorph.CopyPolymorphComponent<ChangelingComponent>(ent, args.NewEntity);
+
+        if (HasComp<DamageGibImmuneComponent>(ent))
+            EnsureComp<DamageGibImmuneComponent>(args.NewEntity);
+    }
 
     private void OnLimbAmputation(Entity<ChangelingComponent> ent, ref BeforeAmputationDamageEvent args)
     {

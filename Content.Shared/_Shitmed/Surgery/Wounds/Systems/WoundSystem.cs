@@ -126,7 +126,7 @@ public sealed partial class WoundSystem : EntitySystem
     {
         base.Update(frameTime);
 
-        if (!_timing.IsFirstTimePredicted)
+        if (_net.IsClient) // Ratbite: don't predict this its buggy and error spam clientside
             return;
 
         _woundJobQueue.Process();
